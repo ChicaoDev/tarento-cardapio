@@ -83,7 +83,7 @@
       font-family:var(--din);font-weight:700;font-size:14px;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;box-shadow:0 4px 12px rgba(0,0,0,.3)}
     .dica svg{width:18px;height:18px;flex:none;color:var(--laranja);animation:pula 1.5s ease-in-out infinite}
     @keyframes pula{0%,100%{transform:translateY(-1px)}50%{transform:translateY(4px)}}
-    @media (prefers-reduced-motion:reduce){.dica svg{animation:none}}
+    @media (prefers-reduced-motion:reduce){.dica svg,.btn svg{animation:none}}
 
     /* entrada da capa */
     .js .capa .e{opacity:0;animation:sobe .8s cubic-bezier(.2,.75,.2,1) both;animation-delay:calc(var(--d,0) * 1ms)}
@@ -256,13 +256,15 @@
     .nv-x svg{width:20px;height:20px}
     .item.destaque{animation:destaque 2.2s ease-out 1}
     @keyframes destaque{0%,40%{background:rgba(247,153,42,.28)}100%{background:transparent}}
-    /* botão de promoções na capa */
-    .promo-btn{display:inline-flex;align-items:center;gap:6px;margin-top:10px;padding:8px 16px 7px 20px;border-radius:4px;background:var(--laranja);color:var(--tinta);
-      text-decoration:none;font-family:var(--slab);font-size:clamp(16px,4.6vw,20px);letter-spacing:.04em;box-shadow:0 3px 0 var(--laranja-esc),0 6px 16px rgba(0,0,0,.3);
-      animation:pulso 2.6s ease-in-out infinite}
-    .promo-btn svg{width:1em;height:1em;flex:none}
-    .promo-btn:active{transform:translateY(2px);box-shadow:0 1px 0 var(--laranja-esc)}
-    @keyframes pulso{0%,100%{transform:none}50%{transform:scale(1.04)}}
+    /* botões da capa: mesmo estilo do "Ver o cardápio" do modal de novidades */
+    .acoes{display:flex;justify-content:center;gap:10px;margin:14px auto 0;max-width:400px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;flex:1 1 0;min-width:0;padding:10px 12px 9px;border-radius:4px;border:2px solid var(--laranja);
+      font-family:var(--slab);font-size:clamp(15px,4.6vw,19px);letter-spacing:.04em;text-decoration:none;white-space:nowrap;transition:transform .15s}
+    .btn svg{width:1em;height:1em;flex:none}
+    .btn:active{transform:translateY(2px)}
+    .btn.cheio{background:var(--laranja);color:var(--tinta);box-shadow:0 3px 0 var(--laranja-esc),0 6px 14px rgba(0,0,0,.3)}
+    .btn.contorno{background:rgba(43,63,84,.9);color:#fff;box-shadow:0 3px 0 rgba(0,0,0,.25),0 6px 14px rgba(0,0,0,.3)}
+    .btn.contorno svg{color:var(--laranja);animation:pula 1.5s ease-in-out infinite}
 
     /* ---------- página de promoções ---------- */
     .topo-promo{position:sticky;top:0;z-index:50;background:var(--azul-esc);border-bottom:2px solid var(--laranja)}
@@ -324,11 +326,13 @@
     <div class="chave e" style="--d:800">
       <svg class="ce" viewBox="0 0 16 100" preserveAspectRatio="none" aria-hidden="true"><path d="M15 1C7 1 8 6 8 16V40C8 46 5 50 1 50 5 50 8 54 8 60V84C8 94 7 99 15 99" fill="none" stroke="currentColor" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>
       <p>Promoções da semana: pizza grande por R$ 59,99 de terça a quinta-feira.</p>
-      <a class="promo-btn" href="./promocoes.html">Ver promoções<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
       <svg class="cd" viewBox="0 0 16 100" preserveAspectRatio="none" aria-hidden="true"><path d="M15 1C7 1 8 6 8 16V40C8 46 5 50 1 50 5 50 8 54 8 60V84C8 94 7 99 15 99" fill="none" stroke="currentColor" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>
     </div>
     <p class="valido e" style="--d:900">Cardápio válido a partir de janeiro de 2027.</p>
-    <a class="dica e" style="--d:1100" id="dica" href="#cats">Veja o cardápio<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+    <div class="acoes e" style="--d:1100">
+      <a class="btn cheio" href="./promocoes.html"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg>Promoções</a>
+      <a class="btn contorno" id="dica" href="#cats">Cardápio<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+    </div>
   </header>
 
   <nav class="cats" id="cats" aria-label="Categorias">
