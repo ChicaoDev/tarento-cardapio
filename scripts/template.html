@@ -127,10 +127,14 @@
     .item{display:grid;grid-template-columns:minmax(0,max-content) minmax(14px,1fr) 70px 14px 70px;align-items:end;
       padding:7px 0 8px;font-size:18px;text-transform:uppercase;letter-spacing:.01em}
     .nome{grid-column:1;grid-row:1;font-weight:700;letter-spacing:.02em}
+    .item .nome{display:flex;align-items:baseline}
+    .item .nm{min-width:0}
     .pt{grid-column:2;grid-row:1;height:0;margin:0 4px 6px;border-bottom:3px dotted rgba(255,255,255,.85)}
     .pt.c{grid-column:4;margin:0 2px 6px}
     .p{grid-row:1;text-align:right;font-weight:300;white-space:nowrap;font-variant-numeric:tabular-nums}
     .p.b{grid-column:3}.p.g{grid-column:5}
+    .num{display:inline-block;min-width:1.9em;flex:none;margin-right:7px;padding:3px 4px 1px;border-radius:5px;background:var(--laranja);color:var(--tinta);
+      font-family:var(--slab);font-weight:400;font-size:.8em;line-height:1.1;text-align:center;letter-spacing:0;vertical-align:1px;box-shadow:0 1px 0 var(--laranja-esc)}
     .desc{grid-column:1/-1;grid-row:2;font-weight:300;font-size:16.5px;color:#E6ECF2;margin-top:1px}
     .desc .tr{display:none}
     .nova{display:inline-block;vertical-align:2px;margin-left:4px;padding:1px 6px 0;border-radius:3px;background:var(--laranja);color:var(--azul);

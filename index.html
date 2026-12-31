@@ -127,10 +127,14 @@
     .item{display:grid;grid-template-columns:minmax(0,max-content) minmax(14px,1fr) 70px 14px 70px;align-items:end;
       padding:7px 0 8px;font-size:18px;text-transform:uppercase;letter-spacing:.01em}
     .nome{grid-column:1;grid-row:1;font-weight:700;letter-spacing:.02em}
+    .item .nome{display:flex;align-items:baseline}
+    .item .nm{min-width:0}
     .pt{grid-column:2;grid-row:1;height:0;margin:0 4px 6px;border-bottom:3px dotted rgba(255,255,255,.85)}
     .pt.c{grid-column:4;margin:0 2px 6px}
     .p{grid-row:1;text-align:right;font-weight:300;white-space:nowrap;font-variant-numeric:tabular-nums}
     .p.b{grid-column:3}.p.g{grid-column:5}
+    .num{display:inline-block;min-width:1.9em;flex:none;margin-right:7px;padding:3px 4px 1px;border-radius:5px;background:var(--laranja);color:var(--tinta);
+      font-family:var(--slab);font-weight:400;font-size:.8em;line-height:1.1;text-align:center;letter-spacing:0;vertical-align:1px;box-shadow:0 1px 0 var(--laranja-esc)}
     .desc{grid-column:1/-1;grid-row:2;font-weight:300;font-size:16.5px;color:#E6ECF2;margin-top:1px}
     .desc .tr{display:none}
     .nova{display:inline-block;vertical-align:2px;margin-left:4px;padding:1px 6px 0;border-radius:3px;background:var(--laranja);color:var(--azul);
@@ -272,37 +276,37 @@
         <header class="cab rv"><h2 id="t-queijos">Queijos</h2><div class="cols" aria-hidden="true"><span>Brotinho</span><span>Grande</span></div></header>
         <ul class="lista">
           <li class="item rv" data-busca="01 mussarela mussarela, tomate e azeitonas">
-            <b class="nome">01 Mussarela</b><span class="desc"><span class="tr"> – </span>Mussarela, tomate e azeitonas</span><i class="pt"></i><span class="p b">R$52,00</span><i class="pt c"></i><span class="p g">R$65,00</span>
+            <b class="nome"><span class="num">01</span><span class="nm">Mussarela</span></b><span class="desc"><span class="tr"> – </span>Mussarela, tomate e azeitonas</span><i class="pt"></i><span class="p b">R$52,00</span><i class="pt c"></i><span class="p g">R$65,00</span>
           </li>
           <li class="item rv" data-busca="03 2 queijos mussarela, catupiry e tomate">
-            <b class="nome">03 2 Queijos</b><span class="desc"><span class="tr"> – </span>Mussarela, catupiry e tomate</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
+            <b class="nome"><span class="num">03</span><span class="nm">2 Queijos</span></b><span class="desc"><span class="tr"> – </span>Mussarela, catupiry e tomate</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
           </li>
           <li class="item rv" data-busca="04 3 queijos mussarela, catupiry e provolone">
-            <b class="nome">04 3 Queijos</b><span class="desc"><span class="tr"> – </span>Mussarela, catupiry e provolone</span><i class="pt"></i><span class="p b">R$63,00</span><i class="pt c"></i><span class="p g">R$77,00</span>
+            <b class="nome"><span class="num">04</span><span class="nm">3 Queijos</span></b><span class="desc"><span class="tr"> – </span>Mussarela, catupiry e provolone</span><i class="pt"></i><span class="p b">R$63,00</span><i class="pt c"></i><span class="p g">R$77,00</span>
           </li>
           <li class="item rv" data-busca="05 champignon champignon, mussarela e catupiry">
-            <b class="nome">05 Champignon</b><span class="desc"><span class="tr"> – </span>Champignon, mussarela e catupiry</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
+            <b class="nome"><span class="num">05</span><span class="nm">Champignon</span></b><span class="desc"><span class="tr"> – </span>Champignon, mussarela e catupiry</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
           </li>
           <li class="item rv" data-busca="06 4 queijos mussarela, catupiry, parmesao e provolone">
-            <b class="nome">06 4 Queijos</b><span class="desc"><span class="tr"> – </span>Mussarela, catupiry, parmesão e provolone</span><i class="pt"></i><span class="p b">R$75,00</span><i class="pt c"></i><span class="p g">R$89,00</span>
+            <b class="nome"><span class="num">06</span><span class="nm">4 Queijos</span></b><span class="desc"><span class="tr"> – </span>Mussarela, catupiry, parmesão e provolone</span><i class="pt"></i><span class="p b">R$75,00</span><i class="pt c"></i><span class="p g">R$89,00</span>
           </li>
           <li class="item rv" data-busca="07 marguerita mussarela, parmesao, manjericao e tomate">
-            <b class="nome">07 Marguerita</b><span class="desc"><span class="tr"> – </span>Mussarela, parmesão, manjericão e tomate</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
+            <b class="nome"><span class="num">07</span><span class="nm">Marguerita</span></b><span class="desc"><span class="tr"> – </span>Mussarela, parmesão, manjericão e tomate</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
           </li>
           <li class="item rv" data-busca="08 bacon mussarela, bacon e tomate">
-            <b class="nome">08 Bacon</b><span class="desc"><span class="tr"> – </span>Mussarela, bacon e tomate</span><i class="pt"></i><span class="p b">R$55,00</span><i class="pt c"></i><span class="p g">R$69,00</span>
+            <b class="nome"><span class="num">08</span><span class="nm">Bacon</span></b><span class="desc"><span class="tr"> – </span>Mussarela, bacon e tomate</span><i class="pt"></i><span class="p b">R$55,00</span><i class="pt c"></i><span class="p g">R$69,00</span>
           </li>
           <li class="item rv" data-busca="09 alho mussarela, tomate e alho torrado">
-            <b class="nome">09 Alho</b><span class="desc"><span class="tr"> – </span>Mussarela, tomate e alho torrado</span><i class="pt"></i><span class="p b">R$52,00</span><i class="pt c"></i><span class="p g">R$65,00</span>
+            <b class="nome"><span class="num">09</span><span class="nm">Alho</span></b><span class="desc"><span class="tr"> – </span>Mussarela, tomate e alho torrado</span><i class="pt"></i><span class="p b">R$52,00</span><i class="pt c"></i><span class="p g">R$65,00</span>
           </li>
           <li class="item rv" data-busca="10 milho verde milho verde e mussarela">
-            <b class="nome">10 Milho Verde</b><span class="desc"><span class="tr"> – </span>Milho verde e mussarela</span><i class="pt"></i><span class="p b">R$52,00</span><i class="pt c"></i><span class="p g">R$65,00</span>
+            <b class="nome"><span class="num">10</span><span class="nm">Milho Verde</span></b><span class="desc"><span class="tr"> – </span>Milho verde e mussarela</span><i class="pt"></i><span class="p b">R$52,00</span><i class="pt c"></i><span class="p g">R$65,00</span>
           </li>
           <li class="item rv" data-busca="11 napolitana mussarela, parmesao e tomate">
-            <b class="nome">11 Napolitana</b><span class="desc"><span class="tr"> – </span>Mussarela, parmesão e tomate</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
+            <b class="nome"><span class="num">11</span><span class="nm">Napolitana</span></b><span class="desc"><span class="tr"> – </span>Mussarela, parmesão e tomate</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
           </li>
           <li class="item rv" data-busca="12 americana mussarela, ovos, ervilha e bacon">
-            <b class="nome">12 Americana</b><span class="desc"><span class="tr"> – </span>Mussarela, ovos, ervilha e bacon</span><i class="pt"></i><span class="p b">R$55,00</span><i class="pt c"></i><span class="p g">R$69,00</span>
+            <b class="nome"><span class="num">12</span><span class="nm">Americana</span></b><span class="desc"><span class="tr"> – </span>Mussarela, ovos, ervilha e bacon</span><i class="pt"></i><span class="p b">R$55,00</span><i class="pt c"></i><span class="p g">R$69,00</span>
           </li>
         </ul>
       </section>
@@ -310,22 +314,22 @@
         <header class="cab rv"><h2 id="t-calabresa">Calabresa</h2><div class="cols" aria-hidden="true"><span>Brotinho</span><span>Grande</span></div></header>
         <ul class="lista">
           <li class="item rv" data-busca="13 calabresa calabresa e cebola">
-            <b class="nome">13 Calabresa</b><span class="desc"><span class="tr"> – </span>Calabresa e cebola</span><i class="pt"></i><span class="p b">R$52,00</span><i class="pt c"></i><span class="p g">R$65,00</span>
+            <b class="nome"><span class="num">13</span><span class="nm">Calabresa</span></b><span class="desc"><span class="tr"> – </span>Calabresa e cebola</span><i class="pt"></i><span class="p b">R$52,00</span><i class="pt c"></i><span class="p g">R$65,00</span>
           </li>
           <li class="item rv" data-busca="14 catubresa calabresa com catupiry">
-            <b class="nome">14 Catubresa</b><span class="desc"><span class="tr"> – </span>Calabresa com catupiry</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
+            <b class="nome"><span class="num">14</span><span class="nm">Catubresa</span></b><span class="desc"><span class="tr"> – </span>Calabresa com catupiry</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
           </li>
           <li class="item rv" data-busca="15 baiana calabresa moida, ovos, cebola e pimenta">
-            <b class="nome">15 Baiana</b><span class="desc"><span class="tr"> – </span>Calabresa moída, ovos, cebola e pimenta</span><i class="pt"></i><span class="p b">R$52,00</span><i class="pt c"></i><span class="p g">R$65,00</span>
+            <b class="nome"><span class="num">15</span><span class="nm">Baiana</span></b><span class="desc"><span class="tr"> – </span>Calabresa moída, ovos, cebola e pimenta</span><i class="pt"></i><span class="p b">R$52,00</span><i class="pt c"></i><span class="p g">R$65,00</span>
           </li>
           <li class="item rv" data-busca="16 toscana calabresa fatiada, cebola, mussarela e bacon">
-            <b class="nome">16 Toscana</b><span class="desc"><span class="tr"> – </span>Calabresa fatiada, cebola, mussarela e bacon</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
+            <b class="nome"><span class="num">16</span><span class="nm">Toscana</span></b><span class="desc"><span class="tr"> – </span>Calabresa fatiada, cebola, mussarela e bacon</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
           </li>
           <li class="item rv" data-busca="17 mexicana calabresa, cebola, bacon e pimenta">
-            <b class="nome">17 Mexicana</b><span class="desc"><span class="tr"> – </span>Calabresa, cebola, bacon e pimenta</span><i class="pt"></i><span class="p b">R$52,00</span><i class="pt c"></i><span class="p g">R$65,00</span>
+            <b class="nome"><span class="num">17</span><span class="nm">Mexicana</span></b><span class="desc"><span class="tr"> – </span>Calabresa, cebola, bacon e pimenta</span><i class="pt"></i><span class="p b">R$52,00</span><i class="pt c"></i><span class="p g">R$65,00</span>
           </li>
           <li class="item rv" data-busca="18 calabresa especial calabresa fatiada e mussarela">
-            <b class="nome">18 Calabresa Especial</b><span class="desc"><span class="tr"> – </span>Calabresa fatiada e mussarela</span><i class="pt"></i><span class="p b">R$55,00</span><i class="pt c"></i><span class="p g">R$69,00</span>
+            <b class="nome"><span class="num">18</span><span class="nm">Calabresa Especial</span></b><span class="desc"><span class="tr"> – </span>Calabresa fatiada e mussarela</span><i class="pt"></i><span class="p b">R$55,00</span><i class="pt c"></i><span class="p g">R$69,00</span>
           </li>
         </ul>
       </section>
@@ -333,13 +337,13 @@
         <header class="cab rv"><h2 id="t-presunto">Presunto</h2><div class="cols" aria-hidden="true"><span>Brotinho</span><span>Grande</span></div></header>
         <ul class="lista">
           <li class="item rv" data-busca="19 portuguesa presunto, ovos, cebola e mussarela">
-            <b class="nome">19 Portuguesa</b><span class="desc"><span class="tr"> – </span>Presunto, ovos, cebola e mussarela</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
+            <b class="nome"><span class="num">19</span><span class="nm">Portuguesa</span></b><span class="desc"><span class="tr"> – </span>Presunto, ovos, cebola e mussarela</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
           </li>
           <li class="item rv" data-busca="20 francesa presunto, ovos, milho e catupiry">
-            <b class="nome">20 Francesa</b><span class="desc"><span class="tr"> – </span>Presunto, ovos, milho e catupiry</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
+            <b class="nome"><span class="num">20</span><span class="nm">Francesa</span></b><span class="desc"><span class="tr"> – </span>Presunto, ovos, milho e catupiry</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
           </li>
           <li class="item rv" data-busca="21 bauru presunto, mussarela e tomate">
-            <b class="nome">21 Bauru</b><span class="desc"><span class="tr"> – </span>Presunto, mussarela e tomate</span><i class="pt"></i><span class="p b">R$55,00</span><i class="pt c"></i><span class="p g">R$69,00</span>
+            <b class="nome"><span class="num">21</span><span class="nm">Bauru</span></b><span class="desc"><span class="tr"> – </span>Presunto, mussarela e tomate</span><i class="pt"></i><span class="p b">R$55,00</span><i class="pt c"></i><span class="p g">R$69,00</span>
           </li>
         </ul>
       </section>
@@ -347,25 +351,25 @@
         <header class="cab rv"><h2 id="t-frango">Frango</h2><div class="cols" aria-hidden="true"><span>Brotinho</span><span>Grande</span></div></header>
         <ul class="lista">
           <li class="item rv" data-busca="22 caipira frango, milho, catupiry e bacon">
-            <b class="nome">22 Caipira</b><span class="desc"><span class="tr"> – </span>Frango, milho, catupiry e bacon</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
+            <b class="nome"><span class="num">22</span><span class="nm">Caipira</span></b><span class="desc"><span class="tr"> – </span>Frango, milho, catupiry e bacon</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
           </li>
           <li class="item rv" data-busca="23 carijo frango, ovos, palmito, mussarela e bacon">
-            <b class="nome">23 Carijó</b><span class="desc"><span class="tr"> – </span>Frango, ovos, palmito, mussarela e bacon</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
+            <b class="nome"><span class="num">23</span><span class="nm">Carijó</span></b><span class="desc"><span class="tr"> – </span>Frango, ovos, palmito, mussarela e bacon</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
           </li>
           <li class="item rv" data-busca="24 frangaco frango, palmito, tomate seco e mussarela">
-            <b class="nome">24 Frangaço</b><span class="desc"><span class="tr"> – </span>Frango, palmito, tomate seco e mussarela</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
+            <b class="nome"><span class="num">24</span><span class="nm">Frangaço</span></b><span class="desc"><span class="tr"> – </span>Frango, palmito, tomate seco e mussarela</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
           </li>
           <li class="item rv" data-busca="25 francher frango e cheddar">
-            <b class="nome">25 Francher</b><span class="desc"><span class="tr"> – </span>Frango e cheddar</span><i class="pt"></i><span class="p b">R$55,00</span><i class="pt c"></i><span class="p g">R$69,00</span>
+            <b class="nome"><span class="num">25</span><span class="nm">Francher</span></b><span class="desc"><span class="tr"> – </span>Frango e cheddar</span><i class="pt"></i><span class="p b">R$55,00</span><i class="pt c"></i><span class="p g">R$69,00</span>
           </li>
           <li class="item rv" data-busca="26 franpiry frango e catupiry">
-            <b class="nome">26 Franpiry</b><span class="desc"><span class="tr"> – </span>Frango e catupiry</span><i class="pt"></i><span class="p b">R$55,00</span><i class="pt c"></i><span class="p g">R$69,00</span>
+            <b class="nome"><span class="num">26</span><span class="nm">Franpiry</span></b><span class="desc"><span class="tr"> – </span>Frango e catupiry</span><i class="pt"></i><span class="p b">R$55,00</span><i class="pt c"></i><span class="p g">R$69,00</span>
           </li>
           <li class="item rv" data-busca="27 oba oba frango, mussarela e bacon">
-            <b class="nome">27 Oba Oba</b><span class="desc"><span class="tr"> – </span>Frango, mussarela e bacon</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
+            <b class="nome"><span class="num">27</span><span class="nm">Oba Oba</span></b><span class="desc"><span class="tr"> – </span>Frango, mussarela e bacon</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
           </li>
           <li class="item rv" data-busca="32 franqueijao frango e requeijao">
-            <b class="nome">32 Franqueijão <span class="nova">Nova</span></b><span class="desc"><span class="tr"> – </span>Frango e requeijão<sup class="ast">*</sup></span><i class="pt"></i><span class="p b">R$52,00</span><i class="pt c"></i><span class="p g">R$65,00</span>
+            <b class="nome"><span class="num">32</span><span class="nm">Franqueijão <span class="nova">Nova</span></span></b><span class="desc"><span class="tr"> – </span>Frango e requeijão<sup class="ast">*</sup></span><i class="pt"></i><span class="p b">R$52,00</span><i class="pt c"></i><span class="p g">R$65,00</span>
           </li>
         </ul>
       </section>
@@ -380,22 +384,22 @@
         <header class="cab rv"><h2 id="t-vegetarianas">Vegetarianas</h2><div class="cols" aria-hidden="true"><span>Brotinho</span><span>Grande</span></div></header>
         <ul class="lista">
           <li class="item rv" data-busca="28 palmito palmito e mussarela">
-            <b class="nome">28 Palmito</b><span class="desc"><span class="tr"> – </span>Palmito e mussarela</span><i class="pt"></i><span class="p b">R$55,00</span><i class="pt c"></i><span class="p g">R$69,00</span>
+            <b class="nome"><span class="num">28</span><span class="nm">Palmito</span></b><span class="desc"><span class="tr"> – </span>Palmito e mussarela</span><i class="pt"></i><span class="p b">R$55,00</span><i class="pt c"></i><span class="p g">R$69,00</span>
           </li>
           <li class="item rv" data-busca="29 escarola escarola, mussarela, parmesao e alho frito">
-            <b class="nome">29 Escarola</b><span class="desc"><span class="tr"> – </span>Escarola, mussarela, parmesão e alho frito</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
+            <b class="nome"><span class="num">29</span><span class="nm">Escarola</span></b><span class="desc"><span class="tr"> – </span>Escarola, mussarela, parmesão e alho frito</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
           </li>
           <li class="item rv" data-busca="30 brocolis brocolis, mussarela e cream cheese">
-            <b class="nome">30 Brócolis</b><span class="desc"><span class="tr"> – </span>Brócolis, mussarela e cream cheese</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
+            <b class="nome"><span class="num">30</span><span class="nm">Brócolis</span></b><span class="desc"><span class="tr"> – </span>Brócolis, mussarela e cream cheese</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
           </li>
           <li class="item rv" data-busca="31 rucula mussarela de bufala, tomate seco e rucula">
-            <b class="nome">31 Rúcula</b><span class="desc"><span class="tr"> – </span>Mussarela de búfala, tomate seco e rúcula</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
+            <b class="nome"><span class="num">31</span><span class="nm">Rúcula</span></b><span class="desc"><span class="tr"> – </span>Mussarela de búfala, tomate seco e rúcula</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
           </li>
           <li class="item rv" data-busca="33 abobrinha abobrinha, mussarela e parmesao">
-            <b class="nome">33 Abobrinha</b><span class="desc"><span class="tr"> – </span>Abobrinha, mussarela e parmesão</span><i class="pt"></i><span class="p b">R$55,00</span><i class="pt c"></i><span class="p g">R$69,00</span>
+            <b class="nome"><span class="num">33</span><span class="nm">Abobrinha</span></b><span class="desc"><span class="tr"> – </span>Abobrinha, mussarela e parmesão</span><i class="pt"></i><span class="p b">R$55,00</span><i class="pt c"></i><span class="p g">R$69,00</span>
           </li>
           <li class="item rv" data-busca="34 berinjela mussarela, berinjela e parmesao">
-            <b class="nome">34 Berinjela</b><span class="desc"><span class="tr"> – </span>Mussarela, berinjela e parmesão</span><i class="pt"></i><span class="p b">R$55,00</span><i class="pt c"></i><span class="p g">R$69,00</span>
+            <b class="nome"><span class="num">34</span><span class="nm">Berinjela</span></b><span class="desc"><span class="tr"> – </span>Mussarela, berinjela e parmesão</span><i class="pt"></i><span class="p b">R$55,00</span><i class="pt c"></i><span class="p g">R$69,00</span>
           </li>
         </ul>
       </section>
@@ -403,10 +407,10 @@
         <header class="cab rv"><h2 id="t-lombo">Lombo</h2><div class="cols" aria-hidden="true"><span>Brotinho</span><span>Grande</span></div></header>
         <ul class="lista">
           <li class="item rv" data-busca="35 lombinho lombo, mussarela e tomate">
-            <b class="nome">35 Lombinho</b><span class="desc"><span class="tr"> – </span>Lombo, mussarela e tomate</span><i class="pt"></i><span class="p b">R$55,00</span><i class="pt c"></i><span class="p g">R$69,00</span>
+            <b class="nome"><span class="num">35</span><span class="nm">Lombinho</span></b><span class="desc"><span class="tr"> – </span>Lombo, mussarela e tomate</span><i class="pt"></i><span class="p b">R$55,00</span><i class="pt c"></i><span class="p g">R$69,00</span>
           </li>
           <li class="item rv" data-busca="36 nova milao lombo, palmito e catupiry">
-            <b class="nome">36 Nova Milão</b><span class="desc"><span class="tr"> – </span>Lombo, palmito e catupiry</span><i class="pt"></i><span class="p b">R$55,00</span><i class="pt c"></i><span class="p g">R$69,00</span>
+            <b class="nome"><span class="num">36</span><span class="nm">Nova Milão</span></b><span class="desc"><span class="tr"> – </span>Lombo, palmito e catupiry</span><i class="pt"></i><span class="p b">R$55,00</span><i class="pt c"></i><span class="p g">R$69,00</span>
           </li>
         </ul>
       </section>
@@ -414,16 +418,16 @@
         <header class="cab rv"><h2 id="t-atum">Atum</h2><div class="cols" aria-hidden="true"><span>Brotinho</span><span>Grande</span></div></header>
         <ul class="lista">
           <li class="item rv" data-busca="37 atum especial atum, mussarela e cebola">
-            <b class="nome">37 Atum Especial</b><span class="desc"><span class="tr"> – </span>Atum, mussarela e cebola</span><i class="pt"></i><span class="p b">R$63,00</span><i class="pt c"></i><span class="p g">R$77,00</span>
+            <b class="nome"><span class="num">37</span><span class="nm">Atum Especial</span></b><span class="desc"><span class="tr"> – </span>Atum, mussarela e cebola</span><i class="pt"></i><span class="p b">R$63,00</span><i class="pt c"></i><span class="p g">R$77,00</span>
           </li>
           <li class="item rv" data-busca="38 atum a moda atum, palmito, mussarela e bacon">
-            <b class="nome">38 Atum à Moda</b><span class="desc"><span class="tr"> – </span>Atum, palmito, mussarela e bacon</span><i class="pt"></i><span class="p b">R$75,00</span><i class="pt c"></i><span class="p g">R$89,00</span>
+            <b class="nome"><span class="num">38</span><span class="nm">Atum à Moda</span></b><span class="desc"><span class="tr"> – </span>Atum, palmito, mussarela e bacon</span><i class="pt"></i><span class="p b">R$75,00</span><i class="pt c"></i><span class="p g">R$89,00</span>
           </li>
           <li class="item rv" data-busca="39 atumpiry atum e catupiry">
-            <b class="nome">39 Atumpiry</b><span class="desc"><span class="tr"> – </span>Atum e catupiry</span><i class="pt"></i><span class="p b">R$63,00</span><i class="pt c"></i><span class="p g">R$77,00</span>
+            <b class="nome"><span class="num">39</span><span class="nm">Atumpiry</span></b><span class="desc"><span class="tr"> – </span>Atum e catupiry</span><i class="pt"></i><span class="p b">R$63,00</span><i class="pt c"></i><span class="p g">R$77,00</span>
           </li>
           <li class="item rv" data-busca="40 atum atum, cebola e tomate">
-            <b class="nome">40 Atum</b><span class="desc"><span class="tr"> – </span>Atum, cebola e tomate</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
+            <b class="nome"><span class="num">40</span><span class="nm">Atum</span></b><span class="desc"><span class="tr"> – </span>Atum, cebola e tomate</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
           </li>
         </ul>
       </section>
@@ -431,37 +435,37 @@
         <header class="cab rv"><h2 id="t-especiais">Especiais</h2><div class="cols" aria-hidden="true"><span>Brotinho</span><span>Grande</span></div></header>
         <ul class="lista">
           <li class="item rv" data-busca="41 nordestina carne seca temperada com cebola e pimentao cores, palmito, pimentao, mussarela ou catupiry">
-            <b class="nome">41 Nordestina</b><span class="desc"><span class="tr"> – </span>Carne seca temperada com cebola e pimentão cores, palmito, pimentão, mussarela ou catupiry</span><i class="pt"></i><span class="p b">R$79,00</span><i class="pt c"></i><span class="p g">R$95,00</span>
+            <b class="nome"><span class="num">41</span><span class="nm">Nordestina</span></b><span class="desc"><span class="tr"> – </span>Carne seca temperada com cebola e pimentão cores, palmito, pimentão, mussarela ou catupiry</span><i class="pt"></i><span class="p b">R$79,00</span><i class="pt c"></i><span class="p g">R$95,00</span>
           </li>
           <li class="item rv" data-busca="42 peperoni peperoni e mussarela">
-            <b class="nome">42 Peperoni</b><span class="desc"><span class="tr"> – </span>Peperoni e mussarela</span><i class="pt"></i><span class="p b">R$63,00</span><i class="pt c"></i><span class="p g">R$77,00</span>
+            <b class="nome"><span class="num">42</span><span class="nm">Peperoni</span></b><span class="desc"><span class="tr"> – </span>Peperoni e mussarela</span><i class="pt"></i><span class="p b">R$63,00</span><i class="pt c"></i><span class="p g">R$77,00</span>
           </li>
           <li class="item rv" data-busca="43 peito de peru peito de peru e cream cheese">
-            <b class="nome">43 Peito de Peru</b><span class="desc"><span class="tr"> – </span>Peito de peru e cream cheese</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
+            <b class="nome"><span class="num">43</span><span class="nm">Peito de Peru</span></b><span class="desc"><span class="tr"> – </span>Peito de peru e cream cheese</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
           </li>
           <li class="item rv" data-busca="44 peito de peru a moda peito de peru, cream cheese, tomate cereja e manjericao">
-            <b class="nome">44 Peito de Peru à Moda</b><span class="desc"><span class="tr"> – </span>Peito de peru, cream cheese, tomate cereja e manjericão</span><i class="pt"></i><span class="p b">R$63,00</span><i class="pt c"></i><span class="p g">R$77,00</span>
+            <b class="nome"><span class="num">44</span><span class="nm">Peito de Peru à Moda</span></b><span class="desc"><span class="tr"> – </span>Peito de peru, cream cheese, tomate cereja e manjericão</span><i class="pt"></i><span class="p b">R$63,00</span><i class="pt c"></i><span class="p g">R$77,00</span>
           </li>
           <li class="item rv" data-busca="45 maluca mussarela, calabresa, presunto, frango e requeijao">
-            <b class="nome">45 Maluca</b><span class="desc"><span class="tr"> – </span>Mussarela, calabresa, presunto, frango e requeijão<sup class="ast">*</sup></span><i class="pt"></i><span class="p b">R$63,00</span><i class="pt c"></i><span class="p g">R$77,00</span>
+            <b class="nome"><span class="num">45</span><span class="nm">Maluca</span></b><span class="desc"><span class="tr"> – </span>Mussarela, calabresa, presunto, frango e requeijão<sup class="ast">*</sup></span><i class="pt"></i><span class="p b">R$63,00</span><i class="pt c"></i><span class="p g">R$77,00</span>
           </li>
           <li class="item rv" data-busca="46 carne seca carne seca temperada com cebola e pimentao cores, palmito e cebola">
-            <b class="nome">46 Carne Seca</b><span class="desc"><span class="tr"> – </span>Carne seca temperada com cebola e pimentão cores, palmito e cebola</span><i class="pt"></i><span class="p b">R$75,00</span><i class="pt c"></i><span class="p g">R$89,00</span>
+            <b class="nome"><span class="num">46</span><span class="nm">Carne Seca</span></b><span class="desc"><span class="tr"> – </span>Carne seca temperada com cebola e pimentão cores, palmito e cebola</span><i class="pt"></i><span class="p b">R$75,00</span><i class="pt c"></i><span class="p g">R$89,00</span>
           </li>
           <li class="item rv" data-busca="47 sabor tarento mussarela de bufala, tomate seco, parmesao e bacon">
-            <b class="nome">47 Sabor Tarento</b><span class="desc"><span class="tr"> – </span>Mussarela de búfala, tomate seco, parmesão e bacon</span><i class="pt"></i><span class="p b">R$63,00</span><i class="pt c"></i><span class="p g">R$77,00</span>
+            <b class="nome"><span class="num">47</span><span class="nm">Sabor Tarento</span></b><span class="desc"><span class="tr"> – </span>Mussarela de búfala, tomate seco, parmesão e bacon</span><i class="pt"></i><span class="p b">R$63,00</span><i class="pt c"></i><span class="p g">R$77,00</span>
           </li>
           <li class="item rv" data-busca="48 brocolis com bacon brocolis, bacon e mussarela">
-            <b class="nome">48 Brócolis com Bacon <span class="nova">Nova</span></b><span class="desc"><span class="tr"> – </span>Brócolis, bacon e mussarela</span><i class="pt"></i><span class="p b">R$55,00</span><i class="pt c"></i><span class="p g">R$69,00</span>
+            <b class="nome"><span class="num">48</span><span class="nm">Brócolis com Bacon <span class="nova">Nova</span></span></b><span class="desc"><span class="tr"> – </span>Brócolis, bacon e mussarela</span><i class="pt"></i><span class="p b">R$55,00</span><i class="pt c"></i><span class="p g">R$69,00</span>
           </li>
           <li class="item rv" data-busca="50 portuguesa carioca calabresa, mussarela, ovos, tomate, pimentao e cebola">
-            <b class="nome">50 Portuguesa Carioca</b><span class="desc"><span class="tr"> – </span>Calabresa, mussarela, ovos, tomate, pimentão e cebola</span><i class="pt"></i><span class="p b">R$63,00</span><i class="pt c"></i><span class="p g">R$77,00</span>
+            <b class="nome"><span class="num">50</span><span class="nm">Portuguesa Carioca</span></b><span class="desc"><span class="tr"> – </span>Calabresa, mussarela, ovos, tomate, pimentão e cebola</span><i class="pt"></i><span class="p b">R$63,00</span><i class="pt c"></i><span class="p g">R$77,00</span>
           </li>
           <li class="item rv" data-busca="51 nova tarento especial frango ao creme de milho, mussarela e requeijao">
-            <b class="nome">51 Nova Tarento Especial</b><span class="desc"><span class="tr"> – </span>Frango ao creme de milho, mussarela e requeijão<sup class="ast">*</sup></span><i class="pt"></i><span class="p b">R$63,00</span><i class="pt c"></i><span class="p g">R$77,00</span>
+            <b class="nome"><span class="num">51</span><span class="nm">Nova Tarento Especial</span></b><span class="desc"><span class="tr"> – </span>Frango ao creme de milho, mussarela e requeijão<sup class="ast">*</sup></span><i class="pt"></i><span class="p b">R$63,00</span><i class="pt c"></i><span class="p g">R$77,00</span>
           </li>
           <li class="item rv" data-busca="52 monza peito de peru, bacon fatiado, tomate, mussarela e parmesao">
-            <b class="nome">52 Monza</b><span class="desc"><span class="tr"> – </span>Peito de peru, bacon fatiado, tomate, mussarela e parmesão</span><i class="pt"></i><span class="p b">R$63,00</span><i class="pt c"></i><span class="p g">R$77,00</span>
+            <b class="nome"><span class="num">52</span><span class="nm">Monza</span></b><span class="desc"><span class="tr"> – </span>Peito de peru, bacon fatiado, tomate, mussarela e parmesão</span><i class="pt"></i><span class="p b">R$63,00</span><i class="pt c"></i><span class="p g">R$77,00</span>
           </li>
         </ul>
       </section>
@@ -475,28 +479,28 @@
         <header class="cab rv"><h2 id="t-doces">*Doces</h2><div class="cols" aria-hidden="true"><span>Brotinho</span><span>Grande</span></div></header>
         <ul class="lista">
           <li class="item rv" data-busca="53 banana doce de leite, rodelas de banana com canela e acucar">
-            <b class="nome">53 Banana</b><span class="desc"><span class="tr"> – </span>Doce de leite, rodelas de banana com canela e açúcar</span><i class="pt"></i><span class="p b">R$52,00</span><i class="pt c"></i><span class="p g">R$65,00</span>
+            <b class="nome"><span class="num">53</span><span class="nm">Banana</span></b><span class="desc"><span class="tr"> – </span>Doce de leite, rodelas de banana com canela e açúcar</span><i class="pt"></i><span class="p b">R$52,00</span><i class="pt c"></i><span class="p g">R$65,00</span>
           </li>
           <li class="item rv" data-busca="54 romeu e julieta goiabada e mussarela">
-            <b class="nome">54 Romeu e Julieta</b><span class="desc"><span class="tr"> – </span>Goiabada e mussarela</span><i class="pt"></i><span class="p b">R$52,00</span><i class="pt c"></i><span class="p g">R$65,00</span>
+            <b class="nome"><span class="num">54</span><span class="nm">Romeu e Julieta</span></b><span class="desc"><span class="tr"> – </span>Goiabada e mussarela</span><i class="pt"></i><span class="p b">R$52,00</span><i class="pt c"></i><span class="p g">R$65,00</span>
           </li>
           <li class="item rv" data-busca="55 sensacao chocolate e morango">
-            <b class="nome">55 Sensação</b><span class="desc"><span class="tr"> – </span>Chocolate e morango</span><i class="pt"></i><span class="p b">R$52,00</span><i class="pt c"></i><span class="p g">R$65,00</span>
+            <b class="nome"><span class="num">55</span><span class="nm">Sensação</span></b><span class="desc"><span class="tr"> – </span>Chocolate e morango</span><i class="pt"></i><span class="p b">R$52,00</span><i class="pt c"></i><span class="p g">R$65,00</span>
           </li>
           <li class="item rv" data-busca="56 brigadeiro chocolate, granulado e cereja">
-            <b class="nome">56 Brigadeiro</b><span class="desc"><span class="tr"> – </span>Chocolate, granulado e cereja</span><i class="pt"></i><span class="p b">R$52,00</span><i class="pt c"></i><span class="p g">R$65,00</span>
+            <b class="nome"><span class="num">56</span><span class="nm">Brigadeiro</span></b><span class="desc"><span class="tr"> – </span>Chocolate, granulado e cereja</span><i class="pt"></i><span class="p b">R$52,00</span><i class="pt c"></i><span class="p g">R$65,00</span>
           </li>
           <li class="item rv" data-busca="57 m&amp;m&#x27;s chocolate e confeito de chocolate m&amp;m&#x27;s">
-            <b class="nome">57 M&amp;M&#x27;s</b><span class="desc"><span class="tr"> – </span>Chocolate e confeito de chocolate M&amp;M&#x27;s</span><i class="pt"></i><span class="p b">R$55,00</span><i class="pt c"></i><span class="p g">R$69,00</span>
+            <b class="nome"><span class="num">57</span><span class="nm">M&amp;M&#x27;s</span></b><span class="desc"><span class="tr"> – </span>Chocolate e confeito de chocolate M&amp;M&#x27;s</span><i class="pt"></i><span class="p b">R$55,00</span><i class="pt c"></i><span class="p g">R$69,00</span>
           </li>
           <li class="item rv" data-busca="58 dois amores chocolate ao leite e chocolate branco">
-            <b class="nome">58 Dois Amores</b><span class="desc"><span class="tr"> – </span>Chocolate ao leite e chocolate branco</span><i class="pt"></i><span class="p b">R$52,00</span><i class="pt c"></i><span class="p g">R$65,00</span>
+            <b class="nome"><span class="num">58</span><span class="nm">Dois Amores</span></b><span class="desc"><span class="tr"> – </span>Chocolate ao leite e chocolate branco</span><i class="pt"></i><span class="p b">R$52,00</span><i class="pt c"></i><span class="p g">R$65,00</span>
           </li>
           <li class="item rv" data-busca="59 nutella nutella, morango e leite ninho">
-            <b class="nome">59 Nutella</b><span class="desc"><span class="tr"> – </span>Nutella, morango e Leite Ninho</span><i class="pt"></i><span class="p b">R$75,00</span><i class="pt c"></i><span class="p g">R$89,00</span>
+            <b class="nome"><span class="num">59</span><span class="nm">Nutella</span></b><span class="desc"><span class="tr"> – </span>Nutella, morango e Leite Ninho</span><i class="pt"></i><span class="p b">R$75,00</span><i class="pt c"></i><span class="p g">R$89,00</span>
           </li>
           <li class="item rv" data-busca="60 banana nevada especial banana, chocolate branco gratinado e um toque de acucar">
-            <b class="nome">60 Banana Nevada Especial</b><span class="desc"><span class="tr"> – </span>Banana, chocolate branco gratinado e um toque de açúcar</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
+            <b class="nome"><span class="num">60</span><span class="nm">Banana Nevada Especial</span></b><span class="desc"><span class="tr"> – </span>Banana, chocolate branco gratinado e um toque de açúcar</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
           </li>
         </ul>
         <p class="obs rv">*Todas as pizzas doces são servidas frias.</p>
