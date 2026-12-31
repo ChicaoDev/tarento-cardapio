@@ -15,6 +15,8 @@ import unicodedata
 
 VALIDO = "Cardápio válido a partir de janeiro de 2027."
 REQUEIJAO = "Requeijão da casa."
+# Muda esta chave quando houver novidades novas: o modal volta a aparecer uma vez para todos.
+NOVIDADES_VERSAO = "2027-01"
 
 # (número, nome, descrição, broto, grande, nova)
 DADOS = [
@@ -38,6 +40,7 @@ DADOS = [
         ("16", "Toscana", "Calabresa fatiada, cebola, mussarela e bacon", 58, 73),
         ("17", "Mexicana", "Calabresa, cebola, bacon e pimenta", 52, 65),
         ("18", "Calabresa Especial", "Calabresa fatiada e mussarela", 55, 69),
+        ("02", "Calagrete", "Calabresa moída, tomate e cebola picados e requeijão*", 55, 69, True),
     ]),
     ("presunto", "Presunto", [
         ("19", "Portuguesa", "Presunto, ovos, cebola e mussarela", 58, 73),
@@ -60,6 +63,7 @@ DADOS = [
         ("31", "Rúcula", "Mussarela de búfala, tomate seco e rúcula", 58, 73),
         ("33", "Abobrinha", "Abobrinha, mussarela e parmesão", 55, 69),
         ("34", "Berinjela", "Mussarela, berinjela e parmesão", 55, 69),
+        ("49", "Delicata", "Milho, palmito, tomate cereja e mussarela", 55, 69, True),
     ]),
     ("lombo", "Lombo", [
         ("35", "Lombinho", "Lombo, mussarela e tomate", 55, 69),
@@ -93,6 +97,7 @@ DADOS = [
         ("58", "Dois Amores", "Chocolate ao leite e chocolate branco", 52, 65),
         ("59", "Nutella", "Nutella, morango e Leite Ninho", 75, 89),
         ("60", "Banana Nevada Especial", "Banana, chocolate branco gratinado e um toque de açúcar", 58, 73),
+        ("61", "Merengue Tarento", "Chocolate branco, morango e suspiro", 58, 73, True),
     ]),
 ]
 
@@ -208,7 +213,7 @@ def item_html(i, it):
     num, nome, desc, broto, grande = it[:5]
     nova = len(it) > 5 and it[5]
     tag = ' <span class="nova">Nova</span>' if nova else ""
-    return f"""          <li class="item rv{" tem-nova" if nova else ""}" data-busca="{esc(busca(num, nome, desc))}">
+    return f"""          <li class="item rv{" tem-nova" if nova else ""}" id="sabor-{num}" data-busca="{esc(busca(num, nome, desc))}">
             <b class="nome"><span class="num">{num}</span><span class="nm">{esc(nome)}{tag}</span></b><span class="desc"><span class="tr"> – </span>{desc_html(desc)}</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>{broto}<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>{grande}<span class="cent">,00</span></span>
           </li>"""
 
@@ -242,6 +247,17 @@ def painel_html(n, ids, faixa, faixa_dk):
 {corpo}{req}
       <div class="faixa-lj rv">{linhas}{dk}</div>
     </article>"""
+
+
+def novidades_html():
+    """Itens do modal de novidades: todos os sabores marcados como nova."""
+    out = []
+    for sid, titulo, itens in DADOS:
+        for it in itens:
+            if len(it) > 5 and it[5]:
+                num, nome, desc, broto, grande = it[:5]
+                out.append(f"""        <li><a href="#sabor-{num}" data-sabor="sabor-{num}"><span class="num">{num}</span><span class="nv-txt"><b>{esc(nome)}</b><small>{desc_html(desc)}</small></span><span class="nv-p"><span class="rs">R$</span>{grande}<small>grande</small></span></a></li>""")
+    return "\n".join(out)
 
 
 def doces_html():
@@ -322,6 +338,8 @@ def main():
            .replace("%%PAINEL1%%", p1)
            .replace("%%PAINEL2%%", p2)
            .replace("%%DOCES%%", doces_html())
+           .replace("%%NOVIDADES%%", novidades_html())
+           .replace("%%NOVIDADES_VERSAO%%", NOVIDADES_VERSAO)
            .replace("%%BORDAS%%", bordas_html())
            .replace("%%HORARIO%%", horario_html())
            .replace("%%CHIPS%%", chips_html())
