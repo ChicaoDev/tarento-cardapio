@@ -15,8 +15,6 @@ import unicodedata
 
 VALIDO = "Cardápio válido a partir de janeiro de 2027."
 REQUEIJAO = "Requeijão da casa."
-# Muda esta chave quando houver novidades novas: o modal volta a aparecer uma vez para todos.
-NOVIDADES_VERSAO = "2027-01"
 
 # (número, nome, descrição, broto, grande, nova)
 DADOS = [
@@ -256,7 +254,7 @@ def novidades_html():
         for it in itens:
             if len(it) > 5 and it[5]:
                 num, nome, desc, broto, grande = it[:5]
-                out.append(f"""        <li><a href="#sabor-{num}" data-sabor="sabor-{num}"><span class="num">{num}</span><span class="nv-txt"><b>{esc(nome)}</b><small>{desc_html(desc)}</small></span><span class="nv-p"><span class="rs">R$</span>{grande}<small>grande</small></span></a></li>""")
+                out.append(f"""        <li><a href="#sabor-{num}" data-sabor="sabor-{num}"><span class="num">{num}</span><span class="nv-txt"><b>{esc(nome)}</b><small>{esc(desc.replace("*", ""))}</small></span><span class="nv-p"><span class="rs">R$</span>{grande}<small>grande</small></span></a></li>""")
     return "\n".join(out)
 
 
@@ -339,7 +337,6 @@ def main():
            .replace("%%PAINEL2%%", p2)
            .replace("%%DOCES%%", doces_html())
            .replace("%%NOVIDADES%%", novidades_html())
-           .replace("%%NOVIDADES_VERSAO%%", NOVIDADES_VERSAO)
            .replace("%%BORDAS%%", bordas_html())
            .replace("%%HORARIO%%", horario_html())
            .replace("%%CHIPS%%", chips_html())
