@@ -209,7 +209,7 @@ def item_html(i, it):
     nova = len(it) > 5 and it[5]
     tag = ' <span class="nova">Nova</span>' if nova else ""
     return f"""          <li class="item rv{" tem-nova" if nova else ""}" data-busca="{esc(busca(num, nome, desc))}">
-            <b class="nome"><span class="num">{num}</span><span class="nm">{esc(nome)}{tag}</span></b><span class="desc"><span class="tr"> – </span>{desc_html(desc)}</span><i class="pt"></i><span class="p b">R${broto}<span class="cent">,00</span></span><i class="pt c"></i><span class="p g">R${grande}<span class="cent">,00</span></span>
+            <b class="nome"><span class="num">{num}</span><span class="nm">{esc(nome)}{tag}</span></b><span class="desc"><span class="tr"> – </span>{desc_html(desc)}</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>{broto}<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>{grande}<span class="cent">,00</span></span>
           </li>"""
 
 
