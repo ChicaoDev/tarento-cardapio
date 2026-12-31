@@ -22,7 +22,7 @@ DADOS = [
         ("01", "Mussarela", "Mussarela, tomate e azeitonas", 52, 65),
         ("03", "2 Queijos", "Mussarela, catupiry e tomate", 58, 73),
         ("04", "3 Queijos", "Mussarela, catupiry e provolone", 63, 77),
-        ("05", "Champignon", "Champignon, mussarela e catupiry", 58, 73),
+        ("05", "Champignon", "Champignon, mussarela e requeijão*", 58, 73),
         ("06", "4 Queijos", "Mussarela, catupiry, parmesão e provolone", 75, 89),
         ("07", "Marguerita", "Mussarela, parmesão, manjericão e tomate", 58, 73),
         ("08", "Bacon", "Mussarela, bacon e tomate", 55, 69),
