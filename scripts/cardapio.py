@@ -41,7 +41,7 @@ DADOS = [
     ]),
     ("presunto", "Presunto", [
         ("19", "Portuguesa", "Presunto, ovos, cebola e mussarela", 58, 73),
-        ("20", "Francesa", "Presunto, ovos, milho e catupiry", 58, 73),
+        ("20", "Francesa", "Presunto, ovos, milho e requeijão*", 58, 73),
         ("21", "Bauru", "Presunto, mussarela e tomate", 55, 69),
     ]),
     ("frango", "Frango", [
@@ -63,7 +63,7 @@ DADOS = [
     ]),
     ("lombo", "Lombo", [
         ("35", "Lombinho", "Lombo, mussarela e tomate", 55, 69),
-        ("36", "Nova Milão", "Lombo, palmito e catupiry", 55, 69),
+        ("36", "Nova Milão", "Lombo, palmito e requeijão*", 55, 69),
     ]),
     ("atum", "Atum", [
         ("37", "Atum Especial", "Atum, mussarela e cebola", 63, 77),
