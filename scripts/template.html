@@ -265,23 +265,29 @@
     @keyframes pulso{0%,100%{transform:none}50%{transform:scale(1.04)}}
 
     /* ---------- página de promoções ---------- */
-    .topo-promo{display:flex;align-items:center;justify-content:space-between;max-width:760px;margin:0 auto;padding:12px 12px 0}
-    .topo-promo .voltar{display:inline-flex;align-items:center;gap:4px;color:#fff;text-decoration:none;font-weight:500;font-size:16px;letter-spacing:.08em;text-transform:uppercase}
-    .topo-promo .voltar svg{width:20px;height:20px;color:var(--laranja)}
-    .topo-promo img{width:62px;filter:drop-shadow(1px 0 0 #fff) drop-shadow(-1px 0 0 #fff) drop-shadow(0 1px 0 #fff) drop-shadow(0 -1px 0 #fff)}
+    .topo-promo{position:sticky;top:0;z-index:50;background:var(--azul-esc);border-bottom:2px solid var(--laranja)}
+    .topo-promo .in{position:relative;max-width:760px;margin:0 auto;height:48px;display:flex;align-items:center;justify-content:center}
+    .topo-promo .voltar{position:absolute;left:4px;top:0;bottom:0;display:inline-flex;align-items:center;gap:2px;padding:0 10px;color:#fff;text-decoration:none;
+      font-weight:500;font-size:15px;letter-spacing:.08em;text-transform:uppercase}
+    .topo-promo .voltar svg{width:18px;height:18px;color:var(--laranja)}
+    .topo-promo img{height:36px;width:auto}
+    .pg-promo main .painel{margin-top:30px;padding-top:36px}
+    .pg-promo .painel::after{height:14px}
+    .pg-promo .promo-regras{font-size:14.5px;line-height:1.4}
+    .pg-promo .faixa-lj{margin-top:16px}
     .promo-cab{text-align:center;padding-top:6px}
-    .promo-cab h1{font-family:var(--slab);font-weight:400;color:var(--laranja);font-size:clamp(28px,8.4vw,46px);line-height:1.05;text-transform:uppercase}
-    .promo-cab .preco{display:inline-flex;align-items:baseline;gap:4px;margin-top:10px;font-family:var(--slab);font-size:clamp(54px,17vw,88px);line-height:1;color:#fff;
+    .promo-cab h1{font-family:var(--slab);font-weight:400;color:var(--laranja);font-size:clamp(24px,7vw,40px);line-height:1.05;text-transform:uppercase}
+    .promo-cab .preco{display:inline-flex;align-items:baseline;gap:4px;margin-top:4px;font-family:var(--slab);font-size:clamp(46px,14vw,80px);line-height:1;color:#fff;
       text-shadow:0 4px 0 var(--azul-esc)}
     .promo-cab .preco small{font-size:.38em;color:var(--laranja)}
     .promo-cab .sub{margin-top:6px;font-weight:500;font-size:17px;letter-spacing:.1em;text-transform:uppercase;color:var(--cinza)}
-    .dias{display:flex;justify-content:center;gap:8px;margin-top:16px}
-    .dias span{min-width:62px;padding:7px 10px 6px;border:2px solid var(--laranja);border-radius:4px;font-weight:700;font-size:17px;letter-spacing:.08em;text-transform:uppercase}
+    .dias{display:flex;justify-content:center;gap:8px;margin-top:10px}
+    .dias span{min-width:58px;padding:5px 10px 4px;border:2px solid var(--laranja);border-radius:4px;font-weight:700;font-size:17px;letter-spacing:.08em;text-transform:uppercase}
     .dias span.hoje{background:var(--laranja);color:var(--tinta)}
-    .status{min-height:24px;margin-top:10px;font-family:var(--slab2);font-weight:700;font-size:19px}
+    .status{min-height:24px;margin-top:6px;font-family:var(--slab2);font-weight:700;font-size:19px}
     .status.sim{color:#7EE2A8}
-    .promo-lista{list-style:none;margin-top:18px;border-top:3px dotted rgba(255,255,255,.7)}
-    .promo-lista li{display:flex;align-items:center;gap:12px;padding:14px 2px;border-bottom:3px dotted rgba(255,255,255,.7)}
+    .promo-lista{list-style:none;margin-top:12px;border-top:3px dotted rgba(255,255,255,.7)}
+    .promo-lista li{display:flex;align-items:center;gap:12px;padding:10px 2px;border-bottom:3px dotted rgba(255,255,255,.7)}
     .promo-lista .txt{flex:1;min-width:0}
     .promo-lista b{display:block;font-weight:700;font-size:21px;line-height:1.1;letter-spacing:.02em;text-transform:uppercase}
     .promo-lista small{display:block;margin-top:3px;font-weight:300;font-size:16.5px;color:#E6ECF2;line-height:1.25}
@@ -289,7 +295,7 @@
     .promo-lista .de{display:block;font-size:15px;color:var(--cinza);text-decoration:line-through;text-decoration-color:var(--laranja);text-decoration-thickness:2px}
     .promo-lista .por{display:block;margin-top:3px;font-weight:700;font-size:26px;font-variant-numeric:tabular-nums}
     .promo-lista .por .rs{font-size:.6em;color:var(--laranja);margin-right:1px}
-    .promo-regras{list-style:none;margin:18px 0 0;text-align:center;font-size:15.5px;letter-spacing:.06em;text-transform:uppercase;color:#fff;line-height:1.5}
+    .promo-regras{list-style:none;margin:14px 0 0;text-align:center;font-size:15.5px;letter-spacing:.06em;text-transform:uppercase;color:#fff;line-height:1.5}
   </style>
 </head>
 <body>

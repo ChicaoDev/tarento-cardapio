@@ -351,10 +351,12 @@ def promo_html():
         lis.append(f"""          <li><span class="txt"><b>{esc(nome)}{tag}</b><small>{esc(desc)}</small></span><span class="vl"><span class="de">de R$ {reais(de)}</span><span class="por"><span class="rs">R$</span>{PROMO_PRECO}</span></span></li>""")
     dias = "".join(f'<span data-dia="{d}">{DIAS[d][:3]}</span>' for d in PROMO_DIAS)
     regras = "".join(f"<li>{esc(r)}</li>" for r in PROMO_REGRAS)
-    return f"""  <div class="topo-promo">
+    return f"""  <nav class="topo-promo" aria-label="Navegação">
+    <div class="in">
     <a class="voltar" href="./"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg>Cardápio</a>
     <img src="./assets/escudo.webp" width="440" height="585" alt="O sabor Tarento">
-  </div>
+    </div>
+  </nav>
   <main>
     <article class="painel">
       <div class="moldura" aria-hidden="true"><span class="canto a"></span><span class="canto b"></span><span class="canto c"></span><span class="canto d"></span></div>
@@ -400,7 +402,7 @@ def promo_pagina(tpl):
                   f'<meta name="description" content="Promoção da semana da Tarento Pizzaria: pizza grande por R$ {PROMO_PRECO} de terça a quinta-feira.">', head)
     head = head.replace('content="Tarento Pizzaria - Cardápio"', 'content="Tarento Pizzaria - Promoções"')
     pedidos = tpl[tpl.index("  <!--PEDIDOS-->"):tpl.index("<!--/PEDIDOS-->") + len("<!--/PEDIDOS-->")]
-    return f"{head}</head>\n<body>\n{promo_html()}\n\n{pedidos}\n</body>\n</html>\n"
+    return f"{head}</head>\n<body class=\"pg-promo\">\n{promo_html()}\n\n{pedidos}\n</body>\n</html>\n"
 
 
 def main():
