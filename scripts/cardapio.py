@@ -99,6 +99,20 @@ DADOS = [
     ]),
 ]
 
+# Promoção da semana (página promocoes.html). Cada item: (nome, descrição, sabores do cardápio).
+# O preço "de" é o da grande mais cara entre os sabores (regra do meio a meio).
+PROMO_PRECO = "59,99"
+PROMO_DIAS = [2, 3, 4]  # 0 = domingo
+PROMO_ITENS = [
+    ("Calabresa", "Calabresa e cebola", ["Calabresa"]),
+    ("Meia calabresa e meia mussarela", "Metade calabresa e cebola, metade mussarela, tomate e azeitonas", ["Calabresa", "Mussarela"]),
+    ("Franqueijão", "Frango e requeijão da casa", ["Franqueijão"]),
+]
+PROMO_REGRAS = [
+    "Válida de terça a quinta-feira, só para pizza grande.",
+    "Não acumulativa com outras promoções.",
+]
+
 NOTAS = {
     "doces": "Todas as pizzas doces são servidas frias.",
 }
@@ -211,8 +225,8 @@ def item_html(i, it):
     num, nome, desc, broto, grande = it[:5]
     nova = len(it) > 5 and it[5]
     tag = ' <span class="nova">Nova</span>' if nova else ""
-    return f"""          <li class="item rv{" tem-nova" if nova else ""}" id="sabor-{num}" data-busca="{esc(busca(num, nome, desc))}">
-            <b class="nome"><span class="num">{num}</span><span class="nm">{esc(nome)}{tag}</span></b><span class="desc"><span class="tr"> – </span>{desc_html(desc)}</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>{broto}<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>{grande}<span class="cent">,00</span></span>
+    return f"""          <li class="item rv{" tem-nova" if nova else ""}" id="sabor-{num}" data-busca="{esc(busca(nome, desc))}">
+            <b class="nome"><span class="nm">{esc(nome)}{tag}</span></b><span class="desc"><span class="tr"> – </span>{desc_html(desc)}</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>{broto}<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>{grande}<span class="cent">,00</span></span>
           </li>"""
 
 
@@ -254,7 +268,7 @@ def novidades_html():
         for it in itens:
             if len(it) > 5 and it[5]:
                 num, nome, desc, broto, grande = it[:5]
-                out.append(f"""        <li><a href="#sabor-{num}" data-sabor="sabor-{num}"><span class="num">{num}</span><span class="nv-txt"><b>{esc(nome)}</b><small>{esc(desc.replace("*", ""))}</small></span><span class="nv-p"><span class="rs">R$</span>{grande}<small>grande</small></span></a></li>""")
+                out.append(f"""        <li><a href="#sabor-{num}" data-sabor="sabor-{num}"><span class="nv-txt"><b>{esc(nome)}</b><small>{esc(desc.replace("*", ""))}</small></span><span class="nv-p"><span class="rs">R$</span>{grande}<small>grande</small></span></a></li>""")
     return "\n".join(out)
 
 
@@ -327,6 +341,68 @@ def jsonld():
     return json.dumps(d, ensure_ascii=False, separators=(",", ":"))
 
 
+def promo_html():
+    grande = {it[1]: it[4] for _, _, itens in DADOS for it in itens}
+    nova = {it[1] for _, _, itens in DADOS for it in itens if len(it) > 5 and it[5]}
+    lis = []
+    for nome, desc, sabores in PROMO_ITENS:
+        de = max(grande[x] for x in sabores)
+        tag = ' <span class="nova">Nova</span>' if sabores == [nome] and nome in nova else ""
+        lis.append(f"""          <li><span class="txt"><b>{esc(nome)}{tag}</b><small>{esc(desc)}</small></span><span class="vl"><span class="de">de R$ {reais(de)}</span><span class="por"><span class="rs">R$</span>{PROMO_PRECO}</span></span></li>""")
+    dias = "".join(f'<span data-dia="{d}">{DIAS[d][:3]}</span>' for d in PROMO_DIAS)
+    regras = "".join(f"<li>{esc(r)}</li>" for r in PROMO_REGRAS)
+    return f"""  <div class="topo-promo">
+    <a class="voltar" href="./"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg>Cardápio</a>
+    <img src="./assets/escudo.webp" width="440" height="585" alt="O sabor Tarento">
+  </div>
+  <main>
+    <article class="painel">
+      <div class="moldura" aria-hidden="true"><span class="canto a"></span><span class="canto b"></span><span class="canto c"></span><span class="canto d"></span></div>
+      <div class="fita"><span>Promoção</span></div>
+      <div class="promo-cab">
+        <h1>Pizza grande</h1>
+        <p class="preco"><small>R$</small>{PROMO_PRECO}</p>
+        <p class="sub">Escolha um destes sabores</p>
+        <div class="dias" id="dias">{dias}</div>
+        <p class="status" id="status" aria-live="polite"></p>
+      </div>
+      <ul class="promo-lista">
+{chr(10).join(lis)}
+      </ul>
+      <ul class="promo-regras">{regras}</ul>
+      <div class="faixa-lj"><span>Peça pelo WhatsApp ou pelo Menu Dino</span><span class="dk">Taxa de entrega dentro do condomínio de R$ 2,00.</span></div>
+    </article>
+  </main>
+  <script>
+  (function(){{
+    var DIAS = {json.dumps(PROMO_DIAS)};
+    var nomes = ['domingo','segunda-feira','terça-feira','quarta-feira','quinta-feira','sexta-feira','sábado'];
+    var hoje;
+    try {{ hoje = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(new Intl.DateTimeFormat('en-US', {{weekday: 'short', timeZone: 'America/Sao_Paulo'}}).format(new Date())); }}
+    catch (e) {{ hoje = new Date().getDay(); }}
+    document.querySelectorAll('#dias span').forEach(function(s){{ if (+s.dataset.dia === hoje) s.classList.add('hoje'); }});
+    var st = document.getElementById('status');
+    if (DIAS.indexOf(hoje) >= 0) {{ st.textContent = 'Hoje tem promoção!'; st.classList.add('sim'); }}
+    else {{
+      var d = hoje; do {{ d = (d + 1) % 7; }} while (DIAS.indexOf(d) < 0);
+      st.textContent = 'A promoção volta na ' + nomes[d] + '.';
+    }}
+  }})();
+  </script>"""
+
+
+def promo_pagina(tpl):
+    """Monta promocoes.html com o mesmo head, CSS e botões de pedido do cardápio."""
+    head = tpl[:tpl.index("</head>")]
+    head = re.sub(r'\s*<script type="application/ld\+json">.*?</script>', "", head)
+    head = head.replace("<title>Tarento Pizzaria - Cardápio</title>", "<title>Tarento Pizzaria - Promoções</title>")
+    head = re.sub(r'<meta name="description" content="[^"]*">',
+                  f'<meta name="description" content="Promoção da semana da Tarento Pizzaria: pizza grande por R$ {PROMO_PRECO} de terça a quinta-feira.">', head)
+    head = head.replace('content="Tarento Pizzaria - Cardápio"', 'content="Tarento Pizzaria - Promoções"')
+    pedidos = tpl[tpl.index("  <!--PEDIDOS-->"):tpl.index("<!--/PEDIDOS-->") + len("<!--/PEDIDOS-->")]
+    return f"{head}</head>\n<body>\n{promo_html()}\n\n{pedidos}\n</body>\n</html>\n"
+
+
 def main():
     tpl = open(os.path.join(AQUI, "template.html"), encoding="utf-8").read()
     p1 = painel_html(1, *PAINEIS[0])
@@ -352,6 +428,10 @@ def main():
         assert "%%" not in pagina, re.findall(r"%%\w+%%", pagina)
         with open(os.path.join(RAIZ, nome), "w", encoding="utf-8") as f:
             f.write(pagina)
+    promo = promo_pagina(tpl)
+    assert "%%" not in promo, re.findall(r"%%\w+%%", promo)
+    with open(os.path.join(RAIZ, "promocoes.html"), "w", encoding="utf-8") as f:
+        f.write(promo)
     print(f"index.html gerado: {total} sabores, {len(BORDAS)} bordas")
 
 

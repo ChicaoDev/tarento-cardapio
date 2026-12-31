@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tarento Pizzaria - Promoções</title>
+  <meta name="description" content="Promoção da semana da Tarento Pizzaria: pizza grande por R$ 59,99 de terça a quinta-feira.">
+  <meta name="theme-color" content="#354D65">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta property="og:title" content="Tarento Pizzaria - Promoções">
+  <meta property="og:description" content="Confira nosso cardápio com pizzas deliciosas e preços especiais.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="/assets/og.jpg">
+  <link rel="icon" type="image/png" sizes="64x64" href="./assets/favicon.png">
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Montserrat:wght@600;800&family=Barlow+Condensed:wght@300;400;500;700&family=Zilla+Slab:wght@700&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add('js')</script>
+  <style>
+    :root{
+      --azul:#354D65; --azul-esc:#2B3F54; --laranja:#F7992A; --laranja-esc:#D57E1C; --tinta:#231F20; --cinza:#B4C0CC;
+      --slab:'Alfa Slab One',Georgia,serif;
+      --slab2:'Zilla Slab',Georgia,serif;
+      --din:'Barlow Condensed','Arial Narrow',sans-serif;
+    }
+    *{margin:0;padding:0;box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:56px}
+    body{background:var(--azul);color:#fff;font-family:var(--din);font-size:17px;line-height:1.3;padding-bottom:40px;overflow-x:hidden}
+    img{display:block;max-width:100%;height:auto}
+    a{color:inherit}
+
+    /* ---------- capa (página 1 do folheto) ---------- */
+    .capa{position:relative;overflow:hidden;text-align:center;padding:18px 16px 20px;
+      background:var(--azul) url(./assets/fundo.webp) center top/min(100%,680px) auto repeat}
+    .marca{width:min(44vw,340px);margin:0 auto}
+    .escudo{width:64%;margin:0 auto;filter:drop-shadow(2px 0 0 #fff) drop-shadow(-2px 0 0 #fff) drop-shadow(0 2px 0 #fff) drop-shadow(0 -2px 0 #fff)}
+    .pizza{position:relative;margin-top:5%}
+    /* fumaça saindo da pizza (logo atual) */
+    .fumaca{position:absolute;left:6%;width:88%;top:2%;height:62%;overflow:visible;pointer-events:none}
+    .fumaca path{fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;opacity:0;filter:blur(1.6px);
+      transform-box:fill-box;transform-origin:50% 100%;animation:fumaca 5.5s ease-out infinite}
+    .fumaca path:nth-child(2){animation-delay:1.1s}
+    .fumaca path:nth-child(3){animation-delay:2.2s}
+    .fumaca path:nth-child(4){animation-delay:3.3s}
+    .fumaca path:nth-child(5){animation-delay:4.4s}
+    @keyframes fumaca{0%{opacity:0;transform:translateY(16px) scaleY(.6)}30%{opacity:.42}70%{opacity:.18}
+      100%{opacity:0;transform:translateY(-16px) scaleY(1.15) translateX(5px)}}
+
+    /* logo novo (teste) */
+    .marca.logo-novo{width:min(78vw,320px)}
+    .marca.logo-novo svg.escudo-novo{width:58%;margin:0 auto;display:block;overflow:visible;filter:drop-shadow(0 10px 18px rgba(10,18,28,.45))}
+    .vapor path{animation:vapor 3s ease-in-out infinite}
+    .vapor path:nth-child(2){animation-delay:.5s}
+    .vapor path:nth-child(3){animation-delay:1s}
+    @keyframes vapor{0%,100%{opacity:1;transform:translateY(0)}50%{opacity:.35;transform:translateY(-6px)}}
+    .nome-novo{font-family:'Montserrat',sans-serif;font-weight:800;font-size:clamp(40px,13vw,64px);line-height:1;letter-spacing:.01em;margin-top:12px;
+      text-shadow:0 3px 10px rgba(10,18,28,.45)}
+    .sub-novo{font-family:'Montserrat',sans-serif;font-weight:600;font-size:clamp(17px,5.4vw,26px);letter-spacing:.32em;text-indent:.32em;color:#D4AF37;margin-top:4px}
+    .marca.logo-novo .pizza{margin-top:4%;width:92%;margin-left:auto;margin-right:auto}
+
+    .tel{position:relative;display:block;width:min(calc(100vw - 72px),410px);margin:-3% auto 0;text-decoration:none;color:var(--tinta);z-index:1}
+    .tel .corpo{position:relative;display:block;background:var(--laranja);padding:7px 10px 8px;z-index:1}
+    .tel::before,.tel::after{content:"";position:absolute;bottom:-12px;width:34px;height:70%;background:var(--laranja-esc);z-index:0}
+    .tel::before{left:-22px;clip-path:polygon(0 0,100% 0,100% 100%,0 100%,38% 50%)}
+    .tel::after{right:-22px;clip-path:polygon(0 0,100% 0,62% 50%,100% 100%,0 100%)}
+    .tel b{display:block;font-family:var(--slab);font-weight:400;font-size:clamp(32px,10vw,46px);line-height:1.05;letter-spacing:.01em}
+    .tel small{display:flex;align-items:center;justify-content:center;gap:4px;font-family:var(--slab2);font-weight:700;font-size:clamp(13px,3.9vw,17px);white-space:nowrap}
+    .tel small svg{width:1.05em;height:1.05em;flex:none}
+    .end{font-family:var(--slab2);font-weight:700;font-size:clamp(20px,6vw,26px);line-height:1.2;margin-top:12px;text-shadow:0 1px 3px rgba(20,30,42,.6)}
+    .chave{position:relative;margin:14px auto 0;padding:4px 30px;max-width:560px}
+    .chave > svg{position:absolute;top:0;width:16px;height:100%;color:var(--laranja);overflow:visible}
+    .chave > svg.ce{left:0}
+    .chave > svg.cd{right:0;transform:scaleX(-1)}
+    .capa .chave p{font-family:var(--slab2);font-weight:700;font-size:clamp(15px,4.4vw,19px);line-height:1.25;letter-spacing:.02em}
+    .valido{margin-top:12px;color:var(--cinza);font-size:14px;letter-spacing:.1em;text-transform:uppercase}
+
+    /* dica de rolagem no fim da capa */
+    .dica{display:inline-flex;align-items:center;gap:6px;margin-top:12px;padding:6px 14px 5px 16px;border-radius:999px;
+      background:rgba(43,63,84,.9);border:2px solid var(--laranja);color:#fff;text-decoration:none;
+      font-family:var(--din);font-weight:700;font-size:14px;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;box-shadow:0 4px 12px rgba(0,0,0,.3)}
+    .dica svg{width:18px;height:18px;flex:none;color:var(--laranja);animation:pula 1.5s ease-in-out infinite}
+    @keyframes pula{0%,100%{transform:translateY(-1px)}50%{transform:translateY(4px)}}
+    @media (prefers-reduced-motion:reduce){.dica svg{animation:none}}
+
+    /* entrada da capa */
+    .js .capa .e{opacity:0;animation:sobe .8s cubic-bezier(.2,.75,.2,1) both;animation-delay:calc(var(--d,0) * 1ms)}
+    .js .capa .escudo.e{animation-name:cai;animation-duration:1s}
+    @keyframes sobe{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+    @keyframes cai{0%{opacity:0;transform:translateY(-30px) scale(.94)}100%{opacity:1;transform:none}}
+
+    /* ---------- barra de categorias ---------- */
+    .cats{position:sticky;top:0;z-index:50;background:var(--azul-esc);border-bottom:2px solid var(--laranja)}
+    .cats .in{max-width:760px;margin:0 auto;display:flex;align-items:center}
+    .lupa,.fecha{flex:none;width:46px;height:46px;border:0;background:none;color:#fff;display:grid;place-items:center;cursor:pointer}
+    .lupa svg,.fecha svg{width:21px;height:21px}
+    .chips{flex:1;display:flex;overflow-x:auto;scrollbar-width:none;scroll-behavior:smooth}
+    .chips::-webkit-scrollbar{display:none}
+    .chips a{flex:none;padding:13px 11px 11px;font-weight:500;font-size:16px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;
+      color:#fff;border-bottom:3px solid transparent;transition:color .2s,border-color .2s}
+    .chips a.ativo{color:var(--laranja);border-color:var(--laranja)}
+    .busca{display:none;flex:1;align-items:center;padding-left:10px}
+    .busca input{flex:1;min-width:0;height:36px;border:0;border-radius:4px;padding:0 10px;font:500 18px var(--din);letter-spacing:.04em;
+      text-transform:uppercase;background:#fff;color:var(--tinta);outline:none}
+    .busca input::placeholder{text-transform:none;color:#7A8794;letter-spacing:.02em}
+    .busca input::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none}
+    .cats.buscando .chips,.cats.buscando .lupa{display:none}
+    .cats.buscando .busca{display:flex}
+    .resultado{display:none;text-align:center;padding:18px 0 0;font-size:17px;letter-spacing:.08em;text-transform:uppercase;color:var(--cinza)}
+    body.filtrando .resultado{display:block}
+    .oculto{display:none!important}
+
+    /* ---------- páginas com moldura ---------- */
+    main{max-width:760px;margin:0 auto;padding:0 12px}
+    .painel{position:relative;margin:46px 0 0;padding:44px 18px 0}
+    .moldura{position:absolute;inset:0;box-shadow:inset 0 0 0 2px #fff;overflow:hidden;pointer-events:none;z-index:2}
+    .canto{position:absolute;width:44px;height:44px;border-radius:50%;background:var(--azul);box-shadow:inset 0 0 0 2px #fff;z-index:1}
+    .canto.a{left:-22px;top:-22px}.canto.b{right:-22px;top:-22px}.canto.c{left:-22px;bottom:-22px}.canto.d{right:-22px;bottom:-22px}
+    .fita{position:absolute;left:50%;top:0;transform:translate(-50%,-50%);z-index:3;width:min(64%,270px)}
+    .fita::before,.fita::after{content:"";position:absolute;top:22%;width:22px;height:90%;background:var(--laranja-esc)}
+    .fita::before{left:-14px;clip-path:polygon(0 0,100% 0,100% 100%,0 100%,45% 50%)}
+    .fita::after{right:-14px;clip-path:polygon(0 0,100% 0,55% 50%,100% 100%,0 100%)}
+    .fita span{position:relative;z-index:1;display:block;background:var(--laranja);color:var(--azul);text-align:center;
+      font-family:var(--slab);font-size:26px;line-height:1;padding:7px 0 8px;letter-spacing:.32em;text-indent:.32em;
+      box-shadow:inset 0 0 0 2px rgba(255,255,255,.25)}
+    .secao{padding-top:22px}
+    .secao:first-of-type{padding-top:8px}
+    .cab{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;margin-bottom:6px}
+    .cab h2{min-width:0;font-family:var(--slab);font-weight:400;font-size:clamp(18px,5.4vw,26px);line-height:1;color:var(--laranja);text-transform:uppercase;letter-spacing:.02em}
+    .cols{flex:none;display:flex;gap:14px;color:var(--laranja);font-weight:500;font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+    .cols span{width:70px;text-align:right;white-space:nowrap}.cols span:last-child{text-align:left}
+    .lista{list-style:none}
+    .item{display:grid;grid-template-columns:minmax(0,max-content) minmax(14px,1fr) 70px 14px 70px;align-items:end;
+      padding:7px 0 8px;font-size:18px;text-transform:uppercase;letter-spacing:.01em}
+    .nome{grid-column:1;grid-row:1;font-weight:700;letter-spacing:.02em}
+    .item .nome{display:flex;align-items:baseline}
+    .item .nm{min-width:0}
+    .pt{grid-column:2;grid-row:1;height:0;margin:0 4px 6px;border-bottom:3px dotted rgba(255,255,255,.85)}
+    .pt.c{grid-column:4;justify-self:center;align-self:center;width:2px;height:.9em;margin:0;border:0;border-radius:2px;background:var(--laranja);opacity:.8}
+    .p{grid-row:1;text-align:right;font-weight:700;color:#fff;white-space:nowrap;font-variant-numeric:tabular-nums;letter-spacing:.01em;font-size:1.1em;line-height:1.1}
+    .p .rs{font-size:.68em;font-weight:600;margin-right:1px;color:var(--laranja)}
+    .p .cent{font-size:.72em;font-weight:600}
+    .p.b{grid-column:3}.p.g{grid-column:5;text-align:left}
+    .num{display:inline-block;min-width:1.9em;flex:none;margin-right:7px;padding:3px 4px 1px;border-radius:5px;background:var(--laranja);color:var(--tinta);
+      font-family:var(--slab);font-weight:400;font-size:.8em;line-height:1.1;text-align:center;letter-spacing:0;vertical-align:1px;box-shadow:0 1px 0 var(--laranja-esc)}
+    .desc{grid-column:1/-1;grid-row:2;font-weight:300;font-size:16.5px;color:#E6ECF2;margin-top:1px}
+    .desc .tr{display:none}
+    .nova{display:inline-block;vertical-align:2px;margin-left:4px;padding:1px 6px 0;border-radius:3px;background:var(--laranja);color:var(--azul);
+      font-size:12px;font-weight:700;letter-spacing:.1em;animation:pisca 2.4s ease-in-out infinite}
+    @keyframes pisca{0%,100%{box-shadow:0 0 0 0 rgba(247,153,42,.0)}50%{box-shadow:0 0 0 4px rgba(247,153,42,.25)}}
+    .ast{color:var(--laranja);font-weight:700;line-height:0;vertical-align:.35em;font-size:.85em;margin-left:1px}
+    .obs{text-align:center;font-size:15.5px;letter-spacing:.08em;text-transform:uppercase;padding:14px 4px 0;color:#fff}
+    .faixa-lj{display:flex;flex-direction:column;align-items:center;gap:2px;margin:26px -18px 0;padding:11px 14px 12px;background:var(--laranja);
+      text-align:center;font-weight:500;font-size:15px;letter-spacing:.05em;text-transform:uppercase;line-height:1.2}
+    .faixa-lj .dk{color:var(--azul)}
+    .painel::after{content:"";display:block;height:32px}
+
+    /* página dos doces e informações */
+    .pontilhado{width:60%;margin:22px auto;border-bottom:3px dotted rgba(255,255,255,.8)}
+    .pontilhado.longo{width:100%}
+    .bloco{text-align:center;text-transform:uppercase}
+    .bloco .chave{margin-top:0;padding:4px 30px}
+    .bloco p{font-size:clamp(16px,4.6vw,23px);letter-spacing:.03em;line-height:1.2}
+    .bloco h3{font-family:var(--slab);font-weight:400;color:var(--laranja);font-size:clamp(22px,6.3vw,42px);line-height:1;letter-spacing:.03em;margin-bottom:6px}
+    .bloco .linhas span{display:block;font-size:clamp(15px,4.3vw,23px);letter-spacing:.02em;line-height:1.25}
+    .bloco .horas h3{color:#fff;font-size:clamp(17px,4.9vw,30px);padding-bottom:6px;border-bottom:3px solid var(--laranja);margin-bottom:8px}
+    .bloco .horas .linhas span{font-size:clamp(14px,4.2vw,18px)}
+    .bloco .linhas .nw{display:inline;white-space:nowrap;font-size:inherit}
+    .bloco .req{font-size:14px;letter-spacing:.08em;margin-top:6px;color:var(--cinza)}
+    .pagamento{margin:26px -18px 0;background:#fff;padding:14px 16px}
+    .pagamento img{margin:0 auto}
+
+    /* aparece ao rolar */
+    .js .rv{opacity:0;transform:translateY(10px)}
+    .js .rv.in{opacity:1;transform:none;transition:opacity .5s ease,transform .5s ease}
+
+    @media (min-width:700px){
+      .painel{padding:50px 34px 0}
+      .faixa-lj,.pagamento{margin-left:-34px;margin-right:-34px}
+      .item{font-size:19px}
+      .desc{font-size:17.5px}
+    }
+    /* celular: preço sem os centavos para sobrar espaço para o nome do sabor */
+    @media (max-width:480px){
+      .item{grid-template-columns:minmax(0,max-content) minmax(10px,1fr) 40px 16px 40px}
+      .item .cent{display:none}
+      .item .nome{letter-spacing:0}
+      .item.tem-nova{grid-template-columns:minmax(0,max-content) minmax(0,1fr) 40px 16px 40px}
+      .item.tem-nova .pt:not(.c){visibility:hidden}
+      .cols{gap:16px}.cols span{width:40px;display:flex;justify-content:flex-end}.cols span:last-child{justify-content:flex-start}
+    }
+    @media (max-width:385px){.item .nome{font-size:17px}.item .nova{font-size:10px;padding:1px 4px 0;margin-left:3px;letter-spacing:.06em}}
+    @media (max-width:360px){
+      .item{font-size:16.5px;grid-template-columns:minmax(0,max-content) minmax(10px,1fr) 38px 12px 38px}.item.tem-nova{grid-template-columns:minmax(0,max-content) minmax(0,1fr) 38px 12px 38px}.cols{gap:12px}.cols span{width:38px}
+    }
+    @media (prefers-reduced-motion:reduce){
+      *,*::before,*::after{animation:none!important;transition:none!important}
+      .fumaca path{opacity:.25}
+      .js .rv,.js .capa .e{opacity:1;transform:none}
+    }
+
+    /* ---------- botões de pedido: fita laranja fixa no rodapé ---------- */
+    body{padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+    .floating-buttons{position:fixed;left:0;right:0;bottom:0;z-index:1000;display:flex;align-items:center;justify-content:center;gap:14px;
+      padding:8px 12px calc(8px + env(safe-area-inset-bottom));background:var(--laranja);border-top:3px solid #fff;box-shadow:0 -6px 18px rgba(0,0,0,.35)}
+    .floating-buttons .rot{font-family:var(--slab);color:var(--tinta);font-size:19px;line-height:1;margin-right:4px;white-space:nowrap}
+    .floating-buttons a{display:flex;flex-direction:column;align-items:center;gap:2px;color:var(--tinta);text-decoration:none;transition:transform .2s ease}
+    .floating-buttons a:hover{transform:translateY(-2px)}
+    .floating-buttons a:active{transform:scale(.95)}
+    .floating-buttons img{width:38px;height:38px;border-radius:50%;border:2px solid #fff;box-shadow:0 2px 5px rgba(0,0,0,.3);object-fit:cover}
+    .floating-buttons .nome{font-family:var(--din);font-weight:700;font-size:12px;text-transform:uppercase;line-height:1}
+
+    /* ---------- aviso do WhatsApp (igual ao site anterior) ---------- */
+    .modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center;z-index:2000;
+      opacity:0;visibility:hidden;transition:opacity .2s ease,visibility .2s ease}
+    .modal-overlay.active{opacity:1;visibility:visible}
+    .modal{background:#fff;border-radius:16px;padding:24px;max-width:320px;margin:16px;text-align:center;transform:scale(.9);
+      transition:transform .2s ease;box-shadow:0 8px 32px rgba(0,0,0,.2)}
+    .modal-overlay.active .modal{transform:scale(1)}
+    .modal-icon{width:48px;height:48px;margin:0 auto 16px;border-radius:50%}
+    .modal p{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;font-size:15px;line-height:1.5;color:#333;margin-bottom:20px}
+    .modal-buttons{display:flex;gap:12px}
+    .modal-btn{flex:1;padding:12px 16px;border:none;border-radius:8px;font-size:14px;font-weight:600;cursor:pointer;transition:background .2s ease}
+    .modal-btn-cancel{background:#e5e5e5;color:#333}
+    .modal-btn-cancel:hover{background:#d5d5d5}
+    .modal-btn-confirm{background:#25D366;color:#fff}
+    .modal-btn-confirm:hover{background:#1fb855}
+    /* ---------- modal de novidades (aparece uma vez por versão) ---------- */
+    .nv-fundo{position:fixed;inset:0;z-index:2100;display:flex;align-items:center;justify-content:center;padding:16px;
+      background:rgba(20,30,42,.72);opacity:0;visibility:hidden;transition:opacity .3s ease,visibility .3s ease}
+    .nv-fundo.active{opacity:1;visibility:visible}
+    .nv{position:relative;width:100%;max-width:420px;max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);overflow:auto;
+      background:var(--azul);border-radius:6px;box-shadow:inset 0 0 0 2px #fff,0 18px 48px rgba(0,0,0,.5);
+      padding:38px 18px 18px;text-align:center;transform:translateY(24px) scale(.96);transition:transform .35s cubic-bezier(.2,.75,.2,1)}
+    .nv-fundo.active .nv{transform:none}
+    .nv-fita{display:inline-block;margin:0 auto 10px;background:var(--laranja);color:var(--azul);font-family:var(--slab);font-size:22px;line-height:1;
+      padding:7px 18px 8px;letter-spacing:.24em;text-indent:.24em;text-transform:uppercase;box-shadow:inset 0 0 0 2px rgba(255,255,255,.25)}
+    .nv h2{font-family:var(--slab2);font-weight:700;font-size:20px;line-height:1.2;letter-spacing:.02em;margin-bottom:12px}
+    .nv ul{list-style:none;text-align:left;border-top:3px dotted rgba(255,255,255,.6)}
+    .nv li{border-bottom:3px dotted rgba(255,255,255,.6)}
+    .nv li a{display:flex;align-items:center;gap:8px;padding:9px 2px;text-decoration:none;color:#fff;transition:background .2s}
+    .nv li a:hover,.nv li a:focus-visible{background:rgba(255,255,255,.06);outline:none}
+    .nv li .num{margin-right:0;font-size:15px}
+    .nv-txt{flex:1;min-width:0}
+    .nv-txt b{display:block;font-weight:700;font-size:18px;letter-spacing:.02em;text-transform:uppercase;line-height:1.1}
+    .nv-txt small{display:block;font-weight:300;font-size:15px;color:#E6ECF2;line-height:1.2;margin-top:1px}
+    .nv-p{flex:none;text-align:right;font-weight:700;font-size:20px;line-height:1;font-variant-numeric:tabular-nums}
+    .nv-p .rs{font-size:.62em;font-weight:600;color:var(--laranja);margin-right:1px}
+    .nv-p small{display:block;font-weight:500;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--cinza);margin-top:2px}
+    .nv-ok{display:block;width:100%;margin-top:14px;padding:12px 16px 11px;border:0;border-radius:4px;background:var(--laranja);color:var(--tinta);
+      font-family:var(--slab);font-size:18px;letter-spacing:.06em;cursor:pointer;box-shadow:0 2px 0 var(--laranja-esc)}
+    .nv-ok:active{transform:translateY(1px)}
+    .nv-x{position:absolute;top:6px;right:6px;width:40px;height:40px;border:0;background:none;color:#fff;display:grid;place-items:center;cursor:pointer}
+    .nv-x svg{width:20px;height:20px}
+    .item.destaque{animation:destaque 2.2s ease-out 1}
+    @keyframes destaque{0%,40%{background:rgba(247,153,42,.28)}100%{background:transparent}}
+    /* botão de promoções na capa */
+    .promo-btn{display:inline-flex;align-items:center;gap:6px;margin-top:10px;padding:8px 16px 7px 20px;border-radius:4px;background:var(--laranja);color:var(--tinta);
+      text-decoration:none;font-family:var(--slab);font-size:clamp(16px,4.6vw,20px);letter-spacing:.04em;box-shadow:0 3px 0 var(--laranja-esc),0 6px 16px rgba(0,0,0,.3);
+      animation:pulso 2.6s ease-in-out infinite}
+    .promo-btn svg{width:1em;height:1em;flex:none}
+    .promo-btn:active{transform:translateY(2px);box-shadow:0 1px 0 var(--laranja-esc)}
+    @keyframes pulso{0%,100%{transform:none}50%{transform:scale(1.04)}}
+
+    /* ---------- página de promoções ---------- */
+    .topo-promo{display:flex;align-items:center;justify-content:space-between;max-width:760px;margin:0 auto;padding:12px 12px 0}
+    .topo-promo .voltar{display:inline-flex;align-items:center;gap:4px;color:#fff;text-decoration:none;font-weight:500;font-size:16px;letter-spacing:.08em;text-transform:uppercase}
+    .topo-promo .voltar svg{width:20px;height:20px;color:var(--laranja)}
+    .topo-promo img{width:62px;filter:drop-shadow(1px 0 0 #fff) drop-shadow(-1px 0 0 #fff) drop-shadow(0 1px 0 #fff) drop-shadow(0 -1px 0 #fff)}
+    .promo-cab{text-align:center;padding-top:6px}
+    .promo-cab h1{font-family:var(--slab);font-weight:400;color:var(--laranja);font-size:clamp(28px,8.4vw,46px);line-height:1.05;text-transform:uppercase}
+    .promo-cab .preco{display:inline-flex;align-items:baseline;gap:4px;margin-top:10px;font-family:var(--slab);font-size:clamp(54px,17vw,88px);line-height:1;color:#fff;
+      text-shadow:0 4px 0 var(--azul-esc)}
+    .promo-cab .preco small{font-size:.38em;color:var(--laranja)}
+    .promo-cab .sub{margin-top:6px;font-weight:500;font-size:17px;letter-spacing:.1em;text-transform:uppercase;color:var(--cinza)}
+    .dias{display:flex;justify-content:center;gap:8px;margin-top:16px}
+    .dias span{min-width:62px;padding:7px 10px 6px;border:2px solid var(--laranja);border-radius:4px;font-weight:700;font-size:17px;letter-spacing:.08em;text-transform:uppercase}
+    .dias span.hoje{background:var(--laranja);color:var(--tinta)}
+    .status{min-height:24px;margin-top:10px;font-family:var(--slab2);font-weight:700;font-size:19px}
+    .status.sim{color:#7EE2A8}
+    .promo-lista{list-style:none;margin-top:18px;border-top:3px dotted rgba(255,255,255,.7)}
+    .promo-lista li{display:flex;align-items:center;gap:12px;padding:14px 2px;border-bottom:3px dotted rgba(255,255,255,.7)}
+    .promo-lista .txt{flex:1;min-width:0}
+    .promo-lista b{display:block;font-weight:700;font-size:21px;line-height:1.1;letter-spacing:.02em;text-transform:uppercase}
+    .promo-lista small{display:block;margin-top:3px;font-weight:300;font-size:16.5px;color:#E6ECF2;line-height:1.25}
+    .promo-lista .vl{flex:none;text-align:right;line-height:1}
+    .promo-lista .de{display:block;font-size:15px;color:var(--cinza);text-decoration:line-through;text-decoration-color:var(--laranja);text-decoration-thickness:2px}
+    .promo-lista .por{display:block;margin-top:3px;font-weight:700;font-size:26px;font-variant-numeric:tabular-nums}
+    .promo-lista .por .rs{font-size:.6em;color:var(--laranja);margin-right:1px}
+    .promo-regras{list-style:none;margin:18px 0 0;text-align:center;font-size:15.5px;letter-spacing:.06em;text-transform:uppercase;color:#fff;line-height:1.5}
+  </style>
+</head>
+<body>
+  <div class="topo-promo">
+    <a class="voltar" href="./"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg>Cardápio</a>
+    <img src="./assets/escudo.webp" width="440" height="585" alt="O sabor Tarento">
+  </div>
+  <main>
+    <article class="painel">
+      <div class="moldura" aria-hidden="true"><span class="canto a"></span><span class="canto b"></span><span class="canto c"></span><span class="canto d"></span></div>
+      <div class="fita"><span>Promoção</span></div>
+      <div class="promo-cab">
+        <h1>Pizza grande</h1>
+        <p class="preco"><small>R$</small>59,99</p>
+        <p class="sub">Escolha um destes sabores</p>
+        <div class="dias" id="dias"><span data-dia="2">Ter</span><span data-dia="3">Qua</span><span data-dia="4">Qui</span></div>
+        <p class="status" id="status" aria-live="polite"></p>
+      </div>
+      <ul class="promo-lista">
+          <li><span class="txt"><b>Calabresa</b><small>Calabresa e cebola</small></span><span class="vl"><span class="de">de R$ 65,00</span><span class="por"><span class="rs">R$</span>59,99</span></span></li>
+          <li><span class="txt"><b>Meia calabresa e meia mussarela</b><small>Metade calabresa e cebola, metade mussarela, tomate e azeitonas</small></span><span class="vl"><span class="de">de R$ 65,00</span><span class="por"><span class="rs">R$</span>59,99</span></span></li>
+          <li><span class="txt"><b>Franqueijão <span class="nova">Nova</span></b><small>Frango e requeijão da casa</small></span><span class="vl"><span class="de">de R$ 65,00</span><span class="por"><span class="rs">R$</span>59,99</span></span></li>
+      </ul>
+      <ul class="promo-regras"><li>Válida de terça a quinta-feira, só para pizza grande.</li><li>Não acumulativa com outras promoções.</li></ul>
+      <div class="faixa-lj"><span>Peça pelo WhatsApp ou pelo Menu Dino</span><span class="dk">Taxa de entrega dentro do condomínio de R$ 2,00.</span></div>
+    </article>
+  </main>
+  <script>
+  (function(){
+    var DIAS = [2, 3, 4];
+    var nomes = ['domingo','segunda-feira','terça-feira','quarta-feira','quinta-feira','sexta-feira','sábado'];
+    var hoje;
+    try { hoje = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(new Intl.DateTimeFormat('en-US', {weekday: 'short', timeZone: 'America/Sao_Paulo'}).format(new Date())); }
+    catch (e) { hoje = new Date().getDay(); }
+    document.querySelectorAll('#dias span').forEach(function(s){ if (+s.dataset.dia === hoje) s.classList.add('hoje'); });
+    var st = document.getElementById('status');
+    if (DIAS.indexOf(hoje) >= 0) { st.textContent = 'Hoje tem promoção!'; st.classList.add('sim'); }
+    else {
+      var d = hoje; do { d = (d + 1) % 7; } while (DIAS.indexOf(d) < 0);
+      st.textContent = 'A promoção volta na ' + nomes[d] + '.';
+    }
+  })();
+  </script>
+
+  <!--PEDIDOS-->
+  <nav class="floating-buttons" aria-label="Canais de pedido">
+    <span class="rot">Peça já</span>
+    <a href="https://wa.me/5511986953231" class="so-condominio" data-canal="WhatsApp" data-icone="./assets/whatsapp.png" aria-label="Pedir pelo WhatsApp">
+      <img src="./assets/whatsapp.png" alt="">
+      <span class="nome">WhatsApp</span>
+    </a>
+    <a href="https://tarentopizzaria.com.br/" class="so-condominio" data-canal="Menu Dino" data-icone="./assets/menudino.png" aria-label="Pedir pelo Menu Dino">
+      <img src="./assets/menudino.png" alt="">
+      <span class="nome">Menu Dino</span>
+    </a>
+    <a href="https://oia.99app.com/dlp9/UF4rmn" target="_blank" rel="noopener noreferrer" aria-label="Pedir pelo 99Food">
+      <img src="./assets/99.png" alt="">
+      <span class="nome">99Food</span>
+    </a>
+  </nav>
+
+  <!-- Aviso: WhatsApp e Menu Dino são só para o condomínio -->
+  <div class="modal-overlay" id="modal">
+    <div class="modal">
+      <img src="./assets/whatsapp.png" alt="" class="modal-icon" id="modal-icon">
+      <p>Os pedidos através do <span id="modal-canal">WhatsApp</span> são exclusivamente para entregas dentro do condomínio São Cristovão.</p>
+      <div class="modal-buttons">
+        <button class="modal-btn modal-btn-cancel" id="modal-cancel">Cancelar</button>
+        <button class="modal-btn modal-btn-confirm" id="modal-confirm">Continuar</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const modal = document.getElementById('modal');
+    const modalIcon = document.getElementById('modal-icon');
+    const modalCanal = document.getElementById('modal-canal');
+    const cancelBtn = document.getElementById('modal-cancel');
+    const confirmBtn = document.getElementById('modal-confirm');
+    let destino = null;
+
+    document.querySelectorAll('.so-condominio').forEach((btn) => {
+      btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        destino = btn.href;
+        modalIcon.src = btn.dataset.icone;
+        modalCanal.textContent = btn.dataset.canal;
+        modal.classList.add('active');
+      });
+    });
+
+    cancelBtn.addEventListener('click', () => {
+      modal.classList.remove('active');
+    });
+
+    confirmBtn.addEventListener('click', () => {
+      window.open(destino, '_blank', 'noopener,noreferrer');
+      modal.classList.remove('active');
+    });
+
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) {
+        modal.classList.remove('active');
+      }
+    });
+  </script>
+  <!--/PEDIDOS-->
+</body>
+</html>

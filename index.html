@@ -256,6 +256,40 @@
     .nv-x svg{width:20px;height:20px}
     .item.destaque{animation:destaque 2.2s ease-out 1}
     @keyframes destaque{0%,40%{background:rgba(247,153,42,.28)}100%{background:transparent}}
+    /* botão de promoções na capa */
+    .promo-btn{display:inline-flex;align-items:center;gap:6px;margin-top:10px;padding:8px 16px 7px 20px;border-radius:4px;background:var(--laranja);color:var(--tinta);
+      text-decoration:none;font-family:var(--slab);font-size:clamp(16px,4.6vw,20px);letter-spacing:.04em;box-shadow:0 3px 0 var(--laranja-esc),0 6px 16px rgba(0,0,0,.3);
+      animation:pulso 2.6s ease-in-out infinite}
+    .promo-btn svg{width:1em;height:1em;flex:none}
+    .promo-btn:active{transform:translateY(2px);box-shadow:0 1px 0 var(--laranja-esc)}
+    @keyframes pulso{0%,100%{transform:none}50%{transform:scale(1.04)}}
+
+    /* ---------- página de promoções ---------- */
+    .topo-promo{display:flex;align-items:center;justify-content:space-between;max-width:760px;margin:0 auto;padding:12px 12px 0}
+    .topo-promo .voltar{display:inline-flex;align-items:center;gap:4px;color:#fff;text-decoration:none;font-weight:500;font-size:16px;letter-spacing:.08em;text-transform:uppercase}
+    .topo-promo .voltar svg{width:20px;height:20px;color:var(--laranja)}
+    .topo-promo img{width:62px;filter:drop-shadow(1px 0 0 #fff) drop-shadow(-1px 0 0 #fff) drop-shadow(0 1px 0 #fff) drop-shadow(0 -1px 0 #fff)}
+    .promo-cab{text-align:center;padding-top:6px}
+    .promo-cab h1{font-family:var(--slab);font-weight:400;color:var(--laranja);font-size:clamp(28px,8.4vw,46px);line-height:1.05;text-transform:uppercase}
+    .promo-cab .preco{display:inline-flex;align-items:baseline;gap:4px;margin-top:10px;font-family:var(--slab);font-size:clamp(54px,17vw,88px);line-height:1;color:#fff;
+      text-shadow:0 4px 0 var(--azul-esc)}
+    .promo-cab .preco small{font-size:.38em;color:var(--laranja)}
+    .promo-cab .sub{margin-top:6px;font-weight:500;font-size:17px;letter-spacing:.1em;text-transform:uppercase;color:var(--cinza)}
+    .dias{display:flex;justify-content:center;gap:8px;margin-top:16px}
+    .dias span{min-width:62px;padding:7px 10px 6px;border:2px solid var(--laranja);border-radius:4px;font-weight:700;font-size:17px;letter-spacing:.08em;text-transform:uppercase}
+    .dias span.hoje{background:var(--laranja);color:var(--tinta)}
+    .status{min-height:24px;margin-top:10px;font-family:var(--slab2);font-weight:700;font-size:19px}
+    .status.sim{color:#7EE2A8}
+    .promo-lista{list-style:none;margin-top:18px;border-top:3px dotted rgba(255,255,255,.7)}
+    .promo-lista li{display:flex;align-items:center;gap:12px;padding:14px 2px;border-bottom:3px dotted rgba(255,255,255,.7)}
+    .promo-lista .txt{flex:1;min-width:0}
+    .promo-lista b{display:block;font-weight:700;font-size:21px;line-height:1.1;letter-spacing:.02em;text-transform:uppercase}
+    .promo-lista small{display:block;margin-top:3px;font-weight:300;font-size:16.5px;color:#E6ECF2;line-height:1.25}
+    .promo-lista .vl{flex:none;text-align:right;line-height:1}
+    .promo-lista .de{display:block;font-size:15px;color:var(--cinza);text-decoration:line-through;text-decoration-color:var(--laranja);text-decoration-thickness:2px}
+    .promo-lista .por{display:block;margin-top:3px;font-weight:700;font-size:26px;font-variant-numeric:tabular-nums}
+    .promo-lista .por .rs{font-size:.6em;color:var(--laranja);margin-right:1px}
+    .promo-regras{list-style:none;margin:18px 0 0;text-align:center;font-size:15.5px;letter-spacing:.06em;text-transform:uppercase;color:#fff;line-height:1.5}
   </style>
 </head>
 <body>
@@ -283,7 +317,8 @@
     <p class="end e" style="--d:650">Cond. São Cristóvão<br>Osasco/SP</p>
     <div class="chave e" style="--d:800">
       <svg class="ce" viewBox="0 0 16 100" preserveAspectRatio="none" aria-hidden="true"><path d="M15 1C7 1 8 6 8 16V40C8 46 5 50 1 50 5 50 8 54 8 60V84C8 94 7 99 15 99" fill="none" stroke="currentColor" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>
-      <p>Para consultar as promoções da semana, mande uma mensagem para nosso Whatsapp.</p>
+      <p>Promoções da semana: pizza grande por R$ 59,99 de terça a quinta-feira.</p>
+      <a class="promo-btn" href="./promocoes.html">Ver promoções<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
       <svg class="cd" viewBox="0 0 16 100" preserveAspectRatio="none" aria-hidden="true"><path d="M15 1C7 1 8 6 8 16V40C8 46 5 50 1 50 5 50 8 54 8 60V84C8 94 7 99 15 99" fill="none" stroke="currentColor" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>
     </div>
     <p class="valido e" style="--d:900">Cardápio válido a partir de janeiro de 2027.</p>
@@ -325,104 +360,104 @@
       <section class="secao" id="queijos" aria-labelledby="t-queijos">
         <header class="cab rv"><h2 id="t-queijos">Queijos</h2><div class="cols" aria-hidden="true"><span>Brotinho</span><span>Grande</span></div></header>
         <ul class="lista">
-          <li class="item rv" id="sabor-01" data-busca="01 mussarela mussarela, tomate e azeitonas">
-            <b class="nome"><span class="num">01</span><span class="nm">Mussarela</span></b><span class="desc"><span class="tr"> – </span>Mussarela, tomate e azeitonas</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>52<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>65<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-01" data-busca="mussarela mussarela, tomate e azeitonas">
+            <b class="nome"><span class="nm">Mussarela</span></b><span class="desc"><span class="tr"> – </span>Mussarela, tomate e azeitonas</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>52<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>65<span class="cent">,00</span></span>
           </li>
-          <li class="item rv" id="sabor-03" data-busca="03 2 queijos mussarela, catupiry e tomate">
-            <b class="nome"><span class="num">03</span><span class="nm">2 Queijos</span></b><span class="desc"><span class="tr"> – </span>Mussarela, catupiry e tomate</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>58<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>73<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-03" data-busca="2 queijos mussarela, catupiry e tomate">
+            <b class="nome"><span class="nm">2 Queijos</span></b><span class="desc"><span class="tr"> – </span>Mussarela, catupiry e tomate</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>58<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>73<span class="cent">,00</span></span>
           </li>
-          <li class="item rv" id="sabor-04" data-busca="04 3 queijos mussarela, catupiry e provolone">
-            <b class="nome"><span class="num">04</span><span class="nm">3 Queijos</span></b><span class="desc"><span class="tr"> – </span>Mussarela, catupiry e provolone</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>63<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>77<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-04" data-busca="3 queijos mussarela, catupiry e provolone">
+            <b class="nome"><span class="nm">3 Queijos</span></b><span class="desc"><span class="tr"> – </span>Mussarela, catupiry e provolone</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>63<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>77<span class="cent">,00</span></span>
           </li>
-          <li class="item rv" id="sabor-05" data-busca="05 champignon champignon, mussarela e requeijao">
-            <b class="nome"><span class="num">05</span><span class="nm">Champignon</span></b><span class="desc"><span class="tr"> – </span>Champignon, mussarela e requeijão<sup class="ast">*</sup></span><i class="pt"></i><span class="p b"><span class="rs">R$</span>58<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>73<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-05" data-busca="champignon champignon, mussarela e requeijao">
+            <b class="nome"><span class="nm">Champignon</span></b><span class="desc"><span class="tr"> – </span>Champignon, mussarela e requeijão<sup class="ast">*</sup></span><i class="pt"></i><span class="p b"><span class="rs">R$</span>58<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>73<span class="cent">,00</span></span>
           </li>
-          <li class="item rv" id="sabor-06" data-busca="06 4 queijos mussarela, catupiry, parmesao e provolone">
-            <b class="nome"><span class="num">06</span><span class="nm">4 Queijos</span></b><span class="desc"><span class="tr"> – </span>Mussarela, catupiry, parmesão e provolone</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>75<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>89<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-06" data-busca="4 queijos mussarela, catupiry, parmesao e provolone">
+            <b class="nome"><span class="nm">4 Queijos</span></b><span class="desc"><span class="tr"> – </span>Mussarela, catupiry, parmesão e provolone</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>75<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>89<span class="cent">,00</span></span>
           </li>
-          <li class="item rv" id="sabor-07" data-busca="07 marguerita mussarela, parmesao, manjericao e tomate">
-            <b class="nome"><span class="num">07</span><span class="nm">Marguerita</span></b><span class="desc"><span class="tr"> – </span>Mussarela, parmesão, manjericão e tomate</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>58<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>73<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-07" data-busca="marguerita mussarela, parmesao, manjericao e tomate">
+            <b class="nome"><span class="nm">Marguerita</span></b><span class="desc"><span class="tr"> – </span>Mussarela, parmesão, manjericão e tomate</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>58<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>73<span class="cent">,00</span></span>
           </li>
-          <li class="item rv" id="sabor-08" data-busca="08 bacon mussarela, bacon e tomate">
-            <b class="nome"><span class="num">08</span><span class="nm">Bacon</span></b><span class="desc"><span class="tr"> – </span>Mussarela, bacon e tomate</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>55<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>69<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-08" data-busca="bacon mussarela, bacon e tomate">
+            <b class="nome"><span class="nm">Bacon</span></b><span class="desc"><span class="tr"> – </span>Mussarela, bacon e tomate</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>55<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>69<span class="cent">,00</span></span>
           </li>
-          <li class="item rv" id="sabor-09" data-busca="09 alho mussarela, tomate e alho torrado">
-            <b class="nome"><span class="num">09</span><span class="nm">Alho</span></b><span class="desc"><span class="tr"> – </span>Mussarela, tomate e alho torrado</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>52<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>65<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-09" data-busca="alho mussarela, tomate e alho torrado">
+            <b class="nome"><span class="nm">Alho</span></b><span class="desc"><span class="tr"> – </span>Mussarela, tomate e alho torrado</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>52<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>65<span class="cent">,00</span></span>
           </li>
-          <li class="item rv" id="sabor-10" data-busca="10 milho verde milho verde e mussarela">
-            <b class="nome"><span class="num">10</span><span class="nm">Milho Verde</span></b><span class="desc"><span class="tr"> – </span>Milho verde e mussarela</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>52<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>65<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-10" data-busca="milho verde milho verde e mussarela">
+            <b class="nome"><span class="nm">Milho Verde</span></b><span class="desc"><span class="tr"> – </span>Milho verde e mussarela</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>52<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>65<span class="cent">,00</span></span>
           </li>
-          <li class="item rv" id="sabor-11" data-busca="11 napolitana mussarela, parmesao e tomate">
-            <b class="nome"><span class="num">11</span><span class="nm">Napolitana</span></b><span class="desc"><span class="tr"> – </span>Mussarela, parmesão e tomate</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>58<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>73<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-11" data-busca="napolitana mussarela, parmesao e tomate">
+            <b class="nome"><span class="nm">Napolitana</span></b><span class="desc"><span class="tr"> – </span>Mussarela, parmesão e tomate</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>58<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>73<span class="cent">,00</span></span>
           </li>
-          <li class="item rv" id="sabor-12" data-busca="12 americana mussarela, ovos, ervilha e bacon">
-            <b class="nome"><span class="num">12</span><span class="nm">Americana</span></b><span class="desc"><span class="tr"> – </span>Mussarela, ovos, ervilha e bacon</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>55<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>69<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-12" data-busca="americana mussarela, ovos, ervilha e bacon">
+            <b class="nome"><span class="nm">Americana</span></b><span class="desc"><span class="tr"> – </span>Mussarela, ovos, ervilha e bacon</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>55<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>69<span class="cent">,00</span></span>
           </li>
         </ul>
       </section>
       <section class="secao" id="calabresa" aria-labelledby="t-calabresa">
         <header class="cab rv"><h2 id="t-calabresa">Calabresa</h2><div class="cols" aria-hidden="true"><span>Brotinho</span><span>Grande</span></div></header>
         <ul class="lista">
-          <li class="item rv" id="sabor-13" data-busca="13 calabresa calabresa e cebola">
-            <b class="nome"><span class="num">13</span><span class="nm">Calabresa</span></b><span class="desc"><span class="tr"> – </span>Calabresa e cebola</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>52<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>65<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-13" data-busca="calabresa calabresa e cebola">
+            <b class="nome"><span class="nm">Calabresa</span></b><span class="desc"><span class="tr"> – </span>Calabresa e cebola</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>52<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>65<span class="cent">,00</span></span>
           </li>
-          <li class="item rv" id="sabor-14" data-busca="14 catubresa calabresa com catupiry">
-            <b class="nome"><span class="num">14</span><span class="nm">Catubresa</span></b><span class="desc"><span class="tr"> – </span>Calabresa com catupiry</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>58<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>73<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-14" data-busca="catubresa calabresa com catupiry">
+            <b class="nome"><span class="nm">Catubresa</span></b><span class="desc"><span class="tr"> – </span>Calabresa com catupiry</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>58<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>73<span class="cent">,00</span></span>
           </li>
-          <li class="item rv" id="sabor-15" data-busca="15 baiana calabresa moida, ovos, cebola e pimenta">
-            <b class="nome"><span class="num">15</span><span class="nm">Baiana</span></b><span class="desc"><span class="tr"> – </span>Calabresa moída, ovos, cebola e pimenta</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>52<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>65<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-15" data-busca="baiana calabresa moida, ovos, cebola e pimenta">
+            <b class="nome"><span class="nm">Baiana</span></b><span class="desc"><span class="tr"> – </span>Calabresa moída, ovos, cebola e pimenta</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>52<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>65<span class="cent">,00</span></span>
           </li>
-          <li class="item rv" id="sabor-16" data-busca="16 toscana calabresa fatiada, cebola, mussarela e bacon">
-            <b class="nome"><span class="num">16</span><span class="nm">Toscana</span></b><span class="desc"><span class="tr"> – </span>Calabresa fatiada, cebola, mussarela e bacon</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>58<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>73<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-16" data-busca="toscana calabresa fatiada, cebola, mussarela e bacon">
+            <b class="nome"><span class="nm">Toscana</span></b><span class="desc"><span class="tr"> – </span>Calabresa fatiada, cebola, mussarela e bacon</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>58<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>73<span class="cent">,00</span></span>
           </li>
-          <li class="item rv" id="sabor-17" data-busca="17 mexicana calabresa, cebola, bacon e pimenta">
-            <b class="nome"><span class="num">17</span><span class="nm">Mexicana</span></b><span class="desc"><span class="tr"> – </span>Calabresa, cebola, bacon e pimenta</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>52<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>65<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-17" data-busca="mexicana calabresa, cebola, bacon e pimenta">
+            <b class="nome"><span class="nm">Mexicana</span></b><span class="desc"><span class="tr"> – </span>Calabresa, cebola, bacon e pimenta</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>52<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>65<span class="cent">,00</span></span>
           </li>
-          <li class="item rv" id="sabor-18" data-busca="18 calabresa especial calabresa fatiada e mussarela">
-            <b class="nome"><span class="num">18</span><span class="nm">Calabresa Especial</span></b><span class="desc"><span class="tr"> – </span>Calabresa fatiada e mussarela</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>55<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>69<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-18" data-busca="calabresa especial calabresa fatiada e mussarela">
+            <b class="nome"><span class="nm">Calabresa Especial</span></b><span class="desc"><span class="tr"> – </span>Calabresa fatiada e mussarela</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>55<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>69<span class="cent">,00</span></span>
           </li>
-          <li class="item rv tem-nova" id="sabor-02" data-busca="02 calagrete calabresa moida, tomate e cebola picados e requeijao">
-            <b class="nome"><span class="num">02</span><span class="nm">Calagrete <span class="nova">Nova</span></span></b><span class="desc"><span class="tr"> – </span>Calabresa moída, tomate e cebola picados e requeijão<sup class="ast">*</sup></span><i class="pt"></i><span class="p b"><span class="rs">R$</span>55<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>69<span class="cent">,00</span></span>
+          <li class="item rv tem-nova" id="sabor-02" data-busca="calagrete calabresa moida, tomate e cebola picados e requeijao">
+            <b class="nome"><span class="nm">Calagrete <span class="nova">Nova</span></span></b><span class="desc"><span class="tr"> – </span>Calabresa moída, tomate e cebola picados e requeijão<sup class="ast">*</sup></span><i class="pt"></i><span class="p b"><span class="rs">R$</span>55<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>69<span class="cent">,00</span></span>
           </li>
         </ul>
       </section>
       <section class="secao" id="presunto" aria-labelledby="t-presunto">
         <header class="cab rv"><h2 id="t-presunto">Presunto</h2><div class="cols" aria-hidden="true"><span>Brotinho</span><span>Grande</span></div></header>
         <ul class="lista">
-          <li class="item rv" id="sabor-19" data-busca="19 portuguesa presunto, ovos, cebola e mussarela">
-            <b class="nome"><span class="num">19</span><span class="nm">Portuguesa</span></b><span class="desc"><span class="tr"> – </span>Presunto, ovos, cebola e mussarela</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>58<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>73<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-19" data-busca="portuguesa presunto, ovos, cebola e mussarela">
+            <b class="nome"><span class="nm">Portuguesa</span></b><span class="desc"><span class="tr"> – </span>Presunto, ovos, cebola e mussarela</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>58<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>73<span class="cent">,00</span></span>
           </li>
-          <li class="item rv" id="sabor-20" data-busca="20 francesa presunto, ovos, milho e requeijao">
-            <b class="nome"><span class="num">20</span><span class="nm">Francesa</span></b><span class="desc"><span class="tr"> – </span>Presunto, ovos, milho e requeijão<sup class="ast">*</sup></span><i class="pt"></i><span class="p b"><span class="rs">R$</span>58<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>73<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-20" data-busca="francesa presunto, ovos, milho e requeijao">
+            <b class="nome"><span class="nm">Francesa</span></b><span class="desc"><span class="tr"> – </span>Presunto, ovos, milho e requeijão<sup class="ast">*</sup></span><i class="pt"></i><span class="p b"><span class="rs">R$</span>58<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>73<span class="cent">,00</span></span>
           </li>
-          <li class="item rv" id="sabor-21" data-busca="21 bauru presunto, mussarela e tomate">
-            <b class="nome"><span class="num">21</span><span class="nm">Bauru</span></b><span class="desc"><span class="tr"> – </span>Presunto, mussarela e tomate</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>55<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>69<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-21" data-busca="bauru presunto, mussarela e tomate">
+            <b class="nome"><span class="nm">Bauru</span></b><span class="desc"><span class="tr"> – </span>Presunto, mussarela e tomate</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>55<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>69<span class="cent">,00</span></span>
           </li>
         </ul>
       </section>
       <section class="secao" id="frango" aria-labelledby="t-frango">
         <header class="cab rv"><h2 id="t-frango">Frango</h2><div class="cols" aria-hidden="true"><span>Brotinho</span><span>Grande</span></div></header>
         <ul class="lista">
-          <li class="item rv" id="sabor-22" data-busca="22 caipira frango, milho, catupiry e bacon">
-            <b class="nome"><span class="num">22</span><span class="nm">Caipira</span></b><span class="desc"><span class="tr"> – </span>Frango, milho, catupiry e bacon</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>58<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>73<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-22" data-busca="caipira frango, milho, catupiry e bacon">
+            <b class="nome"><span class="nm">Caipira</span></b><span class="desc"><span class="tr"> – </span>Frango, milho, catupiry e bacon</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>58<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>73<span class="cent">,00</span></span>
           </li>
-          <li class="item rv" id="sabor-23" data-busca="23 carijo frango, ovos, palmito, mussarela e bacon">
-            <b class="nome"><span class="num">23</span><span class="nm">Carijó</span></b><span class="desc"><span class="tr"> – </span>Frango, ovos, palmito, mussarela e bacon</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>58<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>73<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-23" data-busca="carijo frango, ovos, palmito, mussarela e bacon">
+            <b class="nome"><span class="nm">Carijó</span></b><span class="desc"><span class="tr"> – </span>Frango, ovos, palmito, mussarela e bacon</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>58<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>73<span class="cent">,00</span></span>
           </li>
-          <li class="item rv" id="sabor-24" data-busca="24 frangaco frango, palmito, tomate seco e mussarela">
-            <b class="nome"><span class="num">24</span><span class="nm">Frangaço</span></b><span class="desc"><span class="tr"> – </span>Frango, palmito, tomate seco e mussarela</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>58<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>73<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-24" data-busca="frangaco frango, palmito, tomate seco e mussarela">
+            <b class="nome"><span class="nm">Frangaço</span></b><span class="desc"><span class="tr"> – </span>Frango, palmito, tomate seco e mussarela</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>58<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>73<span class="cent">,00</span></span>
           </li>
-          <li class="item rv" id="sabor-25" data-busca="25 francher frango e cheddar">
-            <b class="nome"><span class="num">25</span><span class="nm">Francher</span></b><span class="desc"><span class="tr"> – </span>Frango e cheddar</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>55<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>69<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-25" data-busca="francher frango e cheddar">
+            <b class="nome"><span class="nm">Francher</span></b><span class="desc"><span class="tr"> – </span>Frango e cheddar</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>55<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>69<span class="cent">,00</span></span>
           </li>
-          <li class="item rv" id="sabor-26" data-busca="26 franpiry frango e catupiry">
-            <b class="nome"><span class="num">26</span><span class="nm">Franpiry</span></b><span class="desc"><span class="tr"> – </span>Frango e catupiry</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>55<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>69<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-26" data-busca="franpiry frango e catupiry">
+            <b class="nome"><span class="nm">Franpiry</span></b><span class="desc"><span class="tr"> – </span>Frango e catupiry</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>55<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>69<span class="cent">,00</span></span>
           </li>
-          <li class="item rv" id="sabor-27" data-busca="27 oba oba frango, mussarela e bacon">
-            <b class="nome"><span class="num">27</span><span class="nm">Oba Oba</span></b><span class="desc"><span class="tr"> – </span>Frango, mussarela e bacon</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>58<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>73<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-27" data-busca="oba oba frango, mussarela e bacon">
+            <b class="nome"><span class="nm">Oba Oba</span></b><span class="desc"><span class="tr"> – </span>Frango, mussarela e bacon</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>58<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>73<span class="cent">,00</span></span>
           </li>
-          <li class="item rv tem-nova" id="sabor-32" data-busca="32 franqueijao frango e requeijao">
-            <b class="nome"><span class="num">32</span><span class="nm">Franqueijão <span class="nova">Nova</span></span></b><span class="desc"><span class="tr"> – </span>Frango e requeijão<sup class="ast">*</sup></span><i class="pt"></i><span class="p b"><span class="rs">R$</span>52<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>65<span class="cent">,00</span></span>
+          <li class="item rv tem-nova" id="sabor-32" data-busca="franqueijao frango e requeijao">
+            <b class="nome"><span class="nm">Franqueijão <span class="nova">Nova</span></span></b><span class="desc"><span class="tr"> – </span>Frango e requeijão<sup class="ast">*</sup></span><i class="pt"></i><span class="p b"><span class="rs">R$</span>52<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>65<span class="cent">,00</span></span>
           </li>
         </ul>
       </section>
@@ -436,92 +471,92 @@
       <section class="secao" id="vegetarianas" aria-labelledby="t-vegetarianas">
         <header class="cab rv"><h2 id="t-vegetarianas">Vegetarianas</h2><div class="cols" aria-hidden="true"><span>Brotinho</span><span>Grande</span></div></header>
         <ul class="lista">
-          <li class="item rv" id="sabor-28" data-busca="28 palmito palmito e mussarela">
-            <b class="nome"><span class="num">28</span><span class="nm">Palmito</span></b><span class="desc"><span class="tr"> – </span>Palmito e mussarela</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>55<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>69<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-28" data-busca="palmito palmito e mussarela">
+            <b class="nome"><span class="nm">Palmito</span></b><span class="desc"><span class="tr"> – </span>Palmito e mussarela</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>55<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>69<span class="cent">,00</span></span>
           </li>
-          <li class="item rv" id="sabor-29" data-busca="29 escarola escarola, mussarela, parmesao e alho frito">
-            <b class="nome"><span class="num">29</span><span class="nm">Escarola</span></b><span class="desc"><span class="tr"> – </span>Escarola, mussarela, parmesão e alho frito</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>58<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>73<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-29" data-busca="escarola escarola, mussarela, parmesao e alho frito">
+            <b class="nome"><span class="nm">Escarola</span></b><span class="desc"><span class="tr"> – </span>Escarola, mussarela, parmesão e alho frito</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>58<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>73<span class="cent">,00</span></span>
           </li>
-          <li class="item rv" id="sabor-30" data-busca="30 brocolis brocolis, mussarela e cream cheese">
-            <b class="nome"><span class="num">30</span><span class="nm">Brócolis</span></b><span class="desc"><span class="tr"> – </span>Brócolis, mussarela e cream cheese</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>58<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>73<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-30" data-busca="brocolis brocolis, mussarela e cream cheese">
+            <b class="nome"><span class="nm">Brócolis</span></b><span class="desc"><span class="tr"> – </span>Brócolis, mussarela e cream cheese</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>58<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>73<span class="cent">,00</span></span>
           </li>
-          <li class="item rv" id="sabor-31" data-busca="31 rucula mussarela de bufala, tomate seco e rucula">
-            <b class="nome"><span class="num">31</span><span class="nm">Rúcula</span></b><span class="desc"><span class="tr"> – </span>Mussarela de búfala, tomate seco e rúcula</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>58<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>73<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-31" data-busca="rucula mussarela de bufala, tomate seco e rucula">
+            <b class="nome"><span class="nm">Rúcula</span></b><span class="desc"><span class="tr"> – </span>Mussarela de búfala, tomate seco e rúcula</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>58<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>73<span class="cent">,00</span></span>
           </li>
-          <li class="item rv" id="sabor-33" data-busca="33 abobrinha abobrinha, mussarela e parmesao">
-            <b class="nome"><span class="num">33</span><span class="nm">Abobrinha</span></b><span class="desc"><span class="tr"> – </span>Abobrinha, mussarela e parmesão</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>55<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>69<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-33" data-busca="abobrinha abobrinha, mussarela e parmesao">
+            <b class="nome"><span class="nm">Abobrinha</span></b><span class="desc"><span class="tr"> – </span>Abobrinha, mussarela e parmesão</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>55<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>69<span class="cent">,00</span></span>
           </li>
-          <li class="item rv" id="sabor-34" data-busca="34 berinjela mussarela, berinjela e parmesao">
-            <b class="nome"><span class="num">34</span><span class="nm">Berinjela</span></b><span class="desc"><span class="tr"> – </span>Mussarela, berinjela e parmesão</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>55<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>69<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-34" data-busca="berinjela mussarela, berinjela e parmesao">
+            <b class="nome"><span class="nm">Berinjela</span></b><span class="desc"><span class="tr"> – </span>Mussarela, berinjela e parmesão</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>55<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>69<span class="cent">,00</span></span>
           </li>
-          <li class="item rv tem-nova" id="sabor-49" data-busca="49 delicata milho, palmito, tomate cereja e mussarela">
-            <b class="nome"><span class="num">49</span><span class="nm">Delicata <span class="nova">Nova</span></span></b><span class="desc"><span class="tr"> – </span>Milho, palmito, tomate cereja e mussarela</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>55<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>69<span class="cent">,00</span></span>
+          <li class="item rv tem-nova" id="sabor-49" data-busca="delicata milho, palmito, tomate cereja e mussarela">
+            <b class="nome"><span class="nm">Delicata <span class="nova">Nova</span></span></b><span class="desc"><span class="tr"> – </span>Milho, palmito, tomate cereja e mussarela</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>55<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>69<span class="cent">,00</span></span>
           </li>
         </ul>
       </section>
       <section class="secao" id="lombo" aria-labelledby="t-lombo">
         <header class="cab rv"><h2 id="t-lombo">Lombo</h2><div class="cols" aria-hidden="true"><span>Brotinho</span><span>Grande</span></div></header>
         <ul class="lista">
-          <li class="item rv" id="sabor-35" data-busca="35 lombinho lombo, mussarela e tomate">
-            <b class="nome"><span class="num">35</span><span class="nm">Lombinho</span></b><span class="desc"><span class="tr"> – </span>Lombo, mussarela e tomate</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>55<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>69<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-35" data-busca="lombinho lombo, mussarela e tomate">
+            <b class="nome"><span class="nm">Lombinho</span></b><span class="desc"><span class="tr"> – </span>Lombo, mussarela e tomate</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>55<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>69<span class="cent">,00</span></span>
           </li>
-          <li class="item rv" id="sabor-36" data-busca="36 nova milao lombo, palmito e requeijao">
-            <b class="nome"><span class="num">36</span><span class="nm">Nova Milão</span></b><span class="desc"><span class="tr"> – </span>Lombo, palmito e requeijão<sup class="ast">*</sup></span><i class="pt"></i><span class="p b"><span class="rs">R$</span>55<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>69<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-36" data-busca="nova milao lombo, palmito e requeijao">
+            <b class="nome"><span class="nm">Nova Milão</span></b><span class="desc"><span class="tr"> – </span>Lombo, palmito e requeijão<sup class="ast">*</sup></span><i class="pt"></i><span class="p b"><span class="rs">R$</span>55<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>69<span class="cent">,00</span></span>
           </li>
         </ul>
       </section>
       <section class="secao" id="atum" aria-labelledby="t-atum">
         <header class="cab rv"><h2 id="t-atum">Atum</h2><div class="cols" aria-hidden="true"><span>Brotinho</span><span>Grande</span></div></header>
         <ul class="lista">
-          <li class="item rv" id="sabor-37" data-busca="37 atum especial atum, mussarela e cebola">
-            <b class="nome"><span class="num">37</span><span class="nm">Atum Especial</span></b><span class="desc"><span class="tr"> – </span>Atum, mussarela e cebola</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>63<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>77<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-37" data-busca="atum especial atum, mussarela e cebola">
+            <b class="nome"><span class="nm">Atum Especial</span></b><span class="desc"><span class="tr"> – </span>Atum, mussarela e cebola</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>63<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>77<span class="cent">,00</span></span>
           </li>
-          <li class="item rv" id="sabor-38" data-busca="38 atum a moda atum, palmito, mussarela e bacon">
-            <b class="nome"><span class="num">38</span><span class="nm">Atum à Moda</span></b><span class="desc"><span class="tr"> – </span>Atum, palmito, mussarela e bacon</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>75<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>89<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-38" data-busca="atum a moda atum, palmito, mussarela e bacon">
+            <b class="nome"><span class="nm">Atum à Moda</span></b><span class="desc"><span class="tr"> – </span>Atum, palmito, mussarela e bacon</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>75<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>89<span class="cent">,00</span></span>
           </li>
-          <li class="item rv" id="sabor-39" data-busca="39 atumpiry atum e catupiry">
-            <b class="nome"><span class="num">39</span><span class="nm">Atumpiry</span></b><span class="desc"><span class="tr"> – </span>Atum e catupiry</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>63<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>77<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-39" data-busca="atumpiry atum e catupiry">
+            <b class="nome"><span class="nm">Atumpiry</span></b><span class="desc"><span class="tr"> – </span>Atum e catupiry</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>63<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>77<span class="cent">,00</span></span>
           </li>
-          <li class="item rv" id="sabor-40" data-busca="40 atum atum, cebola e tomate">
-            <b class="nome"><span class="num">40</span><span class="nm">Atum</span></b><span class="desc"><span class="tr"> – </span>Atum, cebola e tomate</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>58<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>73<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-40" data-busca="atum atum, cebola e tomate">
+            <b class="nome"><span class="nm">Atum</span></b><span class="desc"><span class="tr"> – </span>Atum, cebola e tomate</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>58<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>73<span class="cent">,00</span></span>
           </li>
         </ul>
       </section>
       <section class="secao" id="especiais" aria-labelledby="t-especiais">
         <header class="cab rv"><h2 id="t-especiais">Especiais</h2><div class="cols" aria-hidden="true"><span>Brotinho</span><span>Grande</span></div></header>
         <ul class="lista">
-          <li class="item rv" id="sabor-41" data-busca="41 nordestina carne seca temperada com cebola e pimentao cores, palmito, pimentao, mussarela ou catupiry">
-            <b class="nome"><span class="num">41</span><span class="nm">Nordestina</span></b><span class="desc"><span class="tr"> – </span>Carne seca temperada com cebola e pimentão cores, palmito, pimentão, mussarela ou catupiry</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>79<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>95<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-41" data-busca="nordestina carne seca temperada com cebola e pimentao cores, palmito, pimentao, mussarela ou catupiry">
+            <b class="nome"><span class="nm">Nordestina</span></b><span class="desc"><span class="tr"> – </span>Carne seca temperada com cebola e pimentão cores, palmito, pimentão, mussarela ou catupiry</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>79<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>95<span class="cent">,00</span></span>
           </li>
-          <li class="item rv" id="sabor-42" data-busca="42 peperoni peperoni e mussarela">
-            <b class="nome"><span class="num">42</span><span class="nm">Peperoni</span></b><span class="desc"><span class="tr"> – </span>Peperoni e mussarela</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>63<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>77<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-42" data-busca="peperoni peperoni e mussarela">
+            <b class="nome"><span class="nm">Peperoni</span></b><span class="desc"><span class="tr"> – </span>Peperoni e mussarela</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>63<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>77<span class="cent">,00</span></span>
           </li>
-          <li class="item rv" id="sabor-43" data-busca="43 peito de peru peito de peru e cream cheese">
-            <b class="nome"><span class="num">43</span><span class="nm">Peito de Peru</span></b><span class="desc"><span class="tr"> – </span>Peito de peru e cream cheese</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>58<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>73<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-43" data-busca="peito de peru peito de peru e cream cheese">
+            <b class="nome"><span class="nm">Peito de Peru</span></b><span class="desc"><span class="tr"> – </span>Peito de peru e cream cheese</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>58<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>73<span class="cent">,00</span></span>
           </li>
-          <li class="item rv" id="sabor-44" data-busca="44 peito de peru a moda peito de peru, cream cheese, tomate cereja e manjericao">
-            <b class="nome"><span class="num">44</span><span class="nm">Peito de Peru à Moda</span></b><span class="desc"><span class="tr"> – </span>Peito de peru, cream cheese, tomate cereja e manjericão</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>63<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>77<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-44" data-busca="peito de peru a moda peito de peru, cream cheese, tomate cereja e manjericao">
+            <b class="nome"><span class="nm">Peito de Peru à Moda</span></b><span class="desc"><span class="tr"> – </span>Peito de peru, cream cheese, tomate cereja e manjericão</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>63<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>77<span class="cent">,00</span></span>
           </li>
-          <li class="item rv" id="sabor-45" data-busca="45 maluca mussarela, calabresa, presunto, frango e requeijao">
-            <b class="nome"><span class="num">45</span><span class="nm">Maluca</span></b><span class="desc"><span class="tr"> – </span>Mussarela, calabresa, presunto, frango e requeijão<sup class="ast">*</sup></span><i class="pt"></i><span class="p b"><span class="rs">R$</span>63<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>77<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-45" data-busca="maluca mussarela, calabresa, presunto, frango e requeijao">
+            <b class="nome"><span class="nm">Maluca</span></b><span class="desc"><span class="tr"> – </span>Mussarela, calabresa, presunto, frango e requeijão<sup class="ast">*</sup></span><i class="pt"></i><span class="p b"><span class="rs">R$</span>63<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>77<span class="cent">,00</span></span>
           </li>
-          <li class="item rv" id="sabor-46" data-busca="46 carne seca carne seca temperada com cebola e pimentao cores, palmito e cebola">
-            <b class="nome"><span class="num">46</span><span class="nm">Carne Seca</span></b><span class="desc"><span class="tr"> – </span>Carne seca temperada com cebola e pimentão cores, palmito e cebola</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>75<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>89<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-46" data-busca="carne seca carne seca temperada com cebola e pimentao cores, palmito e cebola">
+            <b class="nome"><span class="nm">Carne Seca</span></b><span class="desc"><span class="tr"> – </span>Carne seca temperada com cebola e pimentão cores, palmito e cebola</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>75<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>89<span class="cent">,00</span></span>
           </li>
-          <li class="item rv" id="sabor-47" data-busca="47 sabor tarento mussarela de bufala, tomate seco, parmesao e bacon">
-            <b class="nome"><span class="num">47</span><span class="nm">Sabor Tarento</span></b><span class="desc"><span class="tr"> – </span>Mussarela de búfala, tomate seco, parmesão e bacon</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>63<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>77<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-47" data-busca="sabor tarento mussarela de bufala, tomate seco, parmesao e bacon">
+            <b class="nome"><span class="nm">Sabor Tarento</span></b><span class="desc"><span class="tr"> – </span>Mussarela de búfala, tomate seco, parmesão e bacon</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>63<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>77<span class="cent">,00</span></span>
           </li>
-          <li class="item rv tem-nova" id="sabor-48" data-busca="48 brocolis com bacon brocolis, bacon e mussarela">
-            <b class="nome"><span class="num">48</span><span class="nm">Brócolis com Bacon <span class="nova">Nova</span></span></b><span class="desc"><span class="tr"> – </span>Brócolis, bacon e mussarela</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>55<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>69<span class="cent">,00</span></span>
+          <li class="item rv tem-nova" id="sabor-48" data-busca="brocolis com bacon brocolis, bacon e mussarela">
+            <b class="nome"><span class="nm">Brócolis com Bacon <span class="nova">Nova</span></span></b><span class="desc"><span class="tr"> – </span>Brócolis, bacon e mussarela</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>55<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>69<span class="cent">,00</span></span>
           </li>
-          <li class="item rv" id="sabor-50" data-busca="50 portuguesa carioca calabresa, mussarela, ovos, tomate, pimentao e cebola">
-            <b class="nome"><span class="num">50</span><span class="nm">Portuguesa Carioca</span></b><span class="desc"><span class="tr"> – </span>Calabresa, mussarela, ovos, tomate, pimentão e cebola</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>63<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>77<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-50" data-busca="portuguesa carioca calabresa, mussarela, ovos, tomate, pimentao e cebola">
+            <b class="nome"><span class="nm">Portuguesa Carioca</span></b><span class="desc"><span class="tr"> – </span>Calabresa, mussarela, ovos, tomate, pimentão e cebola</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>63<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>77<span class="cent">,00</span></span>
           </li>
-          <li class="item rv" id="sabor-51" data-busca="51 nova tarento especial frango ao creme de milho, mussarela e requeijao">
-            <b class="nome"><span class="num">51</span><span class="nm">Nova Tarento Especial</span></b><span class="desc"><span class="tr"> – </span>Frango ao creme de milho, mussarela e requeijão<sup class="ast">*</sup></span><i class="pt"></i><span class="p b"><span class="rs">R$</span>63<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>77<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-51" data-busca="nova tarento especial frango ao creme de milho, mussarela e requeijao">
+            <b class="nome"><span class="nm">Nova Tarento Especial</span></b><span class="desc"><span class="tr"> – </span>Frango ao creme de milho, mussarela e requeijão<sup class="ast">*</sup></span><i class="pt"></i><span class="p b"><span class="rs">R$</span>63<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>77<span class="cent">,00</span></span>
           </li>
-          <li class="item rv" id="sabor-52" data-busca="52 monza peito de peru, bacon fatiado, tomate, mussarela e parmesao">
-            <b class="nome"><span class="num">52</span><span class="nm">Monza</span></b><span class="desc"><span class="tr"> – </span>Peito de peru, bacon fatiado, tomate, mussarela e parmesão</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>63<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>77<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-52" data-busca="monza peito de peru, bacon fatiado, tomate, mussarela e parmesao">
+            <b class="nome"><span class="nm">Monza</span></b><span class="desc"><span class="tr"> – </span>Peito de peru, bacon fatiado, tomate, mussarela e parmesão</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>63<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>77<span class="cent">,00</span></span>
           </li>
         </ul>
       </section>
@@ -534,32 +569,32 @@
       <section class="secao" id="doces" aria-labelledby="t-doces">
         <header class="cab rv"><h2 id="t-doces">*Doces</h2><div class="cols" aria-hidden="true"><span>Brotinho</span><span>Grande</span></div></header>
         <ul class="lista">
-          <li class="item rv" id="sabor-53" data-busca="53 banana doce de leite, rodelas de banana com canela e acucar">
-            <b class="nome"><span class="num">53</span><span class="nm">Banana</span></b><span class="desc"><span class="tr"> – </span>Doce de leite, rodelas de banana com canela e açúcar</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>52<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>65<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-53" data-busca="banana doce de leite, rodelas de banana com canela e acucar">
+            <b class="nome"><span class="nm">Banana</span></b><span class="desc"><span class="tr"> – </span>Doce de leite, rodelas de banana com canela e açúcar</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>52<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>65<span class="cent">,00</span></span>
           </li>
-          <li class="item rv" id="sabor-54" data-busca="54 romeu e julieta goiabada e mussarela">
-            <b class="nome"><span class="num">54</span><span class="nm">Romeu e Julieta</span></b><span class="desc"><span class="tr"> – </span>Goiabada e mussarela</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>52<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>65<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-54" data-busca="romeu e julieta goiabada e mussarela">
+            <b class="nome"><span class="nm">Romeu e Julieta</span></b><span class="desc"><span class="tr"> – </span>Goiabada e mussarela</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>52<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>65<span class="cent">,00</span></span>
           </li>
-          <li class="item rv" id="sabor-55" data-busca="55 sensacao chocolate e morango">
-            <b class="nome"><span class="num">55</span><span class="nm">Sensação</span></b><span class="desc"><span class="tr"> – </span>Chocolate e morango</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>52<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>65<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-55" data-busca="sensacao chocolate e morango">
+            <b class="nome"><span class="nm">Sensação</span></b><span class="desc"><span class="tr"> – </span>Chocolate e morango</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>52<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>65<span class="cent">,00</span></span>
           </li>
-          <li class="item rv" id="sabor-56" data-busca="56 brigadeiro chocolate, granulado e cereja">
-            <b class="nome"><span class="num">56</span><span class="nm">Brigadeiro</span></b><span class="desc"><span class="tr"> – </span>Chocolate, granulado e cereja</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>52<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>65<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-56" data-busca="brigadeiro chocolate, granulado e cereja">
+            <b class="nome"><span class="nm">Brigadeiro</span></b><span class="desc"><span class="tr"> – </span>Chocolate, granulado e cereja</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>52<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>65<span class="cent">,00</span></span>
           </li>
-          <li class="item rv" id="sabor-57" data-busca="57 m&amp;m&#x27;s chocolate e confeito de chocolate m&amp;m&#x27;s">
-            <b class="nome"><span class="num">57</span><span class="nm">M&amp;M&#x27;s</span></b><span class="desc"><span class="tr"> – </span>Chocolate e confeito de chocolate M&amp;M&#x27;s</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>55<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>69<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-57" data-busca="m&amp;m&#x27;s chocolate e confeito de chocolate m&amp;m&#x27;s">
+            <b class="nome"><span class="nm">M&amp;M&#x27;s</span></b><span class="desc"><span class="tr"> – </span>Chocolate e confeito de chocolate M&amp;M&#x27;s</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>55<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>69<span class="cent">,00</span></span>
           </li>
-          <li class="item rv" id="sabor-58" data-busca="58 dois amores chocolate ao leite e chocolate branco">
-            <b class="nome"><span class="num">58</span><span class="nm">Dois Amores</span></b><span class="desc"><span class="tr"> – </span>Chocolate ao leite e chocolate branco</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>52<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>65<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-58" data-busca="dois amores chocolate ao leite e chocolate branco">
+            <b class="nome"><span class="nm">Dois Amores</span></b><span class="desc"><span class="tr"> – </span>Chocolate ao leite e chocolate branco</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>52<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>65<span class="cent">,00</span></span>
           </li>
-          <li class="item rv" id="sabor-59" data-busca="59 nutella nutella, morango e leite ninho">
-            <b class="nome"><span class="num">59</span><span class="nm">Nutella</span></b><span class="desc"><span class="tr"> – </span>Nutella, morango e Leite Ninho</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>75<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>89<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-59" data-busca="nutella nutella, morango e leite ninho">
+            <b class="nome"><span class="nm">Nutella</span></b><span class="desc"><span class="tr"> – </span>Nutella, morango e Leite Ninho</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>75<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>89<span class="cent">,00</span></span>
           </li>
-          <li class="item rv" id="sabor-60" data-busca="60 banana nevada especial banana, chocolate branco gratinado e um toque de acucar">
-            <b class="nome"><span class="num">60</span><span class="nm">Banana Nevada Especial</span></b><span class="desc"><span class="tr"> – </span>Banana, chocolate branco gratinado e um toque de açúcar</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>58<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>73<span class="cent">,00</span></span>
+          <li class="item rv" id="sabor-60" data-busca="banana nevada especial banana, chocolate branco gratinado e um toque de acucar">
+            <b class="nome"><span class="nm">Banana Nevada Especial</span></b><span class="desc"><span class="tr"> – </span>Banana, chocolate branco gratinado e um toque de açúcar</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>58<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>73<span class="cent">,00</span></span>
           </li>
-          <li class="item rv tem-nova" id="sabor-61" data-busca="61 merengue tarento chocolate branco, morango e suspiro">
-            <b class="nome"><span class="num">61</span><span class="nm">Merengue Tarento <span class="nova">Nova</span></span></b><span class="desc"><span class="tr"> – </span>Chocolate branco, morango e suspiro</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>58<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>73<span class="cent">,00</span></span>
+          <li class="item rv tem-nova" id="sabor-61" data-busca="merengue tarento chocolate branco, morango e suspiro">
+            <b class="nome"><span class="nm">Merengue Tarento <span class="nova">Nova</span></span></b><span class="desc"><span class="tr"> – </span>Chocolate branco, morango e suspiro</span><i class="pt"></i><span class="p b"><span class="rs">R$</span>58<span class="cent">,00</span></span><i class="pt c"></i><span class="p g"><span class="rs">R$</span>73<span class="cent">,00</span></span>
           </li>
         </ul>
         <p class="obs rv">*Todas as pizzas doces são servidas frias.</p>
@@ -607,6 +642,7 @@
     </article>
   </main>
 
+  <!--PEDIDOS-->
   <nav class="floating-buttons" aria-label="Canais de pedido">
     <span class="rot">Peça já</span>
     <a href="https://wa.me/5511986953231" class="so-condominio" data-canal="WhatsApp" data-icone="./assets/whatsapp.png" aria-label="Pedir pelo WhatsApp">
@@ -668,6 +704,7 @@
       }
     });
   </script>
+  <!--/PEDIDOS-->
 
   <script>
   (function(){
@@ -735,11 +772,11 @@
       <span class="nv-fita">Novidades</span>
       <h2 id="nv-t">Sabores novos no cardápio!</h2>
       <ul>
-        <li><a href="#sabor-02" data-sabor="sabor-02"><span class="num">02</span><span class="nv-txt"><b>Calagrete</b><small>Calabresa moída, tomate e cebola picados e requeijão</small></span><span class="nv-p"><span class="rs">R$</span>69<small>grande</small></span></a></li>
-        <li><a href="#sabor-32" data-sabor="sabor-32"><span class="num">32</span><span class="nv-txt"><b>Franqueijão</b><small>Frango e requeijão</small></span><span class="nv-p"><span class="rs">R$</span>65<small>grande</small></span></a></li>
-        <li><a href="#sabor-49" data-sabor="sabor-49"><span class="num">49</span><span class="nv-txt"><b>Delicata</b><small>Milho, palmito, tomate cereja e mussarela</small></span><span class="nv-p"><span class="rs">R$</span>69<small>grande</small></span></a></li>
-        <li><a href="#sabor-48" data-sabor="sabor-48"><span class="num">48</span><span class="nv-txt"><b>Brócolis com Bacon</b><small>Brócolis, bacon e mussarela</small></span><span class="nv-p"><span class="rs">R$</span>69<small>grande</small></span></a></li>
-        <li><a href="#sabor-61" data-sabor="sabor-61"><span class="num">61</span><span class="nv-txt"><b>Merengue Tarento</b><small>Chocolate branco, morango e suspiro</small></span><span class="nv-p"><span class="rs">R$</span>73<small>grande</small></span></a></li>
+        <li><a href="#sabor-02" data-sabor="sabor-02"><span class="nv-txt"><b>Calagrete</b><small>Calabresa moída, tomate e cebola picados e requeijão</small></span><span class="nv-p"><span class="rs">R$</span>69<small>grande</small></span></a></li>
+        <li><a href="#sabor-32" data-sabor="sabor-32"><span class="nv-txt"><b>Franqueijão</b><small>Frango e requeijão</small></span><span class="nv-p"><span class="rs">R$</span>65<small>grande</small></span></a></li>
+        <li><a href="#sabor-49" data-sabor="sabor-49"><span class="nv-txt"><b>Delicata</b><small>Milho, palmito, tomate cereja e mussarela</small></span><span class="nv-p"><span class="rs">R$</span>69<small>grande</small></span></a></li>
+        <li><a href="#sabor-48" data-sabor="sabor-48"><span class="nv-txt"><b>Brócolis com Bacon</b><small>Brócolis, bacon e mussarela</small></span><span class="nv-p"><span class="rs">R$</span>69<small>grande</small></span></a></li>
+        <li><a href="#sabor-61" data-sabor="sabor-61"><span class="nv-txt"><b>Merengue Tarento</b><small>Chocolate branco, morango e suspiro</small></span><span class="nv-p"><span class="rs">R$</span>73<small>grande</small></span></a></li>
       </ul>
       <button class="nv-ok" id="nv-ok" type="button">Ver o cardápio</button>
     </div>
