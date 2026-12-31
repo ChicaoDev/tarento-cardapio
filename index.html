@@ -33,9 +33,9 @@
     a{color:inherit}
 
     /* ---------- capa (página 1 do folheto) ---------- */
-    .capa{position:relative;overflow:hidden;text-align:center;padding:44px 16px 34px;
+    .capa{position:relative;overflow:hidden;text-align:center;padding:18px 16px 20px;
       background:var(--azul) url(./assets/fundo.webp) center top/min(100%,680px) auto repeat}
-    .marca{width:min(76vw,340px);margin:0 auto}
+    .marca{width:min(44vw,340px);margin:0 auto}
     .escudo{width:64%;margin:0 auto;filter:drop-shadow(2px 0 0 #fff) drop-shadow(-2px 0 0 #fff) drop-shadow(0 2px 0 #fff) drop-shadow(0 -2px 0 #fff)}
     .pizza{position:relative;margin-top:5%}
     /* fumaça saindo da pizza (logo atual) */
@@ -69,13 +69,21 @@
     .tel b{display:block;font-family:var(--slab);font-weight:400;font-size:clamp(32px,10vw,46px);line-height:1.05;letter-spacing:.01em}
     .tel small{display:flex;align-items:center;justify-content:center;gap:4px;font-family:var(--slab2);font-weight:700;font-size:clamp(13px,3.9vw,17px);white-space:nowrap}
     .tel small svg{width:1.05em;height:1.05em;flex:none}
-    .end{font-family:var(--slab2);font-weight:700;font-size:clamp(20px,6vw,26px);line-height:1.2;margin-top:22px;text-shadow:0 1px 3px rgba(20,30,42,.6)}
-    .chave{position:relative;margin:28px auto 0;padding:4px 30px;max-width:560px}
+    .end{font-family:var(--slab2);font-weight:700;font-size:clamp(20px,6vw,26px);line-height:1.2;margin-top:12px;text-shadow:0 1px 3px rgba(20,30,42,.6)}
+    .chave{position:relative;margin:14px auto 0;padding:4px 30px;max-width:560px}
     .chave > svg{position:absolute;top:0;width:16px;height:100%;color:var(--laranja);overflow:visible}
     .chave > svg.ce{left:0}
     .chave > svg.cd{right:0;transform:scaleX(-1)}
     .capa .chave p{font-family:var(--slab2);font-weight:700;font-size:clamp(15px,4.4vw,19px);line-height:1.25;letter-spacing:.02em}
-    .valido{margin-top:26px;color:var(--cinza);font-size:14px;letter-spacing:.1em;text-transform:uppercase}
+    .valido{margin-top:12px;color:var(--cinza);font-size:14px;letter-spacing:.1em;text-transform:uppercase}
+
+    /* dica de rolagem no fim da capa */
+    .dica{display:inline-flex;align-items:center;gap:6px;margin-top:12px;padding:6px 14px 5px 16px;border-radius:999px;
+      background:rgba(43,63,84,.9);border:2px solid var(--laranja);color:#fff;text-decoration:none;
+      font-family:var(--din);font-weight:700;font-size:14px;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;box-shadow:0 4px 12px rgba(0,0,0,.3)}
+    .dica svg{width:18px;height:18px;flex:none;color:var(--laranja);animation:pula 1.5s ease-in-out infinite}
+    @keyframes pula{0%,100%{transform:translateY(-1px)}50%{transform:translateY(4px)}}
+    @media (prefers-reduced-motion:reduce){.dica svg{animation:none}}
 
     /* entrada da capa */
     .js .capa .e{opacity:0;animation:sobe .8s cubic-bezier(.2,.75,.2,1) both;animation-delay:calc(var(--d,0) * 1ms)}
@@ -238,6 +246,7 @@
       <svg class="cd" viewBox="0 0 16 100" preserveAspectRatio="none" aria-hidden="true"><path d="M15 1C7 1 8 6 8 16V40C8 46 5 50 1 50 5 50 8 54 8 60V84C8 94 7 99 15 99" fill="none" stroke="currentColor" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>
     </div>
     <p class="valido e" style="--d:900">Cardápio válido a partir de janeiro de 2027.</p>
+    <a class="dica e" style="--d:1100" id="dica" href="#cats">Veja o cardápio<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
   </header>
 
   <nav class="cats" id="cats" aria-label="Categorias">
