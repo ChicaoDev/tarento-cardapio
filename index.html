@@ -1,238 +1,660 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Tarento Pizzaria - Cardápio</title>
-    <meta name="description" content="Cardápio da Tarento Pizzaria. Confira nossas pizzas, bebidas e promoções." />
-    <meta name="theme-color" content="#ffffff" />
-    <meta name="apple-mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-    <meta property="og:title" content="Tarento Pizzaria - Cardápio" />
-    <meta property="og:description" content="Confira nosso cardápio com pizzas deliciosas e preços especiais." />
-    <meta property="og:type" content="website" />
-    <style>
-      * {
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-      }
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tarento Pizzaria - Cardápio</title>
+  <meta name="description" content="Cardápio da Tarento Pizzaria, no Cond. São Cristóvão, Osasco/SP. 58 sabores de pizza grande e brotinho, bordas recheadas e pizzas doces.">
+  <meta name="theme-color" content="#354D65">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta property="og:title" content="Tarento Pizzaria - Cardápio">
+  <meta property="og:description" content="Confira nosso cardápio com pizzas deliciosas e preços especiais.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="/assets/og.jpg">
+  <link rel="icon" type="image/png" sizes="64x64" href="./assets/favicon.png">
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Montserrat:wght@600;800&family=Barlow+Condensed:wght@300;400;500;700&family=Zilla+Slab:wght@700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Tarento Pizzaria","servesCuisine":"Pizza","telephone":"+55 11 3591-0133","address":{"@type":"PostalAddress","streetAddress":"Condomínio São Cristóvão","addressLocality":"Osasco","addressRegion":"SP","addressCountry":"BR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"18:00","closes":"23:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Tuesday","opens":"18:00","closes":"23:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Wednesday","opens":"18:00","closes":"23:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Thursday","opens":"18:00","closes":"23:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Friday","opens":"18:00","closes":"23:59"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"18:00","closes":"23:59"}],"hasMenu":{"@type":"Menu","name":"Cardápio 2027","hasMenuSection":[{"@type":"MenuSection","name":"Queijos","hasMenuItem":[{"@type":"MenuItem","name":"Mussarela","description":"Mussarela, tomate e azeitonas","offers":[{"@type":"Offer","name":"Broto","price":"52.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"65.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"2 Queijos","description":"Mussarela, catupiry e tomate","offers":[{"@type":"Offer","name":"Broto","price":"58.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"73.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"3 Queijos","description":"Mussarela, catupiry e provolone","offers":[{"@type":"Offer","name":"Broto","price":"63.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"77.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"Champignon","description":"Champignon, mussarela e catupiry","offers":[{"@type":"Offer","name":"Broto","price":"58.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"73.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"4 Queijos","description":"Mussarela, requeijão, parmesão e provolone","offers":[{"@type":"Offer","name":"Broto","price":"75.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"89.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"Marguerita","description":"Mussarela, parmesão, manjericão e tomate","offers":[{"@type":"Offer","name":"Broto","price":"58.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"73.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"Bacon","description":"Mussarela, bacon e tomate","offers":[{"@type":"Offer","name":"Broto","price":"55.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"69.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"Alho","description":"Mussarela, tomate e alho torrado","offers":[{"@type":"Offer","name":"Broto","price":"52.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"65.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"Milho Verde","description":"Milho verde e mussarela","offers":[{"@type":"Offer","name":"Broto","price":"52.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"65.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"Napolitana","description":"Mussarela, parmesão e tomate","offers":[{"@type":"Offer","name":"Broto","price":"58.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"73.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"Americana","description":"Mussarela, ovos, ervilha e bacon","offers":[{"@type":"Offer","name":"Broto","price":"55.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"69.00","priceCurrency":"BRL"}]}]},{"@type":"MenuSection","name":"Calabresa","hasMenuItem":[{"@type":"MenuItem","name":"Calabresa","description":"Calabresa e cebola","offers":[{"@type":"Offer","name":"Broto","price":"52.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"65.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"Catubresa","description":"Calabresa com catupiry","offers":[{"@type":"Offer","name":"Broto","price":"58.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"73.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"Baiana","description":"Calabresa moída, ovos, cebola e pimenta","offers":[{"@type":"Offer","name":"Broto","price":"52.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"65.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"Toscana","description":"Calabresa fatiada, cebola, mussarela e bacon","offers":[{"@type":"Offer","name":"Broto","price":"58.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"73.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"Mexicana","description":"Calabresa, cebola, bacon e pimenta","offers":[{"@type":"Offer","name":"Broto","price":"52.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"65.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"Calabresa Especial","description":"Calabresa fatiada e mussarela","offers":[{"@type":"Offer","name":"Broto","price":"55.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"69.00","priceCurrency":"BRL"}]}]},{"@type":"MenuSection","name":"Presunto","hasMenuItem":[{"@type":"MenuItem","name":"Portuguesa","description":"Presunto, ovos, cebola e mussarela","offers":[{"@type":"Offer","name":"Broto","price":"58.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"73.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"Francesa","description":"Presunto, ovos, milho e catupiry","offers":[{"@type":"Offer","name":"Broto","price":"58.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"73.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"Bauru","description":"Presunto, mussarela e tomate","offers":[{"@type":"Offer","name":"Broto","price":"55.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"69.00","priceCurrency":"BRL"}]}]},{"@type":"MenuSection","name":"Frango","hasMenuItem":[{"@type":"MenuItem","name":"Caipira","description":"Frango, milho, catupiry e bacon","offers":[{"@type":"Offer","name":"Broto","price":"58.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"73.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"Carijó","description":"Frango, ovos, palmito, mussarela e bacon","offers":[{"@type":"Offer","name":"Broto","price":"58.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"73.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"Frangaço","description":"Frango, palmito, tomate seco e mussarela","offers":[{"@type":"Offer","name":"Broto","price":"58.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"73.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"Francher","description":"Frango e cheddar","offers":[{"@type":"Offer","name":"Broto","price":"55.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"69.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"Franpiry","description":"Frango e catupiry","offers":[{"@type":"Offer","name":"Broto","price":"55.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"69.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"Oba Oba","description":"Frango, mussarela e bacon","offers":[{"@type":"Offer","name":"Broto","price":"58.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"73.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"Franqueijão","description":"Frango e requeijão","offers":[{"@type":"Offer","name":"Broto","price":"52.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"65.00","priceCurrency":"BRL"}]}]},{"@type":"MenuSection","name":"Vegetarianas","hasMenuItem":[{"@type":"MenuItem","name":"Palmito","description":"Palmito e mussarela","offers":[{"@type":"Offer","name":"Broto","price":"55.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"69.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"Escarola","description":"Escarola, mussarela, parmesão e alho frito","offers":[{"@type":"Offer","name":"Broto","price":"58.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"73.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"Brócolis","description":"Brócolis, mussarela e cream cheese","offers":[{"@type":"Offer","name":"Broto","price":"58.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"73.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"Rúcula","description":"Mussarela de búfala, tomate seco e rúcula","offers":[{"@type":"Offer","name":"Broto","price":"58.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"73.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"Abobrinha","description":"Abobrinha, mussarela e parmesão","offers":[{"@type":"Offer","name":"Broto","price":"55.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"69.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"Berinjela","description":"Mussarela, berinjela e parmesão","offers":[{"@type":"Offer","name":"Broto","price":"55.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"69.00","priceCurrency":"BRL"}]}]},{"@type":"MenuSection","name":"Lombo","hasMenuItem":[{"@type":"MenuItem","name":"Lombinho","description":"Lombo, mussarela e tomate","offers":[{"@type":"Offer","name":"Broto","price":"55.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"69.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"Nova Milão","description":"Lombo, palmito e catupiry","offers":[{"@type":"Offer","name":"Broto","price":"55.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"69.00","priceCurrency":"BRL"}]}]},{"@type":"MenuSection","name":"Atum","hasMenuItem":[{"@type":"MenuItem","name":"Atum Especial","description":"Atum, mussarela e cebola","offers":[{"@type":"Offer","name":"Broto","price":"63.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"77.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"Atum à Moda","description":"Atum, palmito, mussarela e bacon","offers":[{"@type":"Offer","name":"Broto","price":"75.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"89.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"Atumpiry","description":"Atum e catupiry","offers":[{"@type":"Offer","name":"Broto","price":"63.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"77.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"Atum","description":"Atum, cebola e tomate","offers":[{"@type":"Offer","name":"Broto","price":"58.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"73.00","priceCurrency":"BRL"}]}]},{"@type":"MenuSection","name":"Especiais","hasMenuItem":[{"@type":"MenuItem","name":"Nordestina","description":"Carne seca temperada com cebola e pimentão cores, palmito, pimentão, mussarela ou catupiry","offers":[{"@type":"Offer","name":"Broto","price":"79.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"95.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"Peperoni","description":"Peperoni e mussarela","offers":[{"@type":"Offer","name":"Broto","price":"63.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"77.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"Peito de Peru","description":"Peito de peru e cream cheese","offers":[{"@type":"Offer","name":"Broto","price":"58.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"73.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"Peito de Peru à Moda","description":"Peito de peru, cream cheese, tomate cereja e manjericão","offers":[{"@type":"Offer","name":"Broto","price":"63.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"77.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"Maluca","description":"Mussarela, calabresa, presunto, frango e catupiry","offers":[{"@type":"Offer","name":"Broto","price":"63.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"77.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"Carne Seca","description":"Carne seca temperada com cebola e pimentão cores, palmito e cebola","offers":[{"@type":"Offer","name":"Broto","price":"75.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"89.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"Sabor Tarento","description":"Mussarela de búfala, tomate seco, parmesão e bacon","offers":[{"@type":"Offer","name":"Broto","price":"63.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"77.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"Brócolis com Bacon","description":"Brócolis, bacon e mussarela","offers":[{"@type":"Offer","name":"Broto","price":"55.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"69.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"Portuguesa Carioca","description":"Calabresa, mussarela, ovos, tomate, pimentão e cebola","offers":[{"@type":"Offer","name":"Broto","price":"63.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"77.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"Nova Tarento Especial","description":"Frango ao creme de milho, mussarela e requeijão","offers":[{"@type":"Offer","name":"Broto","price":"63.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"77.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"Monza","description":"Peito de peru, bacon fatiado, tomate, mussarela e parmesão","offers":[{"@type":"Offer","name":"Broto","price":"63.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"77.00","priceCurrency":"BRL"}]}]},{"@type":"MenuSection","name":"Doces","hasMenuItem":[{"@type":"MenuItem","name":"Banana","description":"Doce de leite, rodelas de banana com canela e açúcar","offers":[{"@type":"Offer","name":"Broto","price":"52.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"65.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"Romeu e Julieta","description":"Goiabada e mussarela","offers":[{"@type":"Offer","name":"Broto","price":"52.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"65.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"Sensação","description":"Chocolate e morango","offers":[{"@type":"Offer","name":"Broto","price":"52.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"65.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"Brigadeiro","description":"Chocolate, granulado e cereja","offers":[{"@type":"Offer","name":"Broto","price":"52.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"65.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"M&M's","description":"Chocolate e confeito de chocolate M&M's","offers":[{"@type":"Offer","name":"Broto","price":"55.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"69.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"Dois Amores","description":"Chocolate ao leite e chocolate branco","offers":[{"@type":"Offer","name":"Broto","price":"52.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"65.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"Nutella","description":"Nutella, morango e Leite Ninho","offers":[{"@type":"Offer","name":"Broto","price":"75.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"89.00","priceCurrency":"BRL"}]},{"@type":"MenuItem","name":"Banana Nevada Especial","description":"Banana, chocolate branco gratinado e um toque de açúcar","offers":[{"@type":"Offer","name":"Broto","price":"58.00","priceCurrency":"BRL"},{"@type":"Offer","name":"Grande","price":"73.00","priceCurrency":"BRL"}]}]}]}}</script>
+  <script>document.documentElement.classList.add('js')</script>
+  <style>
+    :root{
+      --azul:#354D65; --azul-esc:#2B3F54; --laranja:#F7992A; --laranja-esc:#D57E1C; --tinta:#231F20; --cinza:#B4C0CC;
+      --slab:'Alfa Slab One',Georgia,serif;
+      --slab2:'Zilla Slab',Georgia,serif;
+      --din:'Barlow Condensed','Arial Narrow',sans-serif;
+    }
+    *{margin:0;padding:0;box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:56px}
+    body{background:var(--azul);color:#fff;font-family:var(--din);font-size:17px;line-height:1.3;padding-bottom:40px;overflow-x:hidden}
+    img{display:block;max-width:100%;height:auto}
+    a{color:inherit}
 
-      body {
-        background: #fff;
-      }
+    /* ---------- capa (página 1 do folheto) ---------- */
+    .capa{position:relative;overflow:hidden;text-align:center;padding:44px 16px 34px;
+      background:var(--azul) url(./assets/fundo.webp) center top/min(100%,680px) auto repeat}
+    .marca{width:min(76vw,340px);margin:0 auto}
+    .escudo{width:64%;margin:0 auto;filter:drop-shadow(2px 0 0 #fff) drop-shadow(-2px 0 0 #fff) drop-shadow(0 2px 0 #fff) drop-shadow(0 -2px 0 #fff)}
+    .pizza{position:relative;margin-top:5%}
+    /* fumaça saindo da pizza (logo atual) */
+    .fumaca{position:absolute;left:6%;width:88%;top:2%;height:62%;overflow:visible;pointer-events:none}
+    .fumaca path{fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;opacity:0;filter:blur(1.6px);
+      transform-box:fill-box;transform-origin:50% 100%;animation:fumaca 5.5s ease-out infinite}
+    .fumaca path:nth-child(2){animation-delay:1.1s}
+    .fumaca path:nth-child(3){animation-delay:2.2s}
+    .fumaca path:nth-child(4){animation-delay:3.3s}
+    .fumaca path:nth-child(5){animation-delay:4.4s}
+    @keyframes fumaca{0%{opacity:0;transform:translateY(16px) scaleY(.6)}30%{opacity:.42}70%{opacity:.18}
+      100%{opacity:0;transform:translateY(-16px) scaleY(1.15) translateX(5px)}}
 
-      .menu-container img {
-        display: block;
-        width: 100%;
-        height: auto;
-      }
+    /* logo novo (teste) */
+    .marca.logo-novo{width:min(78vw,320px)}
+    .marca.logo-novo svg.escudo-novo{width:58%;margin:0 auto;display:block;overflow:visible;filter:drop-shadow(0 10px 18px rgba(10,18,28,.45))}
+    .vapor path{animation:vapor 3s ease-in-out infinite}
+    .vapor path:nth-child(2){animation-delay:.5s}
+    .vapor path:nth-child(3){animation-delay:1s}
+    @keyframes vapor{0%,100%{opacity:1;transform:translateY(0)}50%{opacity:.35;transform:translateY(-6px)}}
+    .nome-novo{font-family:'Montserrat',sans-serif;font-weight:800;font-size:clamp(40px,13vw,64px);line-height:1;letter-spacing:.01em;margin-top:12px;
+      text-shadow:0 3px 10px rgba(10,18,28,.45)}
+    .sub-novo{font-family:'Montserrat',sans-serif;font-weight:600;font-size:clamp(17px,5.4vw,26px);letter-spacing:.32em;text-indent:.32em;color:#D4AF37;margin-top:4px}
+    .marca.logo-novo .pizza{margin-top:4%;width:92%;margin-left:auto;margin-right:auto}
 
-      .floating-buttons {
-        position: fixed;
-        bottom: 20px;
-        right: 20px;
-        display: flex;
-        flex-direction: column;
-        gap: 12px;
-        z-index: 1000;
-      }
+    .tel{position:relative;display:block;width:min(calc(100vw - 72px),410px);margin:-3% auto 0;text-decoration:none;color:var(--tinta);z-index:1}
+    .tel .corpo{position:relative;display:block;background:var(--laranja);padding:7px 10px 8px;z-index:1}
+    .tel::before,.tel::after{content:"";position:absolute;bottom:-12px;width:34px;height:70%;background:var(--laranja-esc);z-index:0}
+    .tel::before{left:-22px;clip-path:polygon(0 0,100% 0,100% 100%,0 100%,38% 50%)}
+    .tel::after{right:-22px;clip-path:polygon(0 0,100% 0,62% 50%,100% 100%,0 100%)}
+    .tel b{display:block;font-family:var(--slab);font-weight:400;font-size:clamp(32px,10vw,46px);line-height:1.05;letter-spacing:.01em}
+    .tel small{display:flex;align-items:center;justify-content:center;gap:4px;font-family:var(--slab2);font-weight:700;font-size:clamp(13px,3.9vw,17px);white-space:nowrap}
+    .tel small svg{width:1.05em;height:1.05em;flex:none}
+    .end{font-family:var(--slab2);font-weight:700;font-size:clamp(20px,6vw,26px);line-height:1.2;margin-top:22px;text-shadow:0 1px 3px rgba(20,30,42,.6)}
+    .chave{position:relative;margin:28px auto 0;padding:4px 30px;max-width:560px}
+    .chave > svg{position:absolute;top:0;width:16px;height:100%;color:var(--laranja);overflow:visible}
+    .chave > svg.ce{left:0}
+    .chave > svg.cd{right:0;transform:scaleX(-1)}
+    .capa .chave p{font-family:var(--slab2);font-weight:700;font-size:clamp(15px,4.4vw,19px);line-height:1.25;letter-spacing:.02em}
+    .valido{margin-top:26px;color:var(--cinza);font-size:14px;letter-spacing:.1em;text-transform:uppercase}
 
-      .floating-buttons a {
-        display: block;
-        width: 56px;
-        height: 56px;
-        border-radius: 50%;
-        overflow: hidden;
-        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
-        transition: transform 0.2s ease, box-shadow 0.2s ease;
-      }
+    /* entrada da capa */
+    .js .capa .e{opacity:0;animation:sobe .8s cubic-bezier(.2,.75,.2,1) both;animation-delay:calc(var(--d,0) * 1ms)}
+    .js .capa .escudo.e{animation-name:cai;animation-duration:1s}
+    @keyframes sobe{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+    @keyframes cai{0%{opacity:0;transform:translateY(-30px) scale(.94)}100%{opacity:1;transform:none}}
 
-      .floating-buttons a:hover {
-        transform: scale(1.1);
-        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
-      }
+    /* ---------- barra de categorias ---------- */
+    .cats{position:sticky;top:0;z-index:50;background:var(--azul-esc);border-bottom:2px solid var(--laranja)}
+    .cats .in{max-width:760px;margin:0 auto;display:flex;align-items:center}
+    .lupa,.fecha{flex:none;width:46px;height:46px;border:0;background:none;color:#fff;display:grid;place-items:center;cursor:pointer}
+    .lupa svg,.fecha svg{width:21px;height:21px}
+    .chips{flex:1;display:flex;overflow-x:auto;scrollbar-width:none;scroll-behavior:smooth}
+    .chips::-webkit-scrollbar{display:none}
+    .chips a{flex:none;padding:13px 11px 11px;font-weight:500;font-size:16px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;
+      color:#fff;border-bottom:3px solid transparent;transition:color .2s,border-color .2s}
+    .chips a.ativo{color:var(--laranja);border-color:var(--laranja)}
+    .busca{display:none;flex:1;align-items:center;padding-left:10px}
+    .busca input{flex:1;min-width:0;height:36px;border:0;border-radius:4px;padding:0 10px;font:500 18px var(--din);letter-spacing:.04em;
+      text-transform:uppercase;background:#fff;color:var(--tinta);outline:none}
+    .busca input::placeholder{text-transform:none;color:#7A8794;letter-spacing:.02em}
+    .busca input::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none}
+    .cats.buscando .chips,.cats.buscando .lupa{display:none}
+    .cats.buscando .busca{display:flex}
+    .resultado{display:none;text-align:center;padding:18px 0 0;font-size:17px;letter-spacing:.08em;text-transform:uppercase;color:var(--cinza)}
+    body.filtrando .resultado{display:block}
+    .oculto{display:none!important}
 
-      .floating-buttons a:active {
-        transform: scale(0.95);
-      }
+    /* ---------- páginas com moldura ---------- */
+    main{max-width:760px;margin:0 auto;padding:0 12px}
+    .painel{position:relative;margin:46px 0 0;padding:44px 18px 0}
+    .moldura{position:absolute;inset:0;box-shadow:inset 0 0 0 2px #fff;overflow:hidden;pointer-events:none;z-index:2}
+    .canto{position:absolute;width:44px;height:44px;border-radius:50%;background:var(--azul);box-shadow:inset 0 0 0 2px #fff;z-index:1}
+    .canto.a{left:-22px;top:-22px}.canto.b{right:-22px;top:-22px}.canto.c{left:-22px;bottom:-22px}.canto.d{right:-22px;bottom:-22px}
+    .fita{position:absolute;left:50%;top:0;transform:translate(-50%,-50%);z-index:3;width:min(64%,270px)}
+    .fita::before,.fita::after{content:"";position:absolute;top:22%;width:22px;height:90%;background:var(--laranja-esc)}
+    .fita::before{left:-14px;clip-path:polygon(0 0,100% 0,100% 100%,0 100%,45% 50%)}
+    .fita::after{right:-14px;clip-path:polygon(0 0,100% 0,55% 50%,100% 100%,0 100%)}
+    .fita span{position:relative;z-index:1;display:block;background:var(--laranja);color:var(--azul);text-align:center;
+      font-family:var(--slab);font-size:26px;line-height:1;padding:7px 0 8px;letter-spacing:.32em;text-indent:.32em;
+      box-shadow:inset 0 0 0 2px rgba(255,255,255,.25)}
+    .secao{padding-top:22px}
+    .secao:first-of-type{padding-top:8px}
+    .cab{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;margin-bottom:6px}
+    .cab h2{min-width:0;font-family:var(--slab);font-weight:400;font-size:clamp(18px,5.4vw,26px);line-height:1;color:var(--laranja);text-transform:uppercase;letter-spacing:.02em}
+    .cols{flex:none;display:flex;gap:14px;color:var(--laranja);font-weight:500;font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+    .cols span{width:70px;text-align:right}
+    .lista{list-style:none}
+    .item{display:grid;grid-template-columns:minmax(0,max-content) minmax(14px,1fr) 70px 14px 70px;align-items:end;
+      padding:7px 0 8px;font-size:18px;text-transform:uppercase;letter-spacing:.01em}
+    .nome{grid-column:1;grid-row:1;font-weight:700;letter-spacing:.02em}
+    .pt{grid-column:2;grid-row:1;height:0;margin:0 4px 6px;border-bottom:3px dotted rgba(255,255,255,.85)}
+    .pt.c{grid-column:4;margin:0 2px 6px}
+    .p{grid-row:1;text-align:right;font-weight:300;white-space:nowrap;font-variant-numeric:tabular-nums}
+    .p.b{grid-column:3}.p.g{grid-column:5}
+    .desc{grid-column:1/-1;grid-row:2;font-weight:300;font-size:16.5px;color:#E6ECF2;margin-top:1px}
+    .desc .tr{display:none}
+    .nova{display:inline-block;vertical-align:2px;margin-left:4px;padding:1px 6px 0;border-radius:3px;background:var(--laranja);color:var(--azul);
+      font-size:12px;font-weight:700;letter-spacing:.1em;animation:pisca 2.4s ease-in-out infinite}
+    @keyframes pisca{0%,100%{box-shadow:0 0 0 0 rgba(247,153,42,.0)}50%{box-shadow:0 0 0 4px rgba(247,153,42,.25)}}
+    .ast{color:var(--laranja);font-weight:700;line-height:0;vertical-align:.35em;font-size:.85em;margin-left:1px}
+    .obs{text-align:center;font-size:15.5px;letter-spacing:.08em;text-transform:uppercase;padding:14px 4px 0;color:#fff}
+    .faixa-lj{display:flex;flex-direction:column;align-items:center;gap:2px;margin:26px -18px 0;padding:11px 14px 12px;background:var(--laranja);
+      text-align:center;font-weight:500;font-size:15px;letter-spacing:.05em;text-transform:uppercase;line-height:1.2}
+    .faixa-lj .dk{color:var(--azul)}
+    .painel::after{content:"";display:block;height:32px}
 
-      .floating-buttons img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-      }
+    /* página dos doces e informações */
+    .pontilhado{width:60%;margin:22px auto;border-bottom:3px dotted rgba(255,255,255,.8)}
+    .pontilhado.longo{width:100%}
+    .bloco{text-align:center;text-transform:uppercase}
+    .bloco .chave{margin-top:0;padding:4px 30px}
+    .bloco p{font-size:clamp(16px,4.6vw,23px);letter-spacing:.03em;line-height:1.2}
+    .bloco h3{font-family:var(--slab);font-weight:400;color:var(--laranja);font-size:clamp(22px,6.3vw,42px);line-height:1;letter-spacing:.03em;margin-bottom:6px}
+    .bloco .linhas span{display:block;font-size:clamp(15px,4.3vw,23px);letter-spacing:.02em;line-height:1.25}
+    .bloco .horas h3{color:#fff;font-size:clamp(17px,4.9vw,30px);padding-bottom:6px;border-bottom:3px solid var(--laranja);margin-bottom:8px}
+    .bloco .horas .linhas span{font-size:clamp(14px,4.2vw,18px)}
+    .bloco .linhas .nw{display:inline;white-space:nowrap;font-size:inherit}
+    .bloco .req{font-size:14px;letter-spacing:.08em;margin-top:6px;color:var(--cinza)}
+    .pagamento{margin:26px -18px 0;background:#fff;padding:14px 16px}
+    .pagamento img{margin:0 auto}
 
-      /* Modal */
-      .modal-overlay {
-        position: fixed;
-        inset: 0;
-        background: rgba(0, 0, 0, 0.5);
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        z-index: 2000;
-        opacity: 0;
-        visibility: hidden;
-        transition: opacity 0.2s ease, visibility 0.2s ease;
-      }
+    /* aparece ao rolar */
+    .js .rv{opacity:0;transform:translateY(10px)}
+    .js .rv.in{opacity:1;transform:none;transition:opacity .5s ease,transform .5s ease}
 
-      .modal-overlay.active {
-        opacity: 1;
-        visibility: visible;
-      }
+    @media (min-width:700px){
+      .painel{padding:50px 34px 0}
+      .faixa-lj,.pagamento{margin-left:-34px;margin-right:-34px}
+      .item{font-size:19px}
+      .desc{font-size:17.5px}
+    }
+    @media (max-width:360px){
+      .item{font-size:16.5px;grid-template-columns:minmax(0,max-content) minmax(12px,1fr) 62px 12px 62px}.cols span{width:62px}
+    }
+    @media (prefers-reduced-motion:reduce){
+      *,*::before,*::after{animation:none!important;transition:none!important}
+      .fumaca path{opacity:.25}
+      .js .rv,.js .capa .e{opacity:1;transform:none}
+    }
 
-      .modal {
-        background: #fff;
-        border-radius: 16px;
-        padding: 24px;
-        max-width: 320px;
-        margin: 16px;
-        text-align: center;
-        transform: scale(0.9);
-        transition: transform 0.2s ease;
-        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
-      }
+    /* ---------- botões flutuantes (iguais ao site anterior) ---------- */
+    .floating-buttons{position:fixed;bottom:20px;right:20px;display:flex;flex-direction:column;gap:12px;z-index:1000}
+    .floating-buttons a{display:block;width:56px;height:56px;border-radius:50%;overflow:hidden;box-shadow:0 4px 12px rgba(0,0,0,.3);
+      transition:transform .2s ease,box-shadow .2s ease}
+    .floating-buttons a:hover{transform:scale(1.1);box-shadow:0 6px 20px rgba(0,0,0,.4)}
+    .floating-buttons a:active{transform:scale(.95)}
+    .floating-buttons img{width:100%;height:100%;object-fit:cover}
 
-      .modal-overlay.active .modal {
-        transform: scale(1);
-      }
-
-      .modal-icon {
-        width: 48px;
-        height: 48px;
-        margin-bottom: 16px;
-      }
-
-      .modal p {
-        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-        font-size: 15px;
-        line-height: 1.5;
-        color: #333;
-        margin-bottom: 20px;
-      }
-
-      .modal-buttons {
-        display: flex;
-        gap: 12px;
-      }
-
-      .modal-btn {
-        flex: 1;
-        padding: 12px 16px;
-        border: none;
-        border-radius: 8px;
-        font-size: 14px;
-        font-weight: 600;
-        cursor: pointer;
-        transition: background 0.2s ease;
-      }
-
-      .modal-btn-cancel {
-        background: #e5e5e5;
-        color: #333;
-      }
-
-      .modal-btn-cancel:hover {
-        background: #d5d5d5;
-      }
-
-      .modal-btn-confirm {
-        background: #25D366;
-        color: #fff;
-      }
-
-      .modal-btn-confirm:hover {
-        background: #1fb855;
-      }
-    </style>
-  </head>
-  <body>
-    <main class="menu-container">
-      <img
-        src="./assets/folheto-pizzaria_148x210mm_janeiro2026.jpg"
-        alt="Cardápio Tarento Pizzaria - Página 1: Pizzas tradicionais"
-        width="148"
-        height="210"
-        loading="eager"
-        decoding="async"
-      />
-      <img
-        src="./assets/folheto-pizzaria_148x210mm_janeiro20262.jpg"
-        alt="Cardápio Tarento Pizzaria - Página 2: Pizzas especiais"
-        width="148"
-        height="210"
-        loading="lazy"
-        decoding="async"
-      />
-      <img
-        src="./assets/folheto-pizzaria_148x210mm_janeiro20263.jpg"
-        alt="Cardápio Tarento Pizzaria - Página 3: Pizzas doces e bebidas"
-        width="148"
-        height="210"
-        loading="lazy"
-        decoding="async"
-      />
-      <img
-        src="./assets/folheto-pizzaria_148x210mm_janeiro20264.jpg"
-        alt="Cardápio Tarento Pizzaria - Página 4: Promoções e informações"
-        width="148"
-        height="210"
-        loading="lazy"
-        decoding="async"
-      />
-    </main>
-
-    <nav class="floating-buttons" aria-label="Canais de pedido">
-      <a href="#" id="whatsapp-btn" aria-label="Pedir pelo WhatsApp">
-        <img src="./assets/whatsapp.png" alt="WhatsApp" />
-      </a>
-      <a href="https://www.ifood.com.br/delivery/osasco-sp/tarento-pizzaria-bandeiras/c283304b-a3a6-4b58-9bc1-518c0e721f40?utm_medium=share" target="_blank" rel="noopener noreferrer" aria-label="Pedir pelo iFood">
-        <img src="./assets/ifood.png" alt="iFood" />
-      </a>
-      <a href="https://oia.99app.com/dlp9/UF4rmn" target="_blank" rel="noopener noreferrer" aria-label="Pedir pelo 99Food">
-        <img src="./assets/99.png" alt="99Food" />
-      </a>
-    </nav>
-
-    <!-- WhatsApp Confirmation Modal -->
-    <div class="modal-overlay" id="modal">
-      <div class="modal">
-        <img src="./assets/whatsapp.png" alt="" class="modal-icon" />
-        <p>Os pedidos através do WhatsApp são exclusivamente para entregas dentro do condomínio São Cristovão.</p>
-        <div class="modal-buttons">
-          <button class="modal-btn modal-btn-cancel" id="modal-cancel">Cancelar</button>
-          <button class="modal-btn modal-btn-confirm" id="modal-confirm">Continuar</button>
-        </div>
+    /* ---------- aviso do WhatsApp (igual ao site anterior) ---------- */
+    .modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center;z-index:2000;
+      opacity:0;visibility:hidden;transition:opacity .2s ease,visibility .2s ease}
+    .modal-overlay.active{opacity:1;visibility:visible}
+    .modal{background:#fff;border-radius:16px;padding:24px;max-width:320px;margin:16px;text-align:center;transform:scale(.9);
+      transition:transform .2s ease;box-shadow:0 8px 32px rgba(0,0,0,.2)}
+    .modal-overlay.active .modal{transform:scale(1)}
+    .modal-icon{width:48px;height:48px;margin:0 auto 16px;border-radius:50%}
+    .modal p{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;font-size:15px;line-height:1.5;color:#333;margin-bottom:20px}
+    .modal-buttons{display:flex;gap:12px}
+    .modal-btn{flex:1;padding:12px 16px;border:none;border-radius:8px;font-size:14px;font-weight:600;cursor:pointer;transition:background .2s ease}
+    .modal-btn-cancel{background:#e5e5e5;color:#333}
+    .modal-btn-cancel:hover{background:#d5d5d5}
+    .modal-btn-confirm{background:#25D366;color:#fff}
+    .modal-btn-confirm:hover{background:#1fb855}
+  </style>
+</head>
+<body>
+  <header class="capa" id="topo">
+    <div class="marca">
+      <img class="escudo e" src="./assets/escudo.webp" width="440" height="585" alt="O sabor Tarento">
+      <div class="pizza e" style="--d:250">
+        <img src="./assets/pizza.webp" width="560" height="401" alt="Pizza">
+        <svg class="fumaca" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M14 98 C8 86 20 76 14 64 S20 44 14 32"/>
+          <path d="M32 92 C26 80 38 70 32 58 S38 38 32 24"/>
+          <path d="M50 70 C44 58 56 48 50 36 S56 16 50 4"/>
+          <path d="M68 92 C62 80 74 70 68 58 S74 38 68 24"/>
+          <path d="M86 98 C80 86 92 76 86 64 S92 44 86 32"/>
+        </svg>
       </div>
     </div>
 
-    <script>
-      const whatsappUrl = 'https://wa.me/5511986953231';
-      const modal = document.getElementById('modal');
-      const whatsappBtn = document.getElementById('whatsapp-btn');
-      const cancelBtn = document.getElementById('modal-cancel');
-      const confirmBtn = document.getElementById('modal-confirm');
+    <a class="tel e" href="tel:+551135910133" style="--d:450" aria-label="Ligar para (11) 3591-0133">
+      <span class="corpo">
+        <b>(11) 3591-0133</b>
+        <small><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.6-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3Z"/></svg>(11) 9.8695-3231 | (11) 9.6047-9423</small>
+      </span>
+    </a>
+    <p class="end e" style="--d:650">Cond. São Cristóvão<br>Osasco/SP</p>
+    <div class="chave e" style="--d:800">
+      <svg class="ce" viewBox="0 0 16 100" preserveAspectRatio="none" aria-hidden="true"><path d="M15 1C7 1 8 6 8 16V40C8 46 5 50 1 50 5 50 8 54 8 60V84C8 94 7 99 15 99" fill="none" stroke="currentColor" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>
+      <p>Para consultar as promoções da semana, mande uma mensagem para nosso Whatsapp.</p>
+      <svg class="cd" viewBox="0 0 16 100" preserveAspectRatio="none" aria-hidden="true"><path d="M15 1C7 1 8 6 8 16V40C8 46 5 50 1 50 5 50 8 54 8 60V84C8 94 7 99 15 99" fill="none" stroke="currentColor" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>
+    </div>
+    <p class="valido e" style="--d:900">Cardápio válido a partir de janeiro de 2027.</p>
+  </header>
 
-      whatsappBtn.addEventListener('click', (e) => {
+  <nav class="cats" id="cats" aria-label="Categorias">
+    <div class="in">
+      <button class="lupa" id="lupa" type="button" aria-label="Buscar sabor ou ingrediente">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      </button>
+      <div class="chips" id="chips">
+        <a href="#queijos" data-alvo="queijos">Queijos</a>
+        <a href="#calabresa" data-alvo="calabresa">Calabresa</a>
+        <a href="#presunto" data-alvo="presunto">Presunto</a>
+        <a href="#frango" data-alvo="frango">Frango</a>
+        <a href="#vegetarianas" data-alvo="vegetarianas">Vegetarianas</a>
+        <a href="#lombo" data-alvo="lombo">Lombo</a>
+        <a href="#atum" data-alvo="atum">Atum</a>
+        <a href="#especiais" data-alvo="especiais">Especiais</a>
+        <a href="#doces" data-alvo="doces">Doces</a>
+        <a href="#bordas" data-alvo="bordas">Bordas</a>
+      </div>
+      <div class="busca">
+        <input id="q" type="search" autocomplete="off" placeholder="Buscar sabor ou ingrediente" aria-label="Buscar sabor ou ingrediente">
+        <button class="fecha" id="fecha" type="button" aria-label="Fechar busca">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main id="cardapio">
+    <p class="resultado" id="resultado" aria-live="polite"></p>
+
+    <article class="painel" id="painel1">
+      <div class="moldura" aria-hidden="true"><span class="canto a"></span><span class="canto b"></span><span class="canto c"></span><span class="canto d"></span></div>
+      <div class="fita"><span>Pizzas</span></div>
+      <section class="secao" id="queijos" aria-labelledby="t-queijos">
+        <header class="cab rv"><h2 id="t-queijos">Queijos</h2><div class="cols" aria-hidden="true"><span>Brotinho</span><span>Grande</span></div></header>
+        <ul class="lista">
+          <li class="item rv" data-busca="01 mussarela mussarela, tomate e azeitonas">
+            <b class="nome">01 Mussarela</b><span class="desc"><span class="tr"> – </span>Mussarela, tomate e azeitonas</span><i class="pt"></i><span class="p b">R$52,00</span><i class="pt c"></i><span class="p g">R$65,00</span>
+          </li>
+          <li class="item rv" data-busca="03 2 queijos mussarela, catupiry e tomate">
+            <b class="nome">03 2 Queijos</b><span class="desc"><span class="tr"> – </span>Mussarela, catupiry e tomate</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
+          </li>
+          <li class="item rv" data-busca="04 3 queijos mussarela, catupiry e provolone">
+            <b class="nome">04 3 Queijos</b><span class="desc"><span class="tr"> – </span>Mussarela, catupiry e provolone</span><i class="pt"></i><span class="p b">R$63,00</span><i class="pt c"></i><span class="p g">R$77,00</span>
+          </li>
+          <li class="item rv" data-busca="05 champignon champignon, mussarela e catupiry">
+            <b class="nome">05 Champignon</b><span class="desc"><span class="tr"> – </span>Champignon, mussarela e catupiry</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
+          </li>
+          <li class="item rv" data-busca="06 4 queijos mussarela, requeijao, parmesao e provolone">
+            <b class="nome">06 4 Queijos</b><span class="desc"><span class="tr"> – </span>Mussarela, requeijão<sup class="ast">*</sup>, parmesão e provolone</span><i class="pt"></i><span class="p b">R$75,00</span><i class="pt c"></i><span class="p g">R$89,00</span>
+          </li>
+          <li class="item rv" data-busca="07 marguerita mussarela, parmesao, manjericao e tomate">
+            <b class="nome">07 Marguerita</b><span class="desc"><span class="tr"> – </span>Mussarela, parmesão, manjericão e tomate</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
+          </li>
+          <li class="item rv" data-busca="08 bacon mussarela, bacon e tomate">
+            <b class="nome">08 Bacon</b><span class="desc"><span class="tr"> – </span>Mussarela, bacon e tomate</span><i class="pt"></i><span class="p b">R$55,00</span><i class="pt c"></i><span class="p g">R$69,00</span>
+          </li>
+          <li class="item rv" data-busca="09 alho mussarela, tomate e alho torrado">
+            <b class="nome">09 Alho</b><span class="desc"><span class="tr"> – </span>Mussarela, tomate e alho torrado</span><i class="pt"></i><span class="p b">R$52,00</span><i class="pt c"></i><span class="p g">R$65,00</span>
+          </li>
+          <li class="item rv" data-busca="10 milho verde milho verde e mussarela">
+            <b class="nome">10 Milho Verde</b><span class="desc"><span class="tr"> – </span>Milho verde e mussarela</span><i class="pt"></i><span class="p b">R$52,00</span><i class="pt c"></i><span class="p g">R$65,00</span>
+          </li>
+          <li class="item rv" data-busca="11 napolitana mussarela, parmesao e tomate">
+            <b class="nome">11 Napolitana</b><span class="desc"><span class="tr"> – </span>Mussarela, parmesão e tomate</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
+          </li>
+          <li class="item rv" data-busca="12 americana mussarela, ovos, ervilha e bacon">
+            <b class="nome">12 Americana</b><span class="desc"><span class="tr"> – </span>Mussarela, ovos, ervilha e bacon</span><i class="pt"></i><span class="p b">R$55,00</span><i class="pt c"></i><span class="p g">R$69,00</span>
+          </li>
+        </ul>
+      </section>
+      <section class="secao" id="calabresa" aria-labelledby="t-calabresa">
+        <header class="cab rv"><h2 id="t-calabresa">Calabresa</h2><div class="cols" aria-hidden="true"><span>Brotinho</span><span>Grande</span></div></header>
+        <ul class="lista">
+          <li class="item rv" data-busca="13 calabresa calabresa e cebola">
+            <b class="nome">13 Calabresa</b><span class="desc"><span class="tr"> – </span>Calabresa e cebola</span><i class="pt"></i><span class="p b">R$52,00</span><i class="pt c"></i><span class="p g">R$65,00</span>
+          </li>
+          <li class="item rv" data-busca="14 catubresa calabresa com catupiry">
+            <b class="nome">14 Catubresa</b><span class="desc"><span class="tr"> – </span>Calabresa com catupiry</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
+          </li>
+          <li class="item rv" data-busca="15 baiana calabresa moida, ovos, cebola e pimenta">
+            <b class="nome">15 Baiana</b><span class="desc"><span class="tr"> – </span>Calabresa moída, ovos, cebola e pimenta</span><i class="pt"></i><span class="p b">R$52,00</span><i class="pt c"></i><span class="p g">R$65,00</span>
+          </li>
+          <li class="item rv" data-busca="16 toscana calabresa fatiada, cebola, mussarela e bacon">
+            <b class="nome">16 Toscana</b><span class="desc"><span class="tr"> – </span>Calabresa fatiada, cebola, mussarela e bacon</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
+          </li>
+          <li class="item rv" data-busca="17 mexicana calabresa, cebola, bacon e pimenta">
+            <b class="nome">17 Mexicana</b><span class="desc"><span class="tr"> – </span>Calabresa, cebola, bacon e pimenta</span><i class="pt"></i><span class="p b">R$52,00</span><i class="pt c"></i><span class="p g">R$65,00</span>
+          </li>
+          <li class="item rv" data-busca="18 calabresa especial calabresa fatiada e mussarela">
+            <b class="nome">18 Calabresa Especial</b><span class="desc"><span class="tr"> – </span>Calabresa fatiada e mussarela</span><i class="pt"></i><span class="p b">R$55,00</span><i class="pt c"></i><span class="p g">R$69,00</span>
+          </li>
+        </ul>
+      </section>
+      <section class="secao" id="presunto" aria-labelledby="t-presunto">
+        <header class="cab rv"><h2 id="t-presunto">Presunto</h2><div class="cols" aria-hidden="true"><span>Brotinho</span><span>Grande</span></div></header>
+        <ul class="lista">
+          <li class="item rv" data-busca="19 portuguesa presunto, ovos, cebola e mussarela">
+            <b class="nome">19 Portuguesa</b><span class="desc"><span class="tr"> – </span>Presunto, ovos, cebola e mussarela</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
+          </li>
+          <li class="item rv" data-busca="20 francesa presunto, ovos, milho e catupiry">
+            <b class="nome">20 Francesa</b><span class="desc"><span class="tr"> – </span>Presunto, ovos, milho e catupiry</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
+          </li>
+          <li class="item rv" data-busca="21 bauru presunto, mussarela e tomate">
+            <b class="nome">21 Bauru</b><span class="desc"><span class="tr"> – </span>Presunto, mussarela e tomate</span><i class="pt"></i><span class="p b">R$55,00</span><i class="pt c"></i><span class="p g">R$69,00</span>
+          </li>
+        </ul>
+      </section>
+      <section class="secao" id="frango" aria-labelledby="t-frango">
+        <header class="cab rv"><h2 id="t-frango">Frango</h2><div class="cols" aria-hidden="true"><span>Brotinho</span><span>Grande</span></div></header>
+        <ul class="lista">
+          <li class="item rv" data-busca="22 caipira frango, milho, catupiry e bacon">
+            <b class="nome">22 Caipira</b><span class="desc"><span class="tr"> – </span>Frango, milho, catupiry e bacon</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
+          </li>
+          <li class="item rv" data-busca="23 carijo frango, ovos, palmito, mussarela e bacon">
+            <b class="nome">23 Carijó</b><span class="desc"><span class="tr"> – </span>Frango, ovos, palmito, mussarela e bacon</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
+          </li>
+          <li class="item rv" data-busca="24 frangaco frango, palmito, tomate seco e mussarela">
+            <b class="nome">24 Frangaço</b><span class="desc"><span class="tr"> – </span>Frango, palmito, tomate seco e mussarela</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
+          </li>
+          <li class="item rv" data-busca="25 francher frango e cheddar">
+            <b class="nome">25 Francher</b><span class="desc"><span class="tr"> – </span>Frango e cheddar</span><i class="pt"></i><span class="p b">R$55,00</span><i class="pt c"></i><span class="p g">R$69,00</span>
+          </li>
+          <li class="item rv" data-busca="26 franpiry frango e catupiry">
+            <b class="nome">26 Franpiry</b><span class="desc"><span class="tr"> – </span>Frango e catupiry</span><i class="pt"></i><span class="p b">R$55,00</span><i class="pt c"></i><span class="p g">R$69,00</span>
+          </li>
+          <li class="item rv" data-busca="27 oba oba frango, mussarela e bacon">
+            <b class="nome">27 Oba Oba</b><span class="desc"><span class="tr"> – </span>Frango, mussarela e bacon</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
+          </li>
+          <li class="item rv" data-busca="32 franqueijao frango e requeijao">
+            <b class="nome">32 Franqueijão <span class="nova">Nova</span></b><span class="desc"><span class="tr"> – </span>Frango e requeijão<sup class="ast">*</sup></span><i class="pt"></i><span class="p b">R$52,00</span><i class="pt c"></i><span class="p g">R$65,00</span>
+          </li>
+        </ul>
+      </section>
+      <p class="obs rv"><sup class="ast">*</sup>REQUEIJÃO DA CASA (NÃO É CATUPIRY ORIGINAL).</p>
+      <div class="faixa-lj rv"><span>Todas as pizzas acompanham orégano, molho de tomate fresco e azeitona, exceto as pizzas doces.</span><span class="dk">Taxa de entrega dentro do condomínio de R$ 2,00.</span></div>
+    </article>
+
+    <article class="painel" id="painel2">
+      <div class="moldura" aria-hidden="true"><span class="canto a"></span><span class="canto b"></span><span class="canto c"></span><span class="canto d"></span></div>
+      <div class="fita"><span>Pizzas</span></div>
+      <section class="secao" id="vegetarianas" aria-labelledby="t-vegetarianas">
+        <header class="cab rv"><h2 id="t-vegetarianas">Vegetarianas</h2><div class="cols" aria-hidden="true"><span>Brotinho</span><span>Grande</span></div></header>
+        <ul class="lista">
+          <li class="item rv" data-busca="28 palmito palmito e mussarela">
+            <b class="nome">28 Palmito</b><span class="desc"><span class="tr"> – </span>Palmito e mussarela</span><i class="pt"></i><span class="p b">R$55,00</span><i class="pt c"></i><span class="p g">R$69,00</span>
+          </li>
+          <li class="item rv" data-busca="29 escarola escarola, mussarela, parmesao e alho frito">
+            <b class="nome">29 Escarola</b><span class="desc"><span class="tr"> – </span>Escarola, mussarela, parmesão e alho frito</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
+          </li>
+          <li class="item rv" data-busca="30 brocolis brocolis, mussarela e cream cheese">
+            <b class="nome">30 Brócolis</b><span class="desc"><span class="tr"> – </span>Brócolis, mussarela e cream cheese</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
+          </li>
+          <li class="item rv" data-busca="31 rucula mussarela de bufala, tomate seco e rucula">
+            <b class="nome">31 Rúcula</b><span class="desc"><span class="tr"> – </span>Mussarela de búfala, tomate seco e rúcula</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
+          </li>
+          <li class="item rv" data-busca="33 abobrinha abobrinha, mussarela e parmesao">
+            <b class="nome">33 Abobrinha</b><span class="desc"><span class="tr"> – </span>Abobrinha, mussarela e parmesão</span><i class="pt"></i><span class="p b">R$55,00</span><i class="pt c"></i><span class="p g">R$69,00</span>
+          </li>
+          <li class="item rv" data-busca="34 berinjela mussarela, berinjela e parmesao">
+            <b class="nome">34 Berinjela</b><span class="desc"><span class="tr"> – </span>Mussarela, berinjela e parmesão</span><i class="pt"></i><span class="p b">R$55,00</span><i class="pt c"></i><span class="p g">R$69,00</span>
+          </li>
+        </ul>
+      </section>
+      <section class="secao" id="lombo" aria-labelledby="t-lombo">
+        <header class="cab rv"><h2 id="t-lombo">Lombo</h2><div class="cols" aria-hidden="true"><span>Brotinho</span><span>Grande</span></div></header>
+        <ul class="lista">
+          <li class="item rv" data-busca="35 lombinho lombo, mussarela e tomate">
+            <b class="nome">35 Lombinho</b><span class="desc"><span class="tr"> – </span>Lombo, mussarela e tomate</span><i class="pt"></i><span class="p b">R$55,00</span><i class="pt c"></i><span class="p g">R$69,00</span>
+          </li>
+          <li class="item rv" data-busca="36 nova milao lombo, palmito e catupiry">
+            <b class="nome">36 Nova Milão</b><span class="desc"><span class="tr"> – </span>Lombo, palmito e catupiry</span><i class="pt"></i><span class="p b">R$55,00</span><i class="pt c"></i><span class="p g">R$69,00</span>
+          </li>
+        </ul>
+      </section>
+      <section class="secao" id="atum" aria-labelledby="t-atum">
+        <header class="cab rv"><h2 id="t-atum">Atum</h2><div class="cols" aria-hidden="true"><span>Brotinho</span><span>Grande</span></div></header>
+        <ul class="lista">
+          <li class="item rv" data-busca="37 atum especial atum, mussarela e cebola">
+            <b class="nome">37 Atum Especial</b><span class="desc"><span class="tr"> – </span>Atum, mussarela e cebola</span><i class="pt"></i><span class="p b">R$63,00</span><i class="pt c"></i><span class="p g">R$77,00</span>
+          </li>
+          <li class="item rv" data-busca="38 atum a moda atum, palmito, mussarela e bacon">
+            <b class="nome">38 Atum à Moda</b><span class="desc"><span class="tr"> – </span>Atum, palmito, mussarela e bacon</span><i class="pt"></i><span class="p b">R$75,00</span><i class="pt c"></i><span class="p g">R$89,00</span>
+          </li>
+          <li class="item rv" data-busca="39 atumpiry atum e catupiry">
+            <b class="nome">39 Atumpiry</b><span class="desc"><span class="tr"> – </span>Atum e catupiry</span><i class="pt"></i><span class="p b">R$63,00</span><i class="pt c"></i><span class="p g">R$77,00</span>
+          </li>
+          <li class="item rv" data-busca="40 atum atum, cebola e tomate">
+            <b class="nome">40 Atum</b><span class="desc"><span class="tr"> – </span>Atum, cebola e tomate</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
+          </li>
+        </ul>
+      </section>
+      <section class="secao" id="especiais" aria-labelledby="t-especiais">
+        <header class="cab rv"><h2 id="t-especiais">Especiais</h2><div class="cols" aria-hidden="true"><span>Brotinho</span><span>Grande</span></div></header>
+        <ul class="lista">
+          <li class="item rv" data-busca="41 nordestina carne seca temperada com cebola e pimentao cores, palmito, pimentao, mussarela ou catupiry">
+            <b class="nome">41 Nordestina</b><span class="desc"><span class="tr"> – </span>Carne seca temperada com cebola e pimentão cores, palmito, pimentão, mussarela ou catupiry</span><i class="pt"></i><span class="p b">R$79,00</span><i class="pt c"></i><span class="p g">R$95,00</span>
+          </li>
+          <li class="item rv" data-busca="42 peperoni peperoni e mussarela">
+            <b class="nome">42 Peperoni</b><span class="desc"><span class="tr"> – </span>Peperoni e mussarela</span><i class="pt"></i><span class="p b">R$63,00</span><i class="pt c"></i><span class="p g">R$77,00</span>
+          </li>
+          <li class="item rv" data-busca="43 peito de peru peito de peru e cream cheese">
+            <b class="nome">43 Peito de Peru</b><span class="desc"><span class="tr"> – </span>Peito de peru e cream cheese</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
+          </li>
+          <li class="item rv" data-busca="44 peito de peru a moda peito de peru, cream cheese, tomate cereja e manjericao">
+            <b class="nome">44 Peito de Peru à Moda</b><span class="desc"><span class="tr"> – </span>Peito de peru, cream cheese, tomate cereja e manjericão</span><i class="pt"></i><span class="p b">R$63,00</span><i class="pt c"></i><span class="p g">R$77,00</span>
+          </li>
+          <li class="item rv" data-busca="45 maluca mussarela, calabresa, presunto, frango e catupiry">
+            <b class="nome">45 Maluca</b><span class="desc"><span class="tr"> – </span>Mussarela, calabresa, presunto, frango e catupiry</span><i class="pt"></i><span class="p b">R$63,00</span><i class="pt c"></i><span class="p g">R$77,00</span>
+          </li>
+          <li class="item rv" data-busca="46 carne seca carne seca temperada com cebola e pimentao cores, palmito e cebola">
+            <b class="nome">46 Carne Seca</b><span class="desc"><span class="tr"> – </span>Carne seca temperada com cebola e pimentão cores, palmito e cebola</span><i class="pt"></i><span class="p b">R$75,00</span><i class="pt c"></i><span class="p g">R$89,00</span>
+          </li>
+          <li class="item rv" data-busca="47 sabor tarento mussarela de bufala, tomate seco, parmesao e bacon">
+            <b class="nome">47 Sabor Tarento</b><span class="desc"><span class="tr"> – </span>Mussarela de búfala, tomate seco, parmesão e bacon</span><i class="pt"></i><span class="p b">R$63,00</span><i class="pt c"></i><span class="p g">R$77,00</span>
+          </li>
+          <li class="item rv" data-busca="48 brocolis com bacon brocolis, bacon e mussarela">
+            <b class="nome">48 Brócolis com Bacon <span class="nova">Nova</span></b><span class="desc"><span class="tr"> – </span>Brócolis, bacon e mussarela</span><i class="pt"></i><span class="p b">R$55,00</span><i class="pt c"></i><span class="p g">R$69,00</span>
+          </li>
+          <li class="item rv" data-busca="50 portuguesa carioca calabresa, mussarela, ovos, tomate, pimentao e cebola">
+            <b class="nome">50 Portuguesa Carioca</b><span class="desc"><span class="tr"> – </span>Calabresa, mussarela, ovos, tomate, pimentão e cebola</span><i class="pt"></i><span class="p b">R$63,00</span><i class="pt c"></i><span class="p g">R$77,00</span>
+          </li>
+          <li class="item rv" data-busca="51 nova tarento especial frango ao creme de milho, mussarela e requeijao">
+            <b class="nome">51 Nova Tarento Especial</b><span class="desc"><span class="tr"> – </span>Frango ao creme de milho, mussarela e requeijão<sup class="ast">*</sup></span><i class="pt"></i><span class="p b">R$63,00</span><i class="pt c"></i><span class="p g">R$77,00</span>
+          </li>
+          <li class="item rv" data-busca="52 monza peito de peru, bacon fatiado, tomate, mussarela e parmesao">
+            <b class="nome">52 Monza</b><span class="desc"><span class="tr"> – </span>Peito de peru, bacon fatiado, tomate, mussarela e parmesão</span><i class="pt"></i><span class="p b">R$63,00</span><i class="pt c"></i><span class="p g">R$77,00</span>
+          </li>
+        </ul>
+      </section>
+      <p class="obs rv"><sup class="ast">*</sup>REQUEIJÃO DA CASA (NÃO É CATUPIRY ORIGINAL).</p>
+      <div class="faixa-lj rv"><span>Para pizzas meio a meio será considerado</span><span>o valor da maior para precificação.</span></div>
+    </article>
+
+    <article class="painel" id="painel3">
+      <div class="moldura" aria-hidden="true"><span class="canto a"></span><span class="canto b"></span><span class="canto c"></span><span class="canto d"></span></div>
+      <section class="secao" id="doces" aria-labelledby="t-doces">
+        <header class="cab rv"><h2 id="t-doces">*Doces</h2><div class="cols" aria-hidden="true"><span>Brotinho</span><span>Grande</span></div></header>
+        <ul class="lista">
+          <li class="item rv" data-busca="53 banana doce de leite, rodelas de banana com canela e acucar">
+            <b class="nome">53 Banana</b><span class="desc"><span class="tr"> – </span>Doce de leite, rodelas de banana com canela e açúcar</span><i class="pt"></i><span class="p b">R$52,00</span><i class="pt c"></i><span class="p g">R$65,00</span>
+          </li>
+          <li class="item rv" data-busca="54 romeu e julieta goiabada e mussarela">
+            <b class="nome">54 Romeu e Julieta</b><span class="desc"><span class="tr"> – </span>Goiabada e mussarela</span><i class="pt"></i><span class="p b">R$52,00</span><i class="pt c"></i><span class="p g">R$65,00</span>
+          </li>
+          <li class="item rv" data-busca="55 sensacao chocolate e morango">
+            <b class="nome">55 Sensação</b><span class="desc"><span class="tr"> – </span>Chocolate e morango</span><i class="pt"></i><span class="p b">R$52,00</span><i class="pt c"></i><span class="p g">R$65,00</span>
+          </li>
+          <li class="item rv" data-busca="56 brigadeiro chocolate, granulado e cereja">
+            <b class="nome">56 Brigadeiro</b><span class="desc"><span class="tr"> – </span>Chocolate, granulado e cereja</span><i class="pt"></i><span class="p b">R$52,00</span><i class="pt c"></i><span class="p g">R$65,00</span>
+          </li>
+          <li class="item rv" data-busca="57 m&amp;m&#x27;s chocolate e confeito de chocolate m&amp;m&#x27;s">
+            <b class="nome">57 M&amp;M&#x27;s</b><span class="desc"><span class="tr"> – </span>Chocolate e confeito de chocolate M&amp;M&#x27;s</span><i class="pt"></i><span class="p b">R$55,00</span><i class="pt c"></i><span class="p g">R$69,00</span>
+          </li>
+          <li class="item rv" data-busca="58 dois amores chocolate ao leite e chocolate branco">
+            <b class="nome">58 Dois Amores</b><span class="desc"><span class="tr"> – </span>Chocolate ao leite e chocolate branco</span><i class="pt"></i><span class="p b">R$52,00</span><i class="pt c"></i><span class="p g">R$65,00</span>
+          </li>
+          <li class="item rv" data-busca="59 nutella nutella, morango e leite ninho">
+            <b class="nome">59 Nutella</b><span class="desc"><span class="tr"> – </span>Nutella, morango e Leite Ninho</span><i class="pt"></i><span class="p b">R$75,00</span><i class="pt c"></i><span class="p g">R$89,00</span>
+          </li>
+          <li class="item rv" data-busca="60 banana nevada especial banana, chocolate branco gratinado e um toque de acucar">
+            <b class="nome">60 Banana Nevada Especial</b><span class="desc"><span class="tr"> – </span>Banana, chocolate branco gratinado e um toque de açúcar</span><i class="pt"></i><span class="p b">R$58,00</span><i class="pt c"></i><span class="p g">R$73,00</span>
+          </li>
+        </ul>
+        <p class="obs rv">*Todas as pizzas doces são servidas frias.</p>
+      </section>
+
+      <div class="info-bloco" id="bordas">
+        <div class="pontilhado longo"></div>
+        <div class="bloco rv">
+          <div class="chave">
+            <svg class="ce" viewBox="0 0 16 100" preserveAspectRatio="none" aria-hidden="true"><path d="M15 1C7 1 8 6 8 16V40C8 46 5 50 1 50 5 50 8 54 8 60V84C8 94 7 99 15 99" fill="none" stroke="currentColor" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>
+            <p>O acréscimo / alteração de ingredientes está sujeito a cobranças adicionais. Consulte nossos atendentes</p>
+            <svg class="cd" viewBox="0 0 16 100" preserveAspectRatio="none" aria-hidden="true"><path d="M15 1C7 1 8 6 8 16V40C8 46 5 50 1 50 5 50 8 54 8 60V84C8 94 7 99 15 99" fill="none" stroke="currentColor" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>
+          </div>
+        </div>
+        <div class="pontilhado"></div>
+        <div class="bloco rv">
+          <div class="chave">
+            <svg class="ce" viewBox="0 0 16 100" preserveAspectRatio="none" aria-hidden="true"><path d="M15 1C7 1 8 6 8 16V40C8 46 5 50 1 50 5 50 8 54 8 60V84C8 94 7 99 15 99" fill="none" stroke="currentColor" stroke-width="3" vector-effect="non-scaling-stroke"/></svg>
+            <h3>Borda recheada</h3>
+            <div class="linhas"><span>Catupiry Original ou cream cheese: <span class="nw">R$18,00</span></span><span>Requeijão<sup class="ast">*</sup> e cheddar: <span class="nw">R$16,00</span></span><span>Mussarela: <span class="nw">R$22,00</span></span><span>Chocolate (exclusivo para pizzas doces): <span class="nw">R$22,00</span></span></div>
+            <p class="req"><sup class="ast">*</sup>REQUEIJÃO DA CASA (NÃO É CATUPIRY ORIGINAL).</p>
+            <svg class="cd" viewBox="0 0 16 100" preserveAspectRatio="none" aria-hidden="true"><path d="M15 1C7 1 8 6 8 16V40C8 46 5 50 1 50 5 50 8 54 8 60V84C8 94 7 99 15 99" fill="none" stroke="currentColor" stroke-width="3" vector-effect="non-scaling-stroke"/></svg>
+          </div>
+        </div>
+        <div class="pontilhado"></div>
+        <div class="bloco rv">
+          <div class="chave">
+            <svg class="ce" viewBox="0 0 16 100" preserveAspectRatio="none" aria-hidden="true"><path d="M15 1C7 1 8 6 8 16V40C8 46 5 50 1 50 5 50 8 54 8 60V84C8 94 7 99 15 99" fill="none" stroke="currentColor" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>
+            <h3>Pizzas brotinho</h3>
+            <div class="linhas"><span>Todas as pizzas brotinhos são apenas de um sabor.</span></div>
+            <svg class="cd" viewBox="0 0 16 100" preserveAspectRatio="none" aria-hidden="true"><path d="M15 1C7 1 8 6 8 16V40C8 46 5 50 1 50 5 50 8 54 8 60V84C8 94 7 99 15 99" fill="none" stroke="currentColor" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>
+          </div>
+        </div>
+        <div class="pontilhado"></div>
+        <div class="bloco rv">
+          <div class="chave horas">
+            <svg class="ce" viewBox="0 0 16 100" preserveAspectRatio="none" aria-hidden="true"><path d="M15 1C7 1 8 6 8 16V40C8 46 5 50 1 50 5 50 8 54 8 60V84C8 94 7 99 15 99" fill="none" stroke="currentColor" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>
+            <h3>Horário de funcionamento</h3>
+            <div class="linhas"><span>• Terça a quinta-feira: das 18h às 23h • Sexta e sábado: das 18h às 00h</span><span>• Domingo: das 18h às 23h •</span></div>
+            <svg class="cd" viewBox="0 0 16 100" preserveAspectRatio="none" aria-hidden="true"><path d="M15 1C7 1 8 6 8 16V40C8 46 5 50 1 50 5 50 8 54 8 60V84C8 94 7 99 15 99" fill="none" stroke="currentColor" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>
+          </div>
+        </div>
+        <div class="pagamento"><img src="./assets/pagamentos.webp" width="970" height="125" loading="lazy" alt="Aceitamos Visa, Mastercard, Rede Shop, Alelo Refeição, Alelo Alimentação, Ticket Restaurante e Sodexo Refeição Pass"></div>
+      </div>
+    </article>
+  </main>
+
+  <nav class="floating-buttons" aria-label="Canais de pedido">
+    <a href="https://wa.me/5511986953231" class="so-condominio" data-canal="WhatsApp" data-icone="./assets/whatsapp.png" aria-label="Pedir pelo WhatsApp">
+      <img src="./assets/whatsapp.png" alt="WhatsApp">
+    </a>
+    <a href="https://tarentopizzaria.com.br/" class="so-condominio" data-canal="Menu Dino" data-icone="./assets/menudino.png" aria-label="Pedir pelo Menu Dino">
+      <img src="./assets/menudino.png" alt="Menu Dino">
+    </a>
+    <a href="https://oia.99app.com/dlp9/UF4rmn" target="_blank" rel="noopener noreferrer" aria-label="Pedir pelo 99Food">
+      <img src="./assets/99.png" alt="99Food">
+    </a>
+  </nav>
+
+  <!-- Aviso: WhatsApp e Menu Dino são só para o condomínio -->
+  <div class="modal-overlay" id="modal">
+    <div class="modal">
+      <img src="./assets/whatsapp.png" alt="" class="modal-icon" id="modal-icon">
+      <p>Os pedidos através do <span id="modal-canal">WhatsApp</span> são exclusivamente para entregas dentro do condomínio São Cristovão.</p>
+      <div class="modal-buttons">
+        <button class="modal-btn modal-btn-cancel" id="modal-cancel">Cancelar</button>
+        <button class="modal-btn modal-btn-confirm" id="modal-confirm">Continuar</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const modal = document.getElementById('modal');
+    const modalIcon = document.getElementById('modal-icon');
+    const modalCanal = document.getElementById('modal-canal');
+    const cancelBtn = document.getElementById('modal-cancel');
+    const confirmBtn = document.getElementById('modal-confirm');
+    let destino = null;
+
+    document.querySelectorAll('.so-condominio').forEach((btn) => {
+      btn.addEventListener('click', (e) => {
         e.preventDefault();
+        destino = btn.href;
+        modalIcon.src = btn.dataset.icone;
+        modalCanal.textContent = btn.dataset.canal;
         modal.classList.add('active');
       });
+    });
 
-      cancelBtn.addEventListener('click', () => {
+    cancelBtn.addEventListener('click', () => {
+      modal.classList.remove('active');
+    });
+
+    confirmBtn.addEventListener('click', () => {
+      window.open(destino, '_blank', 'noopener,noreferrer');
+      modal.classList.remove('active');
+    });
+
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) {
         modal.classList.remove('active');
-      });
+      }
+    });
+  </script>
 
-      confirmBtn.addEventListener('click', () => {
-        window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
-        modal.classList.remove('active');
-      });
+  <script>
+  (function(){
+    var reduz = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-      modal.addEventListener('click', (e) => {
-        if (e.target === modal) {
-          modal.classList.remove('active');
-        }
+    /* itens aparecem ao rolar */
+    var rv = document.querySelectorAll('.rv');
+    if ('IntersectionObserver' in window && !reduz) {
+      var io = new IntersectionObserver(function(es){
+        es.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+      }, {rootMargin:'0px 0px -5% 0px'});
+      rv.forEach(function(el){ io.observe(el); });
+    } else rv.forEach(function(el){ el.classList.add('in'); });
+
+    /* categoria ativa na barra */
+    var chips = document.getElementById('chips'), links = chips.querySelectorAll('a'), mapa = {}, atual = null;
+    links.forEach(function(a){ mapa[a.dataset.alvo] = a; });
+    function ativa(id){
+      if (id === atual || !mapa[id]) return;
+      atual = id;
+      links.forEach(function(a){ a.classList.toggle('ativo', a === mapa[id]); });
+      var a = mapa[id];
+      chips.scrollTo({left: a.offsetLeft - (chips.clientWidth - a.offsetWidth) / 2, behavior: reduz ? 'auto' : 'smooth'});
+    }
+    if ('IntersectionObserver' in window) {
+      var spy = new IntersectionObserver(function(es){
+        es.forEach(function(e){ if (e.isIntersecting) ativa(e.target.id); });
+      }, {rootMargin:'-30% 0px -65% 0px'});
+      document.querySelectorAll('.secao, #bordas').forEach(function(s){ spy.observe(s); });
+    }
+
+    /* busca por sabor ou ingrediente */
+    var cats = document.getElementById('cats'), q = document.getElementById('q'), res = document.getElementById('resultado');
+    var itens = document.querySelectorAll('.item');
+    function norm(t){ return t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,''); }
+    function filtra(){
+      var termos = norm(q.value.trim()).split(/\s+/).filter(Boolean), n = 0;
+      document.body.classList.toggle('filtrando', termos.length > 0);
+      itens.forEach(function(it){
+        var ok = termos.every(function(t){ return it.dataset.busca.indexOf(t) >= 0; });
+        it.classList.toggle('oculto', !ok);
+        if (ok) { n++; it.classList.add('in'); }
       });
-    </script>
-  </body>
+      document.querySelectorAll('.secao').forEach(function(s){ s.classList.toggle('oculto', !s.querySelector('.item:not(.oculto)')); });
+      document.querySelectorAll('.painel').forEach(function(p){ p.classList.toggle('oculto', termos.length > 0 && !p.querySelector('.secao:not(.oculto)')); });
+      document.querySelectorAll('.info-bloco, .painel > .obs, .faixa-lj').forEach(function(x){ x.classList.toggle('oculto', termos.length > 0); });
+      res.textContent = termos.length ? (n ? n + (n === 1 ? ' sabor encontrado' : ' sabores encontrados') : 'Nenhum sabor encontrado') : '';
+    }
+    q.addEventListener('input', function(){
+      filtra();
+      var m = document.getElementById('cardapio'), t = m.getBoundingClientRect().top;
+      if (t > 60 || t < 0) scrollTo({top: m.offsetTop - 50, behavior: 'auto'});
+    });
+    document.getElementById('lupa').addEventListener('click', function(){ cats.classList.add('buscando'); q.focus(); });
+    document.getElementById('fecha').addEventListener('click', function(){ q.value = ''; filtra(); cats.classList.remove('buscando'); });
+    q.addEventListener('keydown', function(e){ if (e.key === 'Escape') document.getElementById('fecha').click(); if (e.key === 'Enter') q.blur(); });
+  })();
+  </script>
+</body>
 </html>
