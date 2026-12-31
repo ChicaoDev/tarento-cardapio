@@ -130,7 +130,7 @@
     .cab{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;margin-bottom:6px}
     .cab h2{min-width:0;font-family:var(--slab);font-weight:400;font-size:clamp(18px,5.4vw,26px);line-height:1;color:var(--laranja);text-transform:uppercase;letter-spacing:.02em}
     .cols{flex:none;display:flex;gap:14px;color:var(--laranja);font-weight:500;font-size:14px;letter-spacing:.06em;text-transform:uppercase}
-    .cols span{width:70px;text-align:right}
+    .cols span{width:70px;text-align:right;white-space:nowrap}.cols span:last-child{text-align:left}
     .lista{list-style:none}
     .item{display:grid;grid-template-columns:minmax(0,max-content) minmax(14px,1fr) 70px 14px 70px;align-items:end;
       padding:7px 0 8px;font-size:18px;text-transform:uppercase;letter-spacing:.01em}
@@ -138,16 +138,15 @@
     .item .nome{display:flex;align-items:baseline}
     .item .nm{min-width:0}
     .pt{grid-column:2;grid-row:1;height:0;margin:0 4px 6px;border-bottom:3px dotted rgba(255,255,255,.85)}
-    .pt.c{grid-column:4;margin:0 2px 6px}
+    .pt.c{grid-column:4;justify-self:center;align-self:center;width:2px;height:.9em;margin:0;border:0;border-radius:2px;background:var(--laranja);opacity:.8}
     .p{grid-row:1;text-align:right;font-weight:300;white-space:nowrap;font-variant-numeric:tabular-nums}
-    .p.b{grid-column:3}.p.g{grid-column:5}
+    .p.b{grid-column:3}.p.g{grid-column:5;text-align:left}
     .num{display:inline-block;min-width:1.9em;flex:none;margin-right:7px;padding:3px 4px 1px;border-radius:5px;background:var(--laranja);color:var(--tinta);
       font-family:var(--slab);font-weight:400;font-size:.8em;line-height:1.1;text-align:center;letter-spacing:0;vertical-align:1px;box-shadow:0 1px 0 var(--laranja-esc)}
     .desc{grid-column:1/-1;grid-row:2;font-weight:300;font-size:16.5px;color:#E6ECF2;margin-top:1px}
     .desc .tr{display:none}
     .nova{display:inline-block;vertical-align:2px;margin-left:4px;padding:1px 6px 0;border-radius:3px;background:var(--laranja);color:var(--azul);
       font-size:12px;font-weight:700;letter-spacing:.1em;animation:pisca 2.4s ease-in-out infinite}
-    .nova-d{display:none}
     @keyframes pisca{0%,100%{box-shadow:0 0 0 0 rgba(247,153,42,.0)}50%{box-shadow:0 0 0 4px rgba(247,153,42,.25)}}
     .ast{color:var(--laranja);font-weight:700;line-height:0;vertical-align:.35em;font-size:.85em;margin-left:1px}
     .obs{text-align:center;font-size:15.5px;letter-spacing:.08em;text-transform:uppercase;padding:14px 4px 0;color:#fff}
@@ -183,16 +182,16 @@
     }
     /* celular: preço sem os centavos para sobrar espaço para o nome do sabor */
     @media (max-width:480px){
-      .item{grid-template-columns:minmax(0,max-content) minmax(10px,1fr) 50px 8px 50px}
+      .item{grid-template-columns:minmax(0,max-content) minmax(10px,1fr) 40px 16px 40px}
       .item .cent{display:none}
       .item .nome{letter-spacing:0}
-      .item .nome .nova{display:none}
-      .item .desc .nova-d{display:inline-block;margin:0 6px 0 0;vertical-align:1px}
-      .cols{gap:8px}.cols span{width:50px}
+      .item.tem-nova{grid-template-columns:minmax(0,max-content) minmax(0,1fr) 40px 16px 40px}
+      .item.tem-nova .pt:not(.c){visibility:hidden}
+      .cols{gap:16px}.cols span{width:40px;display:flex;justify-content:flex-end}.cols span:last-child{justify-content:flex-start}
     }
-    @media (max-width:385px){.item .nome{font-size:17px}}
+    @media (max-width:385px){.item .nome{font-size:17px}.item .nova{font-size:10px;padding:1px 4px 0;margin-left:3px;letter-spacing:.06em}}
     @media (max-width:360px){
-      .item{font-size:16.5px;grid-template-columns:minmax(0,max-content) minmax(10px,1fr) 46px 6px 46px}.cols{gap:6px}.cols span{width:46px}
+      .item{font-size:16.5px;grid-template-columns:minmax(0,max-content) minmax(10px,1fr) 38px 12px 38px}.item.tem-nova{grid-template-columns:minmax(0,max-content) minmax(0,1fr) 38px 12px 38px}.cols{gap:12px}.cols span{width:38px}
     }
     @media (prefers-reduced-motion:reduce){
       *,*::before,*::after{animation:none!important;transition:none!important}
