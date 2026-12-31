@@ -147,6 +147,7 @@
     .desc .tr{display:none}
     .nova{display:inline-block;vertical-align:2px;margin-left:4px;padding:1px 6px 0;border-radius:3px;background:var(--laranja);color:var(--azul);
       font-size:12px;font-weight:700;letter-spacing:.1em;animation:pisca 2.4s ease-in-out infinite}
+    .nova-d{display:none}
     @keyframes pisca{0%,100%{box-shadow:0 0 0 0 rgba(247,153,42,.0)}50%{box-shadow:0 0 0 4px rgba(247,153,42,.25)}}
     .ast{color:var(--laranja);font-weight:700;line-height:0;vertical-align:.35em;font-size:.85em;margin-left:1px}
     .obs{text-align:center;font-size:15.5px;letter-spacing:.08em;text-transform:uppercase;padding:14px 4px 0;color:#fff}
@@ -180,8 +181,18 @@
       .item{font-size:19px}
       .desc{font-size:17.5px}
     }
+    /* celular: preço sem os centavos para sobrar espaço para o nome do sabor */
+    @media (max-width:480px){
+      .item{grid-template-columns:minmax(0,max-content) minmax(10px,1fr) 50px 8px 50px}
+      .item .cent{display:none}
+      .item .nome{letter-spacing:0}
+      .item .nome .nova{display:none}
+      .item .desc .nova-d{display:inline-block;margin:0 6px 0 0;vertical-align:1px}
+      .cols{gap:8px}.cols span{width:50px}
+    }
+    @media (max-width:385px){.item .nome{font-size:17px}}
     @media (max-width:360px){
-      .item{font-size:16.5px;grid-template-columns:minmax(0,max-content) minmax(12px,1fr) 62px 12px 62px}.cols span{width:62px}
+      .item{font-size:16.5px;grid-template-columns:minmax(0,max-content) minmax(10px,1fr) 46px 6px 46px}.cols{gap:6px}.cols span{width:46px}
     }
     @media (prefers-reduced-motion:reduce){
       *,*::before,*::after{animation:none!important;transition:none!important}
