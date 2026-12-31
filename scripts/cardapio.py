@@ -14,7 +14,7 @@ import re
 import unicodedata
 
 VALIDO = "Cardápio válido a partir de janeiro de 2027."
-REQUEIJAO = "Requeijão da casa (não é Catupiry Original)."
+REQUEIJAO = "Requeijão da casa."
 
 # (número, nome, descrição, broto, grande, nova)
 DADOS = [
